@@ -1,0 +1,19 @@
+attacker type,super effective against,target count
+Normal,,0
+Fighting,"Normal, Rock, Steel, Ice, Dark",5
+Flying,"Fighting, Bug, Grass",3
+Poison,"Grass, Fairy",2
+Ground,"Poison, Rock, Steel, Fire, Electric",5
+Rock,"Flying, Bug, Fire, Ice",4
+Bug,"Grass, Psychic, Dark",3
+Ghost,"Ghost, Psychic",2
+Steel,"Rock, Ice, Fairy",3
+Fire,"Bug, Steel, Grass, Ice",4
+Water,"Ground, Rock, Fire",3
+Grass,"Ground, Rock, Water",3
+Electric,"Flying, Water",2
+Psychic,"Fighting, Poison",2
+Ice,"Flying, Ground, Grass, Dragon",4
+Dragon,Dragon,1
+Dark,"Ghost, Psychic",2
+Fairy,"Fighting, Dragon, Dark",3

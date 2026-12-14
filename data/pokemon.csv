@@ -1,0 +1,1279 @@
+pokemon_name,type1,type2,attack,stamina,defense,fast_moves,charge_moves,raid_tier,category,released,pokedex_number,shadow,dynamax,gigantamax,raidable
+Bulbasaur,Grass,Poison,118,128,111,"Vine Whip, Tackle","Sludge Bomb, Seed Bomb, Power Whip",1,regular,yes,1,yes,yes,no,yes
+Ivysaur,Grass,Poison,151,155,143,"Razor Leaf, Vine Whip","Sludge Bomb, Solar Beam, Power Whip",1,regular,yes,2,yes,yes,no,yes
+Venusaur,Grass,Poison,198,190,189,"Razor Leaf, Vine Whip","Sludge Bomb, Petal Blizzard, Solar Beam, Sludge, Frenzy Plant*",3,regular,yes,3,yes,yes,yes,yes
+Mega Venusaur,Grass,Poison,241,190,246,"Razor Leaf, Vine Whip","Sludge Bomb, Petal Blizzard, Solar Beam, Sludge, Frenzy Plant*",4,mega,yes,3,no,no,no,yes
+Charmander,Fire,,116,118,93,"Ember, Scratch","Flame Charge, Flame Burst, Flamethrower",1,regular,yes,4,yes,yes,no,yes
+Charmeleon,Fire,,158,151,126,"Ember, Fire Fang, Scratch*","Fire Punch, Flame Burst, Flamethrower",1,regular,yes,5,yes,yes,no,yes
+Charizard,Fire,Flying,223,186,173,"Fire Spin, Air Slash, Ember*, Wing Attack*, Dragon Breath*","Fire Blast, Dragon Claw, Overheat, Air Cutter, Blast Burn*, Flamethrower*",3,regular,yes,6,yes,yes,yes,yes
+Mega Charizard X,Fire,Dragon,273,186,213,"Fire Spin, Air Slash, Ember*, Wing Attack*, Dragon Breath*","Fire Blast, Dragon Claw, Overheat, Air Cutter, Blast Burn*, Flamethrower*",4,mega,yes,6,no,no,no,yes
+Mega Charizard Y,Fire,Flying,319,186,212,"Fire Spin, Air Slash, Ember*, Wing Attack*, Dragon Breath*","Fire Blast, Dragon Claw, Overheat, Air Cutter, Blast Burn*, Flamethrower*",4,mega,yes,6,no,no,no,yes
+Squirtle,Water,,94,127,121,"Bubble, Tackle","Aqua Jet, Aqua Tail, Water Pulse",1,regular,yes,7,yes,yes,no,yes
+Wartortle,Water,,126,153,155,"Water Gun, Bite","Aqua Jet, Ice Beam, Hydro Pump",1,regular,yes,8,yes,yes,no,yes
+Blastoise,Water,,171,188,207,"Water Gun, Bite, Rollout","Flash Cannon, Ice Beam, Hydro Pump, Skull Bash, Hydro Cannon*",3,regular,yes,9,yes,yes,yes,yes
+Mega Blastoise,Water,,264,188,237,"Water Gun, Bite, Rollout","Flash Cannon, Ice Beam, Hydro Pump, Skull Bash, Hydro Cannon*",4,mega,yes,9,no,no,no,yes
+Caterpie,Bug,,55,128,55,"Bug Bite, Tackle",Struggle,1,regular,yes,10,yes,yes,no,yes
+Metapod,Bug,,45,137,80,"Bug Bite, Tackle",Struggle,1,regular,yes,11,yes,yes,no,yes
+Butterfree,Bug,Flying,167,155,137,"Struggle Bug, Confusion, Bug Bite*","Bug Buzz, Psychic, Signal Beam",3,regular,yes,12,yes,yes,yes,yes
+Weedle,Bug,Poison,63,120,50,"Bug Bite, Poison Sting",Struggle,1,regular,yes,13,yes,no,no,yes
+Kakuna,Bug,Poison,46,128,75,"Bug Bite, Poison Sting",Struggle,1,regular,yes,14,yes,no,no,yes
+Beedrill,Bug,Poison,169,163,130,"Infestation, Poison Jab, Poison Sting, Bug Bite*","Sludge Bomb, Aerial Ace, X-Scissor, Fell Stinger, Drill Run*",3,regular,yes,15,yes,no,no,yes
+Mega Beedrill,Bug,Poison,303,163,148,"Infestation, Poison Jab, Poison Sting, Bug Bite*","Sludge Bomb, Aerial Ace, X-Scissor, Fell Stinger, Drill Run*, Fell Stinger+",4,mega,yes,15,no,no,no,yes
+Pidgey,Normal,Flying,85,120,73,"Quick Attack, Tackle","Twister, Aerial Ace, Air Cutter",1,regular,yes,16,yes,no,no,yes
+Pidgeotto,Normal,Flying,117,160,105,"Wing Attack, Steel Wing","Twister, Aerial Ace, Air Cutter",1,regular,yes,17,yes,no,no,yes
+Pidgeot,Normal,Flying,166,195,154,"Air Slash, Steel Wing, Wing Attack*, Gust*","Hurricane, Aerial Ace, Brave Bird, Feather Dance, Heat Wave, Twister, Air Cutter*",3,regular,yes,18,yes,no,no,yes
+Mega Pidgeot,Normal,Flying,280,195,175,"Air Slash, Steel Wing, Wing Attack*, Gust*","Hurricane, Aerial Ace, Brave Bird, Feather Dance, Heat Wave, Twister, Air Cutter*",4,mega,yes,18,no,no,no,yes
+Alolan Rattata,Dark,Normal,103,102,70,"Tackle, Quick Attack","Crunch, Hyper Fang, Shadow Ball",1,regular,yes,19,yes,no,no,yes
+Rattata,Normal,,103,102,70,"Tackle, Quick Attack","Dig, Hyper Fang, Body Slam",1,regular,yes,19,yes,no,no,yes
+Alolan Raticate,Dark,Normal,135,181,154,"Bite, Quick Attack","Crunch, Hyper Fang, Hyper Beam",3,regular,yes,20,yes,no,no,yes
+Raticate,Normal,,161,146,139,"Bite, Quick Attack","Dig, Hyper Fang, Hyper Beam",3,regular,yes,20,yes,no,no,yes
+Spearow,Normal,Flying,112,120,60,"Peck, Quick Attack","Aerial Ace, Drill Peck, Sky Attack, Twister*",1,regular,yes,21,no,no,no,yes
+Fearow,Normal,Flying,182,163,133,"Peck, Steel Wing","Aerial Ace, Drill Run, Sky Attack, Fly, Drill Peck, Twister*",3,regular,yes,22,no,no,no,yes
+Ekans,Poison,,110,111,97,"Poison Sting, Acid","Wrap, Poison Fang, Sludge Bomb, Gunk Shot*",1,regular,yes,23,yes,no,no,yes
+Arbok,Poison,,167,155,153,"Bite, Acid, Dragon Tail, Poison Sting","Dark Pulse, Sludge Wave, Gunk Shot, Acid Spray",3,regular,yes,24,yes,no,no,yes
+Pikachu,Electric,,112,111,96,"Thunder Shock, Quick Attack, Present*","Discharge, Thunderbolt, Wild Charge, Surf*, Thunder*",1,regular,yes,25,no,no,yes,yes
+Pikachu (Doctor),Electric,,112,111,96,"Thunder Shock, Charm, Present*","Thunder Punch, Play Rough",1,regular,yes,25,no,no,no,yes
+Pikachu (Flying 01),Electric,,112,111,96,"Thunder Shock, Quick Attack, Present*","Discharge, Thunderbolt, Wild Charge, Fly",1,regular,yes,25,no,no,no,yes
+Pikachu (Flying Okinawa),Electric,,112,111,96,"Thunder Shock, Quick Attack","Discharge, Thunderbolt, Wild Charge, Fly",1,regular,yes,25,no,no,no,yes
+Pikachu (Horizons),Electric,,112,111,96,"Thunder Shock, Quick Attack","Discharge, Thunderbolt, Wild Charge, Volt Tackle*",1,regular,yes,25,no,no,no,yes
+Pikachu (Jeju),Electric,,112,111,96,"Thunder Shock, Quick Attack","Discharge, Thunderbolt, Wild Charge",1,regular,yes,25,no,no,no,yes
+Pikachu (Pop Star),Electric,,112,111,96,"Thunder Shock, Charm","Draining Kiss, Thunder Punch, Play Rough",1,regular,yes,25,no,no,no,yes
+Pikachu (Rock Star),Electric,,112,111,96,"Thunder Shock, Charm","Meteor Mash, Thunder Punch, Play Rough",1,regular,yes,25,no,no,no,yes
+Alolan Raichu,Electric,Psychic,201,155,154,"Volt Switch, Spark, Thunder Shock","Psychic, Thunder Punch, Wild Charge, Grass Knot, Trailblaze, Surf, Psyshock",3,regular,yes,26,no,no,no,yes
+Raichu,Electric,,193,155,151,"Volt Switch, Spark, Charm, Thunder Shock","Brick Break, Thunder Punch, Wild Charge, Skull Bash, Trailblaze, Surf, Thunder*",3,regular,yes,26,no,no,no,yes
+Mega Raichu X,Electric,,277,155,203,"Volt Switch, Spark, Charm, Thunder Shock","Brick Break, Thunder Punch, Wild Charge, Skull Bash, Trailblaze, Surf, Thunder*, Volt Tackle+",4,mega,yes,26,no,no,no,yes
+Mega Raichu Y,Electric,,339,155,157,"Volt Switch, Spark, Charm, Thunder Shock","Brick Break, Thunder Punch, Wild Charge, Skull Bash, Trailblaze, Surf, Thunder*, Zap Cannon+",4,mega,yes,26,no,no,no,yes
+Alolan Sandshrew,Ice,Steel,125,137,129,"Metal Claw, Powder Snow","Blizzard, Gyro Ball, Night Slash",1,regular,yes,27,yes,no,no,yes
+Sandshrew,Ground,,126,137,120,"Scratch, Mud Shot, Sand Attack","Dig, Rock Slide, Sand Tomb, Rock Tomb*",1,regular,yes,27,yes,no,no,yes
+Alolan Sandslash,Ice,Steel,177,181,195,"Metal Claw, Powder Snow, Shadow Claw*","Blizzard, Gyro Ball, Bulldoze, Ice Punch, Drill Run, Aerial Ace",3,regular,yes,28,yes,no,no,yes
+Sandslash,Ground,,182,181,175,"Metal Claw, Mud Shot, Sand Attack","Earthquake, Rock Tomb, Bulldoze, Scorching Sands, Night Slash*",3,regular,yes,28,yes,no,no,yes
+Nidoran♀,Poison,,86,146,89,"Bite, Poison Sting","Poison Fang, Body Slam, Sludge Bomb",1,regular,yes,29,yes,no,no,yes
+Nidorina,Poison,,117,172,120,"Bite, Poison Sting","Poison Fang, Dig, Sludge Bomb, Thunderbolt",1,regular,yes,30,yes,no,no,yes
+Nidoqueen,Poison,Ground,180,207,173,"Poison Jab, Bite, Poison Sting, Mud-Slap","Earthquake, Sludge Wave, Stone Edge, Earth Power, Poison Fang",3,regular,yes,31,yes,no,no,yes
+Nidoran♂,Poison,,105,130,76,"Peck, Poison Sting","Horn Attack, Body Slam, Sludge Bomb",1,regular,yes,32,yes,no,no,yes
+Nidorino,Poison,,137,156,111,"Poison Jab, Poison Sting","Horn Attack, Dig, Sludge Bomb, Ice Beam",1,regular,yes,33,yes,no,no,yes
+Nidoking,Poison,Ground,204,191,156,"Poison Jab, Iron Tail, Double Kick, Poison Sting, Fury Cutter*","Earthquake, Sludge Wave, Megahorn, Earth Power, Sand Tomb",3,regular,yes,34,yes,no,no,yes
+Clefairy,Fairy,,107,172,108,"Pound, Zen Headbutt","Disarming Voice, Body Slam, Moonblast, Swift",1,regular,yes,35,no,no,no,yes
+Clefable,Fairy,,178,216,162,"Charge Beam, Zen Headbutt, Charm, Fairy Wind, Pound*","Dazzling Gleam, Psychic, Moonblast, Meteor Mash, Swift, Draining Kiss",3,regular,yes,36,no,no,no,yes
+Mega Clefable,Fairy,Flying,253,216,205,"Charge Beam, Zen Headbutt, Charm, Fairy Wind, Pound*","Dazzling Gleam, Psychic, Moonblast, Meteor Mash, Swift, Draining Kiss, Moonblast+",4,mega,yes,36,no,no,no,yes
+Alolan Vulpix,Ice,,96,116,109,"Zen Headbutt, Powder Snow","Dark Pulse, Ice Beam, Blizzard, Weather Ball (Ice)",1,regular,yes,37,yes,no,no,yes
+Vulpix,Fire,,96,116,109,"Quick Attack, Ember","Body Slam, Flamethrower, Flame Charge, Weather Ball (Fire)",1,regular,yes,37,yes,no,no,yes
+Alolan Ninetales,Ice,Fairy,170,177,193,"Feint Attack, Powder Snow, Charm","Dazzling Gleam, Ice Beam, Blizzard, Psyshock, Weather Ball (Ice), Chilling Water*",3,regular,yes,38,yes,no,no,yes
+Ninetales,Fire,,169,177,190,"Feint Attack, Fire Spin, Ember*","Heat Wave, Overheat, Solar Beam, Psyshock, Weather Ball (Fire), Scorching Sands, Fire Blast*, Flamethrower*, Energy Ball*",3,regular,yes,38,yes,no,no,yes
+Jigglypuff,Normal,Fairy,80,251,41,"Pound, Feint Attack","Disarming Voice, Gyro Ball, Dazzling Gleam, Swift, Play Rough*, Body Slam*",1,regular,yes,39,no,no,no,yes
+Wigglytuff,Normal,Fairy,156,295,90,"Pound, Feint Attack, Charm","Dazzling Gleam, Hyper Beam, Play Rough, Ice Beam, Disarming Voice, Icy Wind, Swift",3,regular,yes,40,no,no,no,yes
+Zubat,Poison,Flying,83,120,73,"Quick Attack, Bite","Poison Fang, Air Cutter, Swift, Sludge Bomb*",1,regular,yes,41,yes,no,no,yes
+Golbat,Poison,Flying,161,181,150,"Wing Attack, Bite","Shadow Ball, Air Cutter, Poison Fang, Ominous Wind*",1,regular,yes,42,yes,no,no,yes
+Oddish,Grass,Poison,131,128,112,"Razor Leaf, Acid","Seed Bomb, Sludge Bomb, Moonblast",1,regular,yes,43,yes,no,no,yes
+Gloom,Grass,Poison,153,155,136,"Razor Leaf, Acid","Petal Blizzard, Sludge Bomb, Moonblast",1,regular,yes,44,yes,no,no,yes
+Vileplume,Grass,Poison,202,181,167,"Razor Leaf, Acid","Petal Blizzard, Solar Beam, Moonblast, Sludge Bomb",3,regular,yes,45,yes,no,no,yes
+Paras,Bug,Grass,121,111,99,"Scratch, Bug Bite","Cross Poison, X-Scissor, Seed Bomb",1,regular,yes,46,no,no,no,yes
+Parasect,Bug,Grass,165,155,146,"Struggle Bug, Fury Cutter, Bug Bite*","Cross Poison, X-Scissor, Solar Beam",3,regular,yes,47,no,no,no,yes
+Venonat,Bug,Poison,100,155,100,"Bug Bite, Confusion","Poison Fang, Psybeam, Signal Beam",1,regular,yes,48,yes,no,no,yes
+Venomoth,Bug,Poison,179,172,143,"Infestation, Confusion, Psywave, Bug Bite*","Silver Wind, Psychic, Bug Buzz, Poison Fang",3,regular,yes,49,yes,no,no,yes
+Alolan Diglett,Ground,Steel,108,67,81,"Mud-Slap, Metal Claw, Sand Attack","Dig, Mud Bomb, Rock Tomb",1,regular,yes,50,yes,no,no,yes
+Diglett,Ground,,109,67,78,"Mud-Slap, Scratch, Mud Shot","Dig, Mud Bomb, Rock Tomb",1,regular,yes,50,yes,no,no,yes
+Alolan Dugtrio,Ground,Steel,201,111,142,"Metal Claw, Mud-Slap, Sand Attack","Earthquake, Mud Bomb, Iron Head",3,regular,yes,51,yes,no,no,yes
+Dugtrio,Ground,,167,111,136,"Sucker Punch, Mud-Slap, Mud Shot","Earthquake, Mud Bomb, Stone Edge",3,regular,yes,51,yes,no,no,yes
+Alolan Meowth,Dark,,99,120,78,"Scratch, Bite","Night Slash, Dark Pulse, Foul Play, Trailblaze",1,regular,yes,52,yes,no,no,yes
+Galarian Meowth,Steel,,115,137,92,"Scratch, Metal Claw, Metal Sound","Night Slash, Gyro Ball, Dig, Trailblaze",1,regular,yes,52,yes,no,no,yes
+Meowth,Normal,,92,120,78,"Scratch, Bite","Night Slash, Dark Pulse, Foul Play, Body Slam*",1,regular,yes,52,yes,no,yes,yes
+Alolan Persian,Dark,,158,163,136,"Scratch, Feint Attack","Foul Play, Dark Pulse, Play Rough, Payback, Trailblaze",3,regular,yes,53,yes,no,no,yes
+Persian,Normal,,150,163,136,"Scratch, Feint Attack","Foul Play, Power Gem, Play Rough, Payback, Night Slash*",3,regular,yes,53,yes,no,no,yes
+Psyduck,Water,,122,137,95,"Water Gun, Zen Headbutt","Psybeam, Aqua Tail, Cross Chop",1,regular,yes,54,yes,no,no,yes
+Golduck,Water,,191,190,162,"Water Gun, Confusion","Psychic, Hydro Pump, Ice Beam, Bubble Beam, Synchronoise, Cross Chop, Liquidation",3,regular,yes,55,yes,no,no,yes
+Mankey,Fighting,,148,120,82,"Karate Chop, Scratch","Cross Chop, Low Sweep, Brick Break",1,regular,yes,56,yes,no,no,yes
+Primeape,Fighting,,207,163,138,"Low Kick, Counter, Karate Chop*","Close Combat, Low Sweep, Night Slash, Ice Punch, Cross Chop*, Rage Fist*",1,regular,yes,57,yes,no,no,yes
+Growlithe,Fire,,136,146,93,"Ember, Bite","Flame Wheel, Body Slam, Flamethrower",1,regular,yes,58,yes,yes,no,yes
+Hisuian Growlithe,Fire,Rock,142,155,92,"Ember, Bite","Rock Slide, Crunch, Flamethrower",1,regular,yes,58,yes,no,no,yes
+Arcanine,Fire,,227,207,166,"Fire Fang, Snarl, Thunder Fang, Bite*","Fire Blast, Wild Charge, Crunch, Flamethrower, Psychic Fangs, Scorching Sands, Bulldoze*",3,regular,yes,59,yes,yes,no,yes
+Hisuian Arcanine,Fire,Rock,232,216,165,"Fire Fang, Snarl, Rock Smash","Rock Slide, Wild Charge, Crunch, Flamethrower",3,regular,yes,59,yes,no,no,yes
+Poliwag,Water,,101,120,82,"Bubble, Mud Shot","Bubble Beam, Mud Bomb, Body Slam",1,regular,yes,60,yes,no,no,yes
+Poliwhirl,Water,,130,163,123,"Bubble, Mud Shot","Water Pulse, Mud Bomb, Bubble Beam, Scald*",1,regular,yes,61,yes,no,no,yes
+Poliwrath,Water,Fighting,182,207,184,"Bubble, Rock Smash, Mud Shot, Counter*","Hydro Pump, Dynamic Punch, Ice Punch, Power-Up Punch, Scald, Icy Wind, Submission*",3,regular,yes,62,yes,no,no,yes
+Abra,Psychic,,195,93,82,"Zen Headbutt, Charge Beam","Psyshock, Signal Beam, Shadow Ball",1,regular,yes,63,yes,yes,no,yes
+Kadabra,Psychic,,232,120,117,"Psycho Cut, Confusion","Psybeam, Dazzling Gleam, Shadow Ball",1,regular,yes,64,yes,yes,no,yes
+Alakazam,Psychic,,271,146,167,"Psycho Cut, Confusion, Counter*","Future Sight, Focus Blast, Shadow Ball, Fire Punch, Dazzling Gleam*, Psychic*",3,regular,yes,65,yes,yes,no,yes
+Mega Alakazam,Psychic,,367,146,207,"Psycho Cut, Confusion, Counter*","Future Sight, Focus Blast, Shadow Ball, Fire Punch, Dazzling Gleam*, Psychic*",4,mega,yes,65,no,no,no,yes
+Machop,Fighting,,137,172,82,"Rock Smash, Karate Chop, Low Kick*","Low Sweep, Brick Break, Cross Chop",1,regular,yes,66,yes,yes,no,yes
+Machoke,Fighting,,177,190,125,"Low Kick, Karate Chop","Submission, Brick Break, Dynamic Punch, Cross Chop*",1,regular,yes,67,yes,yes,no,yes
+Machamp,Fighting,,234,207,159,"Bullet Punch, Counter, Karate Chop*","Heavy Slam, Dynamic Punch, Close Combat, Rock Slide, Cross Chop, Stone Edge*, Submission*, Payback*",3,regular,yes,68,yes,yes,yes,yes
+Bellsprout,Grass,Poison,139,137,61,"Vine Whip, Acid","Power Whip, Sludge Bomb, Wrap",1,regular,yes,69,yes,no,no,yes
+Weepinbell,Grass,Poison,172,163,92,"Bullet Seed, Acid, Razor Leaf*","Power Whip, Sludge Bomb, Seed Bomb",1,regular,yes,70,yes,no,no,yes
+Victreebel,Grass,Poison,207,190,135,"Razor Leaf, Acid, Magical Leaf*","Leaf Blade, Sludge Bomb, Solar Beam, Leaf Tornado, Acid Spray",3,regular,yes,71,yes,no,no,yes
+Mega Victreebel,Grass,Poison,265,190,181,"Razor Leaf, Acid, Magical Leaf*","Leaf Blade, Sludge Bomb, Solar Beam, Leaf Tornado, Acid Spray, Acid Spray+",4,mega,yes,71,no,no,no,yes
+Tentacool,Water,Poison,97,120,149,"Bubble, Poison Sting","Bubble Beam, Water Pulse, Wrap",1,regular,yes,72,yes,no,no,yes
+Tentacruel,Water,Poison,166,190,209,"Acid, Poison Jab, Poison Sting","Hydro Pump, Sludge Wave, Blizzard, Acid Spray, Scald, Payback",3,regular,yes,73,yes,no,no,yes
+Alolan Geodude,Rock,Electric,132,120,132,"Rock Throw, Volt Switch","Rock Slide, Rock Tomb, Thunderbolt",1,regular,yes,74,yes,no,no,yes
+Geodude,Rock,Ground,132,120,132,"Rock Throw, Tackle","Rock Slide, Rock Tomb, Dig",1,regular,yes,74,yes,no,no,yes
+Alolan Graveler,Rock,Electric,164,146,164,"Rock Throw, Volt Switch","Thunderbolt, Stone Edge, Rock Blast",1,regular,yes,75,yes,no,no,yes
+Graveler,Rock,Ground,164,146,164,"Rock Throw, Mud-Slap, Mud Shot","Dig, Stone Edge, Rock Blast, Rock Slide*",1,regular,yes,75,yes,no,no,yes
+Alolan Golem,Rock,Electric,211,190,198,"Rock Throw, Volt Switch, Rollout*","Stone Edge, Rock Blast, Wild Charge",3,regular,yes,76,yes,no,no,yes
+Golem,Rock,Ground,211,190,198,"Rock Throw, Mud-Slap, Mud Shot","Stone Edge, Rock Blast, Earthquake, Ancient Power",3,regular,yes,76,yes,no,no,yes
+Galarian Ponyta,Psychic,,170,137,127,"Low Kick, Psycho Cut","Play Rough, Psybeam, Swift",1,regular,yes,77,yes,no,no,yes
+Ponyta,Fire,,170,137,127,"Tackle, Ember","Flame Charge, Flame Wheel, Stomp, Fire Blast*",1,regular,yes,77,yes,no,no,yes
+Galarian Rapidash,Psychic,Fairy,207,163,162,"Low Kick, Psycho Cut, Fairy Wind","Play Rough, Psychic, Body Slam, Megahorn, High Horsepower, Wild Charge*",3,regular,yes,78,yes,no,no,yes
+Rapidash,Fire,,207,163,162,"Low Kick, Fire Spin, Incinerate, Ember*","Fire Blast, Drill Run, Heat Wave, Flame Charge, Scorching Sands, Wild Charge*",3,regular,yes,78,yes,no,no,yes
+Galarian Slowpoke,Psychic,,109,207,98,"Confusion, Iron Tail","Surf, Psyshock, Psychic",1,regular,yes,79,yes,no,no,yes
+Slowpoke,Water,Psychic,109,207,98,"Water Gun, Confusion","Water Pulse, Psyshock, Psychic",1,regular,yes,79,yes,no,no,yes
+Galarian Slowbro,Poison,Psychic,182,216,156,"Confusion, Poison Jab","Focus Blast, Psychic, Sludge Bomb, Scald, Brutal Swing, Drain Punch, Surf*",3,regular,yes,80,yes,no,no,yes
+Slowbro,Water,Psychic,177,216,180,"Water Gun, Confusion","Water Pulse, Psychic, Ice Beam, Scald, Drain Punch, Surf*",3,regular,yes,80,yes,no,no,yes
+Mega Slowbro,Water,Psychic,224,216,259,"Water Gun, Confusion","Water Pulse, Psychic, Ice Beam, Scald, Drain Punch, Surf*, Chilling Water+",4,mega,yes,80,no,no,no,yes
+Magnemite,Electric,Steel,165,93,121,"Spark, Thunder Shock, Volt Switch, Metal Sound","Discharge, Magnet Bomb, Thunderbolt",1,regular,yes,81,yes,no,no,yes
+Magneton,Electric,Steel,223,137,169,"Spark, Charge Beam, Thunder Shock, Volt Switch, Metal Sound","Zap Cannon, Magnet Bomb, Flash Cannon, Discharge",1,regular,yes,82,yes,no,no,yes
+Farfetch'd,Normal,Flying,124,141,115,"Air Slash, Fury Cutter, Cut*","Aerial Ace, Air Cutter, Leaf Blade",3,regular,yes,83,yes,no,no,yes
+Galarian Farfetch'd,Fighting,,174,141,114,"Rock Smash, Fury Cutter","Brick Break, Brave Bird, Leaf Blade",1,regular,yes,83,yes,no,no,yes
+Doduo,Normal,Flying,158,111,83,"Peck, Quick Attack","Drill Peck, Aerial Ace, Brave Bird, Swift*",1,regular,yes,84,no,no,no,yes
+Dodrio,Normal,Flying,218,155,140,"Feint Attack, Steel Wing, Peck","Drill Peck, Aerial Ace, Brave Bird, Trailblaze, Air Cutter*",3,regular,yes,85,no,no,no,yes
+Seel,Water,,85,163,121,"Ice Shard, Lick, Water Gun*","Aurora Beam, Icy Wind, Aqua Tail, Aqua Jet*",1,regular,yes,86,yes,no,no,yes
+Dewgong,Water,Ice,139,207,177,"Frost Breath, Iron Tail, Ice Shard*","Aurora Beam, Water Pulse, Blizzard, Drill Run, Liquidation, Aqua Jet*, Icy Wind*",3,regular,yes,87,yes,no,no,yes
+Alolan Grimer,Poison,Dark,135,190,90,"Poison Jab, Bite","Crunch, Gunk Shot, Sludge Bomb",1,regular,yes,88,yes,no,no,yes
+Grimer,Poison,,135,190,90,"Poison Jab, Mud-Slap","Sludge, Mud Bomb, Sludge Bomb",1,regular,yes,88,yes,no,no,yes
+Alolan Muk,Poison,Dark,190,233,172,"Bite, Poison Jab, Snarl","Dark Pulse, Gunk Shot, Sludge Wave, Acid Spray",3,regular,yes,89,yes,no,no,yes
+Muk,Poison,,190,233,172,"Infestation, Poison Jab, Lick*","Dark Pulse, Gunk Shot, Sludge Wave, Thunder Punch, Acid Spray",3,regular,yes,89,yes,no,no,yes
+Shellder,Water,,116,102,134,"Ice Shard, Tackle","Bubble Beam, Water Pulse, Icy Wind, Razor Shell",1,regular,yes,90,yes,no,no,yes
+Cloyster,Water,Ice,186,137,256,"Frost Breath, Ice Shard","Aurora Beam, Hydro Pump, Avalanche, Icy Wind, Liquidation, Razor Shell, Blizzard*",3,regular,yes,91,yes,no,no,yes
+Gastly,Ghost,Poison,186,102,67,"Lick, Astonish, Sucker Punch*","Night Shade, Dark Pulse, Sludge Bomb, Ominous Wind*",1,regular,yes,92,yes,yes,no,yes
+Haunter,Ghost,Poison,223,128,107,"Shadow Claw, Astonish, Lick*","Shadow Punch, Dark Pulse, Sludge Bomb, Shadow Ball, Ice Punch",1,regular,yes,93,yes,yes,no,yes
+Gengar,Ghost,Poison,261,155,149,"Sucker Punch, Hex, Shadow Claw, Lick*","Shadow Ball, Focus Blast, Sludge Bomb, Drain Punch, Sludge Wave*, Dark Pulse*, Psychic*, Shadow Punch*",3,regular,yes,94,yes,yes,yes,yes
+Mega Gengar,Ghost,Poison,349,155,199,"Sucker Punch, Hex, Shadow Claw, Lick*","Shadow Ball, Focus Blast, Sludge Bomb, Drain Punch, Sludge Wave*, Dark Pulse*, Psychic*, Shadow Punch*",4,mega,yes,94,no,no,no,yes
+Onix,Rock,Ground,85,111,232,"Rock Throw, Tackle","Sand Tomb, Stone Edge, Heavy Slam, Breaking Swipe, Iron Head*, Rock Slide*",1,regular,yes,95,yes,no,no,yes
+Drowzee,Psychic,,89,155,136,"Pound, Confusion","Psybeam, Psyshock, Psychic",1,regular,yes,96,yes,no,no,yes
+Hypno,Psychic,,144,198,193,"Zen Headbutt, Confusion","Future Sight, Psychic, Focus Blast, Fire Punch, Ice Punch, Thunder Punch, Shadow Ball, Psyshock*",3,regular,yes,97,yes,no,no,yes
+Krabby,Water,,181,102,124,"Bubble, Mud Shot","Vise Grip, Bubble Beam, Water Pulse, Razor Shell",1,regular,yes,98,yes,yes,no,yes
+Kingler,Water,,240,146,181,"Bubble, Metal Claw, Mud Shot*","Vise Grip, X-Scissor, Water Pulse, Crabhammer, Razor Shell",3,regular,yes,99,yes,yes,yes,yes
+Hisuian Voltorb,Electric,Grass,109,120,111,"Charge Beam, Tackle","Swift, Thunderbolt, Energy Ball",1,regular,yes,100,yes,no,no,yes
+Voltorb,Electric,,109,120,111,"Spark, Tackle","Discharge, Thunderbolt, Gyro Ball, Signal Beam*",1,regular,yes,100,yes,no,no,yes
+Electrode,Electric,,173,155,173,"Spark, Volt Switch, Tackle*","Discharge, Thunderbolt, Hyper Beam, Foul Play",3,regular,yes,101,yes,no,no,yes
+Hisuian Electrode,Electric,Grass,176,155,176,"Thunder Shock, Tackle","Swift, Wild Charge, Energy Ball",3,regular,yes,101,yes,no,no,yes
+Exeggcute,Grass,Psychic,107,155,125,"Confusion, Bullet Seed","Seed Bomb, Psychic, Ancient Power",1,regular,yes,102,yes,no,no,yes
+Alolan Exeggutor,Grass,Dragon,230,216,153,"Bullet Seed, Dragon Tail","Seed Bomb, Dragon Pulse, Solar Beam, Draco Meteor*",3,regular,yes,103,yes,no,no,yes
+Exeggutor,Grass,Psychic,233,216,149,"Bullet Seed, Extrasensory, Confusion, Zen Headbutt*","Seed Bomb, Psychic, Solar Beam",3,regular,yes,103,yes,no,no,yes
+Cubone,Ground,,90,137,144,"Mud-Slap, Rock Smash","Bone Club, Dig, Bulldoze",1,regular,yes,104,yes,no,no,yes
+Alolan Marowak,Fire,Ghost,144,155,186,"Hex, Rock Smash, Fire Spin","Bone Club, Shadow Ball, Fire Blast, Flame Wheel, Shadow Bone*",3,regular,yes,105,yes,no,no,yes
+Marowak,Ground,,144,155,186,"Mud-Slap, Rock Smash","Bone Club, Dig, Earthquake, Rock Slide",3,regular,yes,105,yes,no,no,yes
+Hitmonlee,Fighting,,224,137,181,"Low Kick, Rock Smash, Double Kick","Close Combat, Low Sweep, Stone Edge, Blaze Kick, Stomp*, Brick Break*",3,regular,yes,106,yes,yes,no,yes
+Hitmonchan,Fighting,,193,137,197,"Bullet Punch, Counter, Rock Smash*","Fire Punch, Ice Punch, Thunder Punch, Close Combat, Power-Up Punch, Brick Break*",3,regular,yes,107,yes,yes,no,yes
+Lickitung,Normal,,108,207,137,"Lick, Zen Headbutt","Hyper Beam, Stomp, Power Whip, Wrap, Body Slam*",1,regular,yes,108,no,no,no,yes
+Koffing,Poison,,119,120,141,"Tackle, Infestation","Sludge, Sludge Bomb, Dark Pulse",1,regular,yes,109,yes,no,no,yes
+Galarian Weezing,Poison,Fairy,174,163,197,"Tackle, Fairy Wind","Sludge, Hyper Beam, Play Rough, Overheat, Brutal Swing",3,regular,yes,110,yes,no,no,yes
+Weezing,Poison,,174,163,197,"Tackle, Infestation, Rollout","Sludge Bomb, Shadow Ball, Dark Pulse, Thunderbolt",3,regular,yes,110,yes,no,no,yes
+Rhyhorn,Ground,Rock,140,190,127,"Mud-Slap, Rock Smash","Bulldoze, Horn Attack, Stomp",1,regular,yes,111,yes,yes,no,yes
+Rhydon,Ground,Rock,222,233,171,"Mud-Slap, Rock Smash","Surf, Earthquake, Stone Edge, Breaking Swipe, Megahorn*",1,regular,yes,112,yes,yes,no,yes
+Chansey,Normal,,60,487,128,"Pound, Zen Headbutt","Psychic, Hyper Beam, Dazzling Gleam",1,regular,yes,113,no,yes,no,yes
+Tangela,Grass,,183,163,169,"Vine Whip, Infestation","Grass Knot, Sludge Bomb, Solar Beam, Power Whip*",1,regular,yes,114,yes,no,no,yes
+Kangaskhan,Normal,,181,233,165,"Mud-Slap, Low Kick","Crunch, Earthquake, Outrage, Power-Up Punch, Brick Break*, Stomp*",3,regular,yes,115,yes,no,no,yes
+Mega Kangaskhan,Normal,,246,233,210,"Mud-Slap, Low Kick","Crunch, Earthquake, Outrage, Power-Up Punch, Brick Break*, Stomp*",4,mega,yes,115,no,no,no,yes
+Horsea,Water,,129,102,103,"Water Gun, Bubble","Bubble Beam, Dragon Pulse, Flash Cannon",1,regular,yes,116,yes,no,no,yes
+Seadra,Water,,187,146,156,"Water Gun, Dragon Breath","Aurora Beam, Dragon Pulse, Hydro Pump, Blizzard*",1,regular,yes,117,yes,no,no,yes
+Goldeen,Water,,123,128,110,"Peck, Mud Shot","Water Pulse, Horn Attack, Aqua Tail",1,regular,yes,118,no,no,no,yes
+Seaking,Water,,175,190,147,"Peck, Waterfall, Poison Jab*","Ice Beam, Water Pulse, Megahorn, Icy Wind*, Drill Run*",3,regular,yes,119,no,no,no,yes
+Staryu,Water,,137,102,112,"Tackle, Water Gun","Swift, Bubble Beam, Power Gem",1,regular,yes,120,yes,no,no,yes
+Starmie,Water,Psychic,210,155,184,"Hidden Power, Water Gun, Psywave, Tackle*","Hydro Pump, Power Gem, Psychic, Thunder, Ice Beam, Psybeam, Surf, Aqua Jet",3,regular,yes,121,yes,no,no,yes
+Mega Starmie,Water,Psychic,276,155,229,"Hidden Power, Water Gun, Psywave, Tackle*","Hydro Pump, Power Gem, Psychic, Thunder, Ice Beam, Psybeam, Surf, Aqua Jet, Liquidation+",4,mega,yes,121,no,no,no,yes
+Galarian Mr. Mime,Ice,Psychic,183,137,169,"Confusion, Zen Headbutt","Psybeam, Psychic, Ice Punch, Triple Axel",1,regular,yes,122,yes,no,no,yes
+Mr. Mime,Psychic,Fairy,192,120,205,"Confusion, Zen Headbutt, Magical Leaf, Psywave","Psybeam, Psychic, Shadow Ball",3,regular,yes,122,yes,no,no,yes
+Scyther,Bug,Flying,218,172,170,"Fury Cutter, Air Slash, Steel Wing*","Night Slash, X-Scissor, Aerial Ace, Trailblaze, Bug Buzz*",1,regular,yes,123,yes,no,no,yes
+Jynx,Ice,Psychic,223,163,151,"Frost Breath, Confusion, Pound*","Draining Kiss, Avalanche, Psyshock, Focus Blast, Ice Punch*",3,regular,yes,124,no,no,no,yes
+Electabuzz,Electric,,198,163,158,"Thunder Shock, Low Kick","Thunder Punch, Thunderbolt, Thunder",1,regular,yes,125,yes,yes,no,yes
+Magmar,Fire,,206,163,154,"Ember, Karate Chop","Fire Blast, Fire Punch, Flamethrower, Scorching Sands",1,regular,yes,126,yes,no,no,yes
+Pinsir,Bug,,238,163,182,"Rock Smash, Bug Bite, Fury Cutter","Vise Grip, X-Scissor, Close Combat, Superpower, Submission*",3,regular,yes,127,yes,no,no,yes
+Mega Pinsir,Bug,Flying,305,163,231,"Rock Smash, Bug Bite, Fury Cutter","Vise Grip, X-Scissor, Close Combat, Superpower, Submission*",4,mega,yes,127,no,no,no,yes
+Tauros,Normal,,198,181,183,"Tackle, Zen Headbutt","Horn Attack, Iron Head, Earthquake, Trailblaze",3,regular,yes,128,no,no,no,yes
+Tauros (Aqua Breed),Fighting,Water,210,181,193,"Tackle, Zen Headbutt, Double Kick","Iron Head, Earthquake, Trailblaze, Aqua Jet",3,regular,yes,128,no,no,no,yes
+Tauros (Blaze Breed),Fighting,Fire,210,181,193,"Tackle, Zen Headbutt, Double Kick","Iron Head, Earthquake, Trailblaze, Flame Charge",3,regular,yes,128,no,no,no,yes
+Tauros (Combat Breed),Fighting,,210,181,193,"Tackle, Zen Headbutt, Double Kick","Iron Head, Earthquake, Trailblaze, Close Combat",3,regular,yes,128,no,no,no,yes
+Magikarp,Water,,29,85,85,Splash,Struggle,1,regular,yes,129,yes,yes,no,yes
+Gyarados,Water,Flying,237,216,186,"Bite, Waterfall, Dragon Breath, Dragon Tail*","Hydro Pump, Crunch, Outrage, Twister, Dragon Pulse*, Aqua Tail*",3,regular,yes,130,yes,yes,no,yes
+Mega Gyarados,Water,Dark,292,216,247,"Bite, Waterfall, Dragon Breath, Dragon Tail*","Hydro Pump, Crunch, Outrage, Twister, Dragon Pulse*, Aqua Tail*",4,mega,yes,130,no,no,no,yes
+Lapras,Water,Ice,165,277,174,"Frost Breath, Water Gun, Psywave, Ice Shard*","Hydro Pump, Surf, Blizzard, Skull Bash, Sparkling Aria, Dragon Pulse*, Ice Beam*",3,regular,yes,131,yes,yes,yes,yes
+Ditto,Normal,,91,134,91,Transform,Struggle,3,regular,yes,132,no,no,no,yes
+Eevee,Normal,,104,146,114,"Quick Attack, Tackle","Dig, Swift, Last Resort*, Body Slam*",1,regular,yes,133,no,yes,no,yes
+Vaporeon,Water,,205,277,161,Water Gun,"Water Pulse, Hydro Pump, Aqua Tail, Liquidation, Last Resort*, Scald*",3,regular,yes,134,no,yes,no,yes
+Jolteon,Electric,,232,163,182,"Thunder Shock, Volt Switch","Discharge, Thunderbolt, Thunder, Last Resort*, Zap Cannon*",3,regular,yes,135,no,yes,no,yes
+Flareon,Fire,,246,163,179,"Ember, Fire Spin","Fire Blast, Flamethrower, Overheat, Last Resort*, Heat Wave*, Superpower*",3,regular,yes,136,no,yes,no,yes
+Porygon,Normal,,153,163,136,"Charge Beam, Hidden Power, Tackle*, Zen Headbutt*","Solar Beam, Hyper Beam, Zap Cannon, Signal Beam*, Psybeam*, Discharge*",1,regular,yes,137,yes,no,no,yes
+Omanyte,Rock,Water,155,111,153,"Water Gun, Mud Shot","Ancient Power, Bubble Beam, Rock Blast, Rock Tomb*, Brine*",1,regular,yes,138,yes,yes,no,yes
+Omastar,Rock,Water,207,172,201,"Mud Shot, Water Gun, Rock Throw*","Ancient Power, Hydro Pump, Rock Blast, Rock Slide*",3,regular,yes,139,yes,yes,no,yes
+Kabuto,Rock,Water,148,102,140,"Scratch, Mud Shot","Ancient Power, Aqua Jet, Rock Tomb",1,regular,yes,140,yes,yes,no,yes
+Kabutops,Rock,Water,220,155,186,"Mud Shot, Rock Smash, Waterfall, Fury Cutter*","Ancient Power, Water Pulse, Stone Edge, Aqua Jet",3,regular,yes,141,yes,yes,no,yes
+Aerodactyl,Rock,Flying,221,190,159,"Steel Wing, Bite, Rock Throw, Dragon Breath","Ancient Power, Iron Head, Hyper Beam, Rock Slide, Earth Power",3,regular,yes,142,yes,no,no,yes
+Mega Aerodactyl,Rock,Flying,292,190,210,"Steel Wing, Bite, Rock Throw, Dragon Breath","Ancient Power, Iron Head, Hyper Beam, Rock Slide, Earth Power",4,mega,yes,142,no,no,no,yes
+Snorlax,Normal,,190,330,169,"Zen Headbutt, Lick, Yawn*","Heavy Slam, Hyper Beam, Earthquake, Outrage, Skull Bash, Body Slam, Superpower",3,regular,yes,143,yes,no,yes,yes
+Articuno,Ice,Flying,192,207,236,"Frost Breath, Ice Shard, Powder Snow","Ice Beam, Icy Wind, Blizzard, Ancient Power, Triple Axel, Hurricane*",5,legendary,yes,144,yes,yes,no,yes
+Galarian Articuno,Psychic,Flying,250,207,197,"Confusion, Psycho Cut","Future Sight, Ancient Power, Brave Bird, Fly",5,legendary,yes,144,yes,no,no,no
+Galarian Zapdos,Fighting,Flying,252,207,189,"Counter, Low Kick","Close Combat, Ancient Power, Brave Bird, Fly",5,legendary,yes,145,yes,no,no,no
+Zapdos,Electric,Flying,253,207,185,"Charge Beam, Thunder Shock*","Zap Cannon, Thunderbolt, Thunder, Ancient Power, Drill Peck, Heat Wave",5,legendary,yes,145,yes,yes,no,yes
+Galarian Moltres,Dark,Flying,202,207,231,"Sucker Punch, Wing Attack","Payback, Ancient Power, Brave Bird, Fly",5,legendary,yes,146,yes,no,no,no
+Moltres,Fire,Flying,251,207,181,"Fire Spin, Wing Attack","Fire Blast, Heat Wave, Overheat, Ancient Power, Fly, Sky Attack*",5,legendary,yes,146,yes,yes,no,yes
+Dratini,Dragon,,119,121,91,"Dragon Breath, Iron Tail","Wrap, Twister, Aqua Tail",1,regular,yes,147,yes,no,no,yes
+Dragonair,Dragon,,163,156,135,"Dragon Breath, Iron Tail","Wrap, Aqua Tail, Dragon Pulse, Body Slam",1,regular,yes,148,yes,no,no,yes
+Dragonite,Dragon,Flying,263,209,198,"Dragon Tail, Steel Wing, Dragon Breath","Hurricane, Hyper Beam, Outrage, Dragon Claw, Superpower, Thunder Punch, Draco Meteor*, Dragon Pulse*",3,regular,yes,149,yes,no,no,yes
+Mega Dragonite,Dragon,Flying,299,209,255,"Dragon Tail, Steel Wing, Dragon Breath","Hurricane, Hyper Beam, Outrage, Dragon Claw, Superpower, Thunder Punch, Draco Meteor*, Dragon Pulse*, Outrage+",4,mega,yes,149,no,no,no,yes
+Armored Mewtwo,Psychic,,182,214,278,"Confusion, Iron Tail","Rock Slide, Dynamic Punch, Earthquake, Future Sight, Psystrike*",5,legendary,yes,150,yes,no,no,yes
+Mewtwo,Psychic,,300,214,182,"Psycho Cut, Confusion, Counter*","Psychic, Thunderbolt, Ice Beam, Focus Blast, Flamethrower, Psystrike*, Shadow Ball*, Hyper Beam*",5,legendary,yes,150,yes,no,no,yes
+Mega Mewtwo X,Psychic,Fighting,399,228,215,"Psycho Cut, Confusion, Counter*","Psychic, Thunderbolt, Ice Beam, Focus Blast, Flamethrower, Psystrike*, Shadow Ball*, Hyper Beam*, Dynamic Punch+",4,mega,yes,150,no,no,no,yes
+Mega Mewtwo Y,Psychic,,413,228,223,"Psycho Cut, Confusion, Counter*","Psychic, Thunderbolt, Ice Beam, Focus Blast, Flamethrower, Psystrike*, Shadow Ball*, Hyper Beam*, Future Sight+",4,mega,yes,150,no,no,no,yes
+Mew,Psychic,,210,225,210,"Pound, Steel Wing, Charge Beam, Shadow Claw, Volt Switch, Struggle Bug, Frost Breath, Dragon Tail, Infestation, Poison Jab, Rock Smash, Snarl, Cut, Waterfall","Psychic, Ancient Power, Dragon Claw, Psyshock, Ice Beam, Blizzard, Hyper Beam, Solar Beam, Thunderbolt, Thunder, Flame Charge, Low Sweep, Overheat, Focus Blast, Energy Ball, Stone Edge, Gyro Ball, Bulldoze, Rock Slide, Grass Knot, Flash Cannon, Wild Charge, Dark Pulse, Dazzling Gleam, Surf",5,mythical,yes,151,no,no,no,no
+Chikorita,Grass,,92,128,122,"Vine Whip, Tackle, Magical Leaf","Energy Ball, Grass Knot, Body Slam",1,regular,yes,152,yes,no,no,yes
+Bayleef,Grass,,122,155,155,"Razor Leaf, Tackle, Magical Leaf","Energy Ball, Grass Knot, Ancient Power",1,regular,yes,153,yes,no,no,yes
+Meganium,Grass,,168,190,202,"Razor Leaf, Vine Whip, Magical Leaf","Petal Blizzard, Solar Beam, Earthquake, Frenzy Plant*",3,regular,yes,154,yes,no,no,yes
+Mega Meganium,Grass,Fairy,168,190,202,"Razor Leaf, Vine Whip, Magical Leaf","Petal Blizzard, Solar Beam, Earthquake, Frenzy Plant*",4,mega,no,154,no,no,no,no
+Cyndaquil,Fire,,116,118,93,"Ember, Tackle","Flame Charge, Swift, Flamethrower",1,regular,yes,155,yes,no,no,yes
+Quilava,Fire,,158,151,126,"Ember, Tackle","Flame Charge, Dig, Flamethrower",1,regular,yes,156,yes,no,no,yes
+Hisuian Typhlosion,Fire,Ghost,238,177,172,"Hex, Ember","Fire Punch, Wild Charge, Shadow Ball, Overheat, Night Shade",3,regular,yes,157,yes,no,no,yes
+Typhlosion,Fire,,223,186,173,"Ember, Shadow Claw, Incinerate","Fire Blast, Overheat, Solar Beam, Thunder Punch, Blast Burn*",3,regular,yes,157,yes,no,no,yes
+Totodile,Water,,117,137,109,"Water Gun, Scratch","Crunch, Aqua Jet, Water Pulse",1,regular,yes,158,yes,no,no,yes
+Croconaw,Water,,150,163,142,"Water Gun, Scratch","Crunch, Ice Punch, Water Pulse",1,regular,yes,159,yes,no,no,yes
+Feraligatr,Water,,205,198,188,"Waterfall, Bite, Ice Fang, Shadow Claw, Water Gun*","Crunch, Hydro Pump, Ice Beam, Hydro Cannon*",3,regular,yes,160,yes,no,no,yes
+Mega Feraligatr,Water,Dragon,205,198,188,"Waterfall, Bite, Ice Fang, Shadow Claw, Water Gun*","Crunch, Hydro Pump, Ice Beam, Hydro Cannon*",4,mega,no,160,no,no,no,no
+Sentret,Normal,,79,111,73,"Scratch, Quick Attack","Dig, Brick Break, Grass Knot",1,regular,yes,161,no,no,no,yes
+Furret,Normal,,148,198,125,"Quick Attack, Sucker Punch","Dig, Brick Break, Hyper Beam, Swift, Trailblaze",3,regular,yes,162,no,no,no,yes
+Hoothoot,Normal,Flying,67,155,88,"Feint Attack, Peck","Aerial Ace, Sky Attack, Night Shade",1,regular,yes,163,yes,yes,no,yes
+Noctowl,Normal,Flying,145,225,156,"Wing Attack, Extrasensory","Psychic, Sky Attack, Night Shade, Shadow Ball",3,regular,yes,164,yes,yes,no,yes
+Ledyba,Bug,Flying,72,120,118,"Tackle, Bug Bite","Silver Wind, Swift, Aerial Ace",1,regular,yes,165,yes,no,no,yes
+Ledian,Bug,Flying,107,146,179,"Struggle Bug, Bug Bite, Counter, Rollout","Bug Buzz, Silver Wind, Aerial Ace, Dynamic Punch, Acrobatics",3,regular,yes,166,yes,no,no,yes
+Spinarak,Bug,Poison,105,120,73,"Poison Sting, Bug Bite","Night Slash, Signal Beam, Cross Poison",1,regular,yes,167,no,no,no,yes
+Ariados,Bug,Poison,161,172,124,"Poison Sting, Infestation","Shadow Sneak, Megahorn, Cross Poison, Lunge, Trailblaze",3,regular,yes,168,no,no,no,yes
+Crobat,Poison,Flying,194,198,178,"Air Slash, Bite","Shadow Ball, Air Cutter, Sludge Bomb, Poison Fang, Cross Poison",3,regular,yes,169,yes,no,no,yes
+Chinchou,Water,Electric,106,181,97,"Bubble, Spark","Water Pulse, Thunderbolt, Bubble Beam",1,regular,yes,170,no,no,no,yes
+Lanturn,Water,Electric,146,268,137,"Water Gun, Charge Beam, Spark","Hydro Pump, Thunderbolt, Thunder, Surf",3,regular,yes,171,no,no,no,yes
+Pichu,Electric,,77,85,53,Thunder Shock,"Thunderbolt, Disarming Voice, Thunder Punch",1,regular,yes,172,no,no,no,yes
+Cleffa,Fairy,,75,137,79,"Pound, Zen Headbutt","Grass Knot, Psyshock, Signal Beam, Swift, Psychic*, Body Slam*",1,regular,yes,173,no,no,no,yes
+Igglybuff,Normal,Fairy,69,207,32,"Pound, Feint Attack","Wild Charge, Shadow Ball, Psychic, Swift, Body Slam*",1,regular,yes,174,no,no,no,yes
+Togepi,Fairy,,67,111,116,"Hidden Power, Peck, Zen Headbutt*","Ancient Power, Psyshock, Dazzling Gleam",1,regular,yes,175,no,no,no,yes
+Togetic,Fairy,Flying,139,146,181,"Extrasensory, Hidden Power, Fairy Wind, Steel Wing*, Zen Headbutt*","Ancient Power, Dazzling Gleam, Aerial Ace, Draining Kiss, Psyshock, Heat Wave",1,regular,yes,176,no,no,no,yes
+Natu,Psychic,Flying,134,120,89,"Peck, Quick Attack","Night Shade, Psyshock, Drill Peck",1,regular,yes,177,yes,no,no,yes
+Xatu,Psychic,Flying,192,163,146,"Air Slash, Feint Attack, Peck","Ominous Wind, Future Sight, Aerial Ace, Psyshock, Shadow Ball",3,regular,yes,178,yes,no,no,yes
+Mareep,Electric,,114,146,79,"Tackle, Thunder Shock","Body Slam, Thunderbolt, Discharge, Trailblaze",1,regular,yes,179,yes,no,no,yes
+Flaaffy,Electric,,145,172,109,"Tackle, Charge Beam","Power Gem, Thunderbolt, Discharge, Trailblaze",1,regular,yes,180,yes,no,no,yes
+Ampharos,Electric,,211,207,169,"Charge Beam, Volt Switch","Zap Cannon, Focus Blast, Thunder, Power Gem, Thunder Punch, Brutal Swing, Trailblaze, Dragon Pulse*",3,regular,yes,181,yes,no,no,yes
+Mega Ampharos,Electric,Dragon,294,207,203,"Charge Beam, Volt Switch","Zap Cannon, Focus Blast, Thunder, Power Gem, Thunder Punch, Brutal Swing, Trailblaze, Dragon Pulse*",4,mega,yes,181,no,no,no,yes
+Bellossom,Grass,,169,181,186,"Razor Leaf, Acid, Bullet Seed, Magical Leaf","Leaf Blade, Petal Blizzard, Dazzling Gleam",3,regular,yes,182,yes,no,no,yes
+Marill,Water,Fairy,37,172,93,"Tackle, Bubble","Bubble Beam, Aqua Tail, Body Slam",1,regular,yes,183,no,no,no,yes
+Azumarill,Water,Fairy,112,225,152,"Rock Smash, Bubble","Play Rough, Hydro Pump, Ice Beam",3,regular,yes,184,no,no,no,yes
+Sudowoodo,Rock,,167,172,176,"Rock Throw, Counter","Stone Edge, Earthquake, Rock Slide, Rock Tomb, Meteor Beam, Trailblaze",3,regular,yes,185,yes,no,no,yes
+Politoed,Water,,174,207,179,"Mud Shot, Bubble","Hydro Pump, Blizzard, Surf, Weather Ball (Water), Scald, Earthquake*, Ice Beam*",3,regular,yes,186,yes,no,no,yes
+Hoppip,Grass,Flying,67,111,94,"Tackle, Bullet Seed","Grass Knot, Dazzling Gleam, Seed Bomb",1,regular,yes,187,yes,no,no,yes
+Skiploom,Grass,Flying,91,146,120,"Tackle, Bullet Seed","Grass Knot, Dazzling Gleam, Energy Ball",1,regular,yes,188,yes,no,no,yes
+Jumpluff,Grass,Flying,118,181,183,"Infestation, Bullet Seed, Fairy Wind","Energy Ball, Dazzling Gleam, Solar Beam, Aerial Ace, Acrobatics*",3,regular,yes,189,yes,no,no,yes
+Aipom,Normal,,136,146,112,"Scratch, Astonish","Low Sweep, Swift, Aerial Ace",1,regular,yes,190,yes,no,no,yes
+Sunkern,Grass,,55,102,55,"Razor Leaf, Cut","Energy Ball, Grass Knot, Seed Bomb",1,regular,yes,191,no,no,no,yes
+Sunflora,Grass,,185,181,135,"Razor Leaf, Bullet Seed","Solar Beam, Petal Blizzard, Sludge Bomb, Leaf Storm",3,regular,yes,192,no,no,no,yes
+Yanma,Bug,Flying,154,163,94,"Quick Attack, Wing Attack","Ancient Power, Aerial Ace, Silver Wind",1,regular,yes,193,no,no,no,yes
+Wooper,Water,Ground,75,146,66,"Water Gun, Mud Shot","Mud Bomb, Dig, Body Slam",1,regular,yes,194,yes,no,no,yes
+Wooper (Paldea),Poison,Ground,75,146,66,"Poison Jab, Mud Shot","Sludge Wave, Dig, Body Slam",1,regular,yes,194,yes,no,no,yes
+Quagsire,Water,Ground,152,216,143,"Water Gun, Mud Shot","Sludge Bomb, Earthquake, Stone Edge, Acid Spray, Mud Bomb, Drain Punch, Aqua Tail*",3,regular,yes,195,yes,no,no,yes
+Espeon,Psychic,,261,163,175,"Confusion, Zen Headbutt","Psybeam, Psychic, Future Sight, Psychic Fangs, Last Resort*, Shadow Ball*",3,regular,yes,196,no,yes,no,yes
+Umbreon,Dark,,126,216,240,"Feint Attack, Snarl","Dark Pulse, Foul Play, Last Resort*, Psychic*",3,regular,yes,197,no,yes,no,yes
+Murkrow,Dark,Flying,175,155,87,"Peck, Feint Attack","Drill Peck, Foul Play, Dark Pulse",1,regular,yes,198,yes,no,no,yes
+Galarian Slowking,Poison,Psychic,190,216,180,"Hex, Confusion, Acid","Future Sight, Shadow Ball, Sludge Wave, Scald, Psyshock, Surf*",3,regular,yes,199,yes,no,no,yes
+Slowking,Water,Psychic,177,216,180,"Water Gun, Confusion","Blizzard, Psychic, Fire Blast, Scald, Surf*",3,regular,yes,199,yes,no,no,yes
+Misdreavus,Ghost,,167,155,154,"Astonish, Hex, Psywave","Shadow Sneak, Dark Pulse, Ominous Wind",1,regular,yes,200,yes,no,no,yes
+Unown,Psychic,,136,134,91,Hidden Power,Struggle,3,regular,yes,201,no,no,no,yes
+Wobbuffet,Psychic,,60,382,106,"Counter, Splash, Charm",Mirror Coat,3,regular,yes,202,yes,no,no,yes
+Girafarig,Normal,Psychic,182,172,133,"Tackle, Confusion, Double Kick","Psychic, Thunderbolt, Mirror Coat, Psychic Fangs, Trailblaze",3,regular,yes,203,yes,no,no,yes
+Pineco,Bug,,108,137,122,"Tackle, Bug Bite","Gyro Ball, Rock Tomb, Sand Tomb",1,regular,yes,204,yes,no,no,yes
+Forretress,Bug,Steel,161,181,205,"Bug Bite, Struggle Bug, Volt Switch","Heavy Slam, Earthquake, Rock Tomb, Sand Tomb, Mirror Shot",3,regular,yes,205,yes,no,no,yes
+Dunsparce,Normal,,131,225,128,"Bite, Astonish, Rollout","Dig, Rock Slide, Drill Run",1,regular,yes,206,no,no,no,yes
+Gligar,Ground,Flying,143,163,184,"Fury Cutter, Wing Attack","Dig, Aerial Ace, Night Slash",1,regular,yes,207,yes,no,no,yes
+Steelix,Steel,Ground,148,181,272,"Iron Tail, Dragon Tail, Thunder Fang","Earthquake, Heavy Slam, Crunch, Psychic Fangs, Breaking Swipe",3,regular,yes,208,yes,no,no,yes
+Mega Steelix,Steel,Ground,212,181,327,"Iron Tail, Dragon Tail, Thunder Fang","Earthquake, Heavy Slam, Crunch, Psychic Fangs, Breaking Swipe",4,mega,yes,208,no,no,no,yes
+Snubbull,Fairy,,137,155,85,"Tackle, Bite","Crunch, Dazzling Gleam, Brick Break",1,regular,yes,209,yes,no,no,yes
+Granbull,Fairy,,212,207,131,"Bite, Snarl, Charm","Crunch, Play Rough, Close Combat",3,regular,yes,210,yes,no,no,yes
+Hisuian Qwilfish,Dark,Poison,184,163,151,"Poison Sting, Poison Jab","Aqua Tail, Ice Beam, Sludge Bomb, Dark Pulse, Shadow Ball",1,regular,yes,211,yes,no,no,yes
+Qwilfish,Water,Poison,184,163,138,"Poison Sting, Water Gun","Aqua Tail, Ice Beam, Sludge Wave, Acid Spray, Fell Stinger, Scald, Shadow Ball",3,regular,yes,211,yes,no,no,yes
+Scizor,Bug,Steel,236,172,181,"Bullet Punch, Fury Cutter","X-Scissor, Iron Head, Night Slash, Trailblaze",3,regular,yes,212,yes,no,no,yes
+Mega Scizor,Bug,Steel,279,172,250,"Bullet Punch, Fury Cutter","X-Scissor, Iron Head, Night Slash, Trailblaze",4,mega,yes,212,no,no,no,yes
+Shuckle,Bug,Rock,17,85,396,"Struggle Bug, Rock Throw","Rock Blast, Stone Edge, Gyro Ball",3,regular,yes,213,yes,yes,no,yes
+Heracross,Bug,Fighting,234,190,179,"Counter, Struggle Bug, Fury Cutter","Megahorn, Close Combat, Earthquake, Rock Blast, Upper Hand, Rock Tomb",3,regular,yes,214,no,no,no,yes
+Mega Heracross,Bug,Fighting,334,190,223,"Counter, Struggle Bug, Fury Cutter","Megahorn, Close Combat, Earthquake, Rock Blast, Upper Hand, Rock Tomb",4,mega,yes,214,no,no,no,yes
+Hisuian Sneasel,Fighting,Poison,189,146,146,"Rock Smash, Poison Jab","Aerial Ace, Close Combat, X-Scissor",1,regular,yes,215,yes,no,no,yes
+Sneasel,Dark,Ice,189,146,146,"Ice Shard, Feint Attack","Avalanche, Ice Punch, Foul Play, Triple Axel",1,regular,yes,215,yes,yes,no,yes
+Teddiursa,Normal,,142,155,93,"Scratch, Lick","Cross Chop, Crunch, Play Rough, Trailblaze, Swift",1,regular,yes,216,yes,no,no,yes
+Ursaring,Normal,,236,207,144,"Metal Claw, Counter, Shadow Claw","Close Combat, Hyper Beam, Play Rough, Trailblaze, Swift",1,regular,yes,217,yes,no,no,yes
+Slugma,Fire,,118,120,71,"Ember, Rock Throw","Flame Burst, Flame Charge, Rock Slide",1,regular,yes,218,no,no,no,yes
+Magcargo,Fire,Rock,139,137,191,"Ember, Rock Throw, Incinerate","Heat Wave, Overheat, Stone Edge, Rock Tomb",3,regular,yes,219,no,no,no,yes
+Swinub,Ice,Ground,90,137,69,"Tackle, Powder Snow","Icy Wind, Body Slam, Rock Slide",1,regular,yes,220,yes,no,no,yes
+Piloswine,Ice,Ground,181,225,138,"Ice Shard, Powder Snow","Avalanche, Bulldoze, Stone Edge, High Horsepower, Icicle Spear",1,regular,yes,221,yes,no,no,yes
+Corsola,Water,Rock,118,146,156,"Tackle, Bubble","Rock Blast, Power Gem, Bubble Beam",3,regular,yes,222,no,no,no,yes
+Galarian Corsola,Ghost,,116,155,182,"Tackle, Astonish","Rock Blast, Power Gem, Night Shade",1,regular,yes,222,no,no,no,yes
+Remoraid,Water,,127,111,69,"Water Gun, Mud Shot","Aurora Beam, Water Pulse, Rock Blast",1,regular,yes,223,no,no,no,yes
+Octillery,Water,,197,181,141,"Water Gun, Mud Shot, Lock-On","Gunk Shot, Water Pulse, Aurora Beam, Acid Spray, Octazooka",3,regular,yes,224,no,no,no,yes
+Delibird,Ice,Flying,128,128,90,Present,"Ice Punch, Icy Wind, Aerial Ace, Fly, Triple Axel",3,regular,yes,225,yes,no,no,yes
+Mantine,Water,Flying,148,163,226,"Bubble, Wing Attack, Bullet Seed","Water Pulse, Ice Beam, Aerial Ace, Bubble Beam, Twister",3,regular,yes,226,no,no,no,yes
+Skarmory,Steel,Flying,148,163,226,"Steel Wing, Air Slash","Brave Bird, Sky Attack, Flash Cannon",3,regular,yes,227,yes,no,no,yes
+Mega Skarmory,Steel,Flying,273,163,228,"Steel Wing, Air Slash","Brave Bird, Sky Attack, Flash Cannon, Drill Peck+",4,mega,yes,227,no,no,no,yes
+Houndour,Dark,Fire,152,128,83,"Feint Attack, Ember","Crunch, Flamethrower, Dark Pulse",1,regular,yes,228,yes,no,no,yes
+Houndoom,Dark,Fire,224,181,144,"Snarl, Fire Fang","Crunch, Fire Blast, Foul Play, Flamethrower",3,regular,yes,229,yes,no,no,yes
+Mega Houndoom,Dark,Fire,289,181,194,"Snarl, Fire Fang","Crunch, Fire Blast, Foul Play, Flamethrower, Dark Pulse+",4,mega,yes,229,no,no,no,yes
+Kingdra,Water,Dragon,194,181,194,"Waterfall, Dragon Breath, Water Gun*","Hydro Pump, Blizzard, Outrage, Octazooka, Swift, Surf",3,regular,yes,230,yes,no,no,yes
+Phanpy,Ground,,107,207,98,"Tackle, Rock Smash","Bulldoze, Rock Slide, Body Slam, Trailblaze",1,regular,yes,231,yes,no,no,yes
+Donphan,Ground,,214,207,185,"Tackle, Counter, Mud-Slap, Charm","Earthquake, Heavy Slam, Play Rough, Body Slam, Trailblaze",3,regular,yes,232,yes,no,no,yes
+Porygon2,Normal,,198,198,180,"Hidden Power, Charge Beam, Lock-On","Solar Beam, Hyper Beam, Zap Cannon, Tri Attack",1,regular,yes,233,yes,no,no,yes
+Stantler,Normal,,192,177,131,"Tackle, Zen Headbutt","Stomp, Wild Charge, Megahorn",3,regular,yes,234,yes,no,no,yes
+Tyrogue,Fighting,,64,111,64,"Rock Smash, Tackle","Brick Break, Rock Slide, Low Sweep",1,regular,yes,236,no,no,no,yes
+Hitmontop,Fighting,,173,137,207,"Rock Smash, Counter","Close Combat, Gyro Ball, Stone Edge, Triple Axel",3,regular,yes,237,yes,yes,no,yes
+Smoochum,Ice,Psychic,153,128,91,"Powder Snow, Pound, Frost Breath*","Ice Beam, Ice Punch, Psyshock",1,regular,yes,238,no,no,no,yes
+Elekid,Electric,,135,128,101,"Thunder Shock, Low Kick","Thunder Punch, Brick Break, Discharge, Thunderbolt*",1,regular,yes,239,no,no,no,yes
+Magby,Fire,,151,128,99,"Ember, Karate Chop","Brick Break, Fire Punch, Flame Burst, Flamethrower*",1,regular,yes,240,no,no,no,yes
+Miltank,Normal,,157,216,193,"Tackle, Zen Headbutt, Rollout","Stomp, Body Slam, Gyro Ball, Thunderbolt, Ice Beam",3,regular,yes,241,no,no,no,yes
+Blissey,Normal,,129,496,169,"Pound, Zen Headbutt","Psychic, Hyper Beam, Dazzling Gleam, Wild Charge*",3,regular,yes,242,no,yes,no,yes
+Raikou,Electric,,241,207,195,"Thunder Shock, Volt Switch","Thunder, Thunderbolt, Wild Charge, Shadow Ball, Aura Sphere",5,legendary,yes,243,yes,yes,no,yes
+Entei,Fire,,235,251,171,"Fire Spin, Fire Fang","Flamethrower, Fire Blast, Overheat, Iron Head, Flame Charge, Scorching Sands",5,legendary,yes,244,yes,yes,no,yes
+Suicune,Water,,180,225,235,"Extrasensory, Snarl, Ice Fang, Water Gun, Hidden Power*","Hydro Pump, Bubble Beam, Water Pulse, Ice Beam, Scald",5,legendary,yes,245,yes,yes,no,yes
+Larvitar,Rock,Ground,115,137,93,"Bite, Rock Smash","Stomp, Crunch, Ancient Power",1,regular,yes,246,yes,no,no,yes
+Pupitar,Rock,Ground,155,172,133,"Bite, Rock Smash","Dig, Crunch, Ancient Power",1,regular,yes,247,yes,no,no,yes
+Tyranitar,Rock,Dark,251,225,207,"Bite, Iron Tail, Dragon Breath, Smack Down*","Fire Blast, Crunch, Stone Edge, Brutal Swing",3,regular,yes,248,yes,no,no,yes
+Mega Tyranitar,Rock,Dark,309,225,276,"Bite, Iron Tail, Dragon Breath, Smack Down*","Fire Blast, Crunch, Stone Edge, Brutal Swing",4,mega,yes,248,no,no,no,yes
+Lugia,Psychic,Flying,193,235,310,"Extrasensory, Dragon Tail","Sky Attack, Hydro Pump, Future Sight, Fly, Aeroblast*",5,legendary,yes,249,yes,yes,no,yes
+Ho-Oh,Fire,Flying,239,214,244,"Extrasensory, Steel Wing, Hidden Power, Incinerate","Brave Bird, Fire Blast, Solar Beam, Earthquake*, Sacred Fire*",5,legendary,yes,250,yes,yes,no,yes
+Celebi,Psychic,Grass,210,225,210,"Confusion, Charge Beam, Magical Leaf*","Hyper Beam, Psychic, Dazzling Gleam, Seed Bomb, Leaf Storm, Aura Sphere",5,mythical,yes,251,no,no,no,no
+Treecko,Grass,,124,120,94,"Pound, Bullet Seed","Energy Ball, Aerial Ace, Grass Knot",1,regular,yes,252,yes,no,no,yes
+Grovyle,Grass,,172,137,120,"Quick Attack, Bullet Seed","Leaf Blade, Aerial Ace, Grass Knot",1,regular,yes,253,yes,no,no,yes
+Sceptile,Grass,,223,172,169,"Fury Cutter, Bullet Seed","Leaf Blade, Aerial Ace, Earthquake, Dragon Claw, Breaking Swipe, Frenzy Plant*",3,regular,yes,254,yes,no,no,yes
+Mega Sceptile,Grass,Dragon,320,172,186,"Fury Cutter, Bullet Seed","Leaf Blade, Aerial Ace, Earthquake, Dragon Claw, Breaking Swipe, Frenzy Plant*",4,mega,yes,254,no,no,no,yes
+Torchic,Fire,,130,128,87,"Scratch, Ember","Flame Charge, Flamethrower, Rock Tomb",1,regular,yes,255,yes,no,no,yes
+Combusken,Fire,Fighting,163,155,115,"Peck, Ember","Flame Charge, Flamethrower, Rock Slide",1,regular,yes,256,yes,no,no,yes
+Blaziken,Fire,Fighting,240,190,141,"Counter, Fire Spin, Ember","Focus Blast, Overheat, Brave Bird, Blaze Kick, Aura Sphere, Blast Burn*, Stone Edge*",3,regular,yes,257,yes,no,no,yes
+Mega Blaziken,Fire,Fighting,329,190,168,"Counter, Fire Spin, Ember","Focus Blast, Overheat, Brave Bird, Blaze Kick, Aura Sphere, Blast Burn*, Stone Edge*",4,mega,yes,257,no,no,no,yes
+Mudkip,Water,,126,137,93,"Tackle, Water Gun","Dig, Sludge, Stomp",1,regular,yes,258,yes,no,no,yes
+Marshtomp,Water,Ground,156,172,133,"Mud Shot, Water Gun","Mud Bomb, Sludge, Surf",1,regular,yes,259,yes,no,no,yes
+Swampert,Water,Ground,208,225,175,"Mud Shot, Water Gun","Earthquake, Sludge Wave, Surf, Muddy Water, Sludge, Hydro Cannon*",3,regular,yes,260,yes,no,no,yes
+Mega Swampert,Water,Ground,283,225,218,"Mud Shot, Water Gun","Earthquake, Sludge Wave, Surf, Muddy Water, Sludge, Hydro Cannon*",4,mega,yes,260,no,no,no,yes
+Poochyena,Dark,,96,111,61,"Tackle, Snarl","Crunch, Dig, Poison Fang",1,regular,yes,261,yes,no,no,yes
+Mightyena,Dark,,171,172,132,"Bite, Fire Fang, Thunder Fang, Ice Fang, Sucker Punch","Crunch, Play Rough, Poison Fang",3,regular,yes,262,yes,no,no,yes
+Galarian Zigzagoon,Dark,Normal,58,116,80,"Tackle, Take Down","Dig, Body Slam, Swift",1,regular,yes,263,yes,no,no,yes
+Zigzagoon,Normal,,58,116,80,"Tackle, Rock Smash, Sand Attack","Dig, Grass Knot, Thunderbolt",1,regular,yes,263,yes,no,no,yes
+Galarian Linoone,Dark,Normal,142,186,128,"Snarl, Lick","Dig, Body Slam, Gunk Shot",1,regular,yes,264,yes,no,no,yes
+Linoone,Normal,,142,186,128,"Shadow Claw, Tackle, Sand Attack","Dig, Grass Knot, Thunder, Swift",3,regular,yes,264,yes,no,no,yes
+Wurmple,Bug,,75,128,59,"Tackle, Bug Bite",Struggle,1,regular,yes,265,no,no,no,yes
+Silcoon,Bug,,60,137,77,"Poison Sting, Bug Bite",Struggle,1,regular,yes,266,no,no,no,yes
+Beautifly,Bug,Flying,189,155,98,"Struggle Bug, Infestation","Silver Wind, Air Cutter, Bug Buzz",3,regular,yes,267,no,no,no,yes
+Cascoon,Bug,,60,137,77,"Poison Sting, Bug Bite",Struggle,1,regular,yes,268,no,no,no,yes
+Dustox,Bug,Poison,98,155,162,"Struggle Bug, Confusion","Silver Wind, Sludge Bomb, Bug Buzz",3,regular,yes,269,no,no,no,yes
+Lotad,Water,Grass,71,120,77,"Water Gun, Razor Leaf","Bubble Beam, Energy Ball, Scald",1,regular,yes,270,no,no,no,yes
+Lombre,Water,Grass,112,155,119,"Bubble, Razor Leaf","Bubble Beam, Ice Beam, Grass Knot, Scald",1,regular,yes,271,no,no,no,yes
+Ludicolo,Water,Grass,173,190,176,"Bubble, Razor Leaf, Astonish","Hydro Pump, Blizzard, Solar Beam, Ice Beam, Energy Ball, Leaf Storm, Scald, Weather Ball (Water)",3,regular,yes,272,no,no,no,yes
+Seedot,Grass,,71,120,77,"Bullet Seed, Quick Attack","Energy Ball, Grass Knot, Foul Play",1,regular,yes,273,yes,no,no,yes
+Nuzleaf,Grass,Dark,134,172,78,"Razor Leaf, Feint Attack","Leaf Blade, Grass Knot, Foul Play",1,regular,yes,274,yes,no,no,yes
+Shiftry,Grass,Dark,200,207,121,"Razor Leaf, Feint Attack, Snarl, Bullet Seed*","Leaf Blade, Hurricane, Foul Play, Leaf Tornado",3,regular,yes,275,yes,no,no,yes
+Taillow,Normal,Flying,106,120,61,"Peck, Quick Attack",Aerial Ace,1,regular,yes,276,yes,no,no,yes
+Swellow,Normal,Flying,185,155,124,"Wing Attack, Steel Wing","Aerial Ace, Brave Bird, Sky Attack",3,regular,yes,277,yes,no,no,yes
+Wingull,Water,Flying,106,120,61,"Water Gun, Quick Attack","Water Pulse, Air Cutter, Ice Beam",1,regular,yes,278,no,no,no,yes
+Pelipper,Water,Flying,175,155,174,"Water Gun, Wing Attack","Hydro Pump, Hurricane, Blizzard, Weather Ball (Water)",3,regular,yes,279,no,no,no,yes
+Ralts,Psychic,Fairy,79,99,59,"Confusion, Charge Beam","Psyshock, Disarming Voice, Shadow Sneak",1,regular,yes,280,yes,yes,no,yes
+Kirlia,Psychic,Fairy,117,116,90,"Confusion, Charge Beam, Magical Leaf","Psychic, Disarming Voice, Shadow Sneak, Triple Axel, Draining Kiss",1,regular,yes,281,yes,yes,no,yes
+Gardevoir,Psychic,Fairy,237,169,195,"Confusion, Charge Beam, Charm, Magical Leaf","Psychic, Dazzling Gleam, Shadow Ball, Triple Axel, Synchronoise*",3,regular,yes,282,yes,yes,no,yes
+Mega Gardevoir,Psychic,Fairy,326,169,229,"Confusion, Charge Beam, Charm, Magical Leaf","Psychic, Dazzling Gleam, Shadow Ball, Triple Axel, Synchronoise*",4,mega,yes,282,no,no,no,yes
+Surskit,Bug,Water,93,120,87,"Bubble, Bug Bite","Aqua Jet, Bubble Beam, Signal Beam",1,regular,yes,283,no,no,no,yes
+Masquerain,Bug,Flying,192,172,150,"Infestation, Air Slash","Air Cutter, Ominous Wind, Silver Wind, Bubble Beam, Lunge",3,regular,yes,284,no,no,no,yes
+Shroomish,Grass,,74,155,110,"Tackle, Bullet Seed","Seed Bomb, Grass Knot, Energy Ball",1,regular,yes,285,no,no,no,yes
+Breloom,Grass,Fighting,241,155,144,"Counter, Bullet Seed, Force Palm","Dynamic Punch, Seed Bomb, Sludge Bomb, Grass Knot*",3,regular,yes,286,no,no,no,yes
+Slakoth,Normal,,104,155,92,Yawn,"Body Slam, Night Slash, Brick Break",1,regular,yes,287,yes,no,no,yes
+Vigoroth,Normal,,159,190,145,"Scratch, Counter","Body Slam, Bulldoze, Brick Break, Rock Slide",1,regular,yes,288,yes,no,no,yes
+Slaking,Normal,,290,284,166,Yawn,"Hyper Beam, Play Rough, Earthquake, Body Slam*",3,regular,yes,289,yes,no,no,yes
+Nincada,Bug,Ground,80,104,126,"Scratch, Bug Bite","Night Slash, Bug Buzz, Aerial Ace",1,regular,yes,290,no,no,no,yes
+Ninjask,Bug,Flying,199,156,112,"Fury Cutter, Metal Claw","Shadow Ball, Bug Buzz, Aerial Ace",3,regular,yes,291,no,no,no,yes
+Shedinja,Bug,Ghost,153,1,73,"Bug Bite, Shadow Claw, Struggle Bug*","Shadow Sneak, Aerial Ace, Dig",3,regular,yes,292,no,no,no,yes
+Whismur,Normal,,92,162,42,"Pound, Astonish","Stomp, Disarming Voice, Flamethrower",1,regular,yes,293,yes,no,no,yes
+Loudred,Normal,,134,197,81,"Bite, Rock Smash","Stomp, Disarming Voice, Flamethrower",1,regular,yes,294,yes,no,no,yes
+Exploud,Normal,,179,232,137,"Bite, Astonish","Crunch, Disarming Voice, Fire Blast, Boomburst",3,regular,yes,295,yes,no,no,yes
+Makuhita,Fighting,,99,176,54,"Rock Smash, Tackle","Heavy Slam, Low Sweep, Cross Chop, Upper Hand",1,regular,yes,296,yes,no,no,yes
+Hariyama,Fighting,,209,302,114,"Counter, Bullet Punch, Force Palm","Heavy Slam, Close Combat, Dynamic Punch, Superpower, Upper Hand",3,regular,yes,297,yes,no,no,yes
+Azurill,Normal,Fairy,36,137,71,"Splash, Bubble","Bubble Beam, Ice Beam, Body Slam",1,regular,yes,298,no,no,no,yes
+Nosepass,Rock,,82,102,215,"Rock Throw, Spark","Rock Blast, Rock Slide, Thunderbolt",1,regular,yes,299,yes,no,no,yes
+Skitty,Normal,,84,137,79,"Feint Attack, Tackle","Dig, Disarming Voice, Wild Charge",1,regular,yes,300,no,no,no,yes
+Delcatty,Normal,,132,172,127,"Feint Attack, Zen Headbutt, Charm","Play Rough, Disarming Voice, Wild Charge",3,regular,yes,301,no,no,no,yes
+Sableye,Dark,Ghost,141,137,136,"Shadow Claw, Feint Attack","Power Gem, Foul Play, Shadow Sneak, Dazzling Gleam, Drain Punch",3,regular,yes,302,yes,yes,no,yes
+Mega Sableye,Dark,Ghost,151,137,216,"Shadow Claw, Feint Attack","Power Gem, Foul Play, Shadow Sneak, Dazzling Gleam, Drain Punch, Night Shade+",4,mega,yes,302,no,no,no,yes
+Mawile,Steel,Fairy,155,137,141,"Bite, Astonish, Ice Fang, Fire Fang, Fairy Wind","Play Rough, Vise Grip, Iron Head, Power-Up Punch",3,regular,yes,303,yes,no,no,yes
+Mega Mawile,Steel,Fairy,188,137,217,"Bite, Astonish, Ice Fang, Fire Fang, Fairy Wind","Play Rough, Vise Grip, Iron Head, Power-Up Punch",4,mega,yes,303,no,no,no,yes
+Aron,Steel,Rock,121,137,141,"Tackle, Metal Claw, Metal Sound","Iron Head, Rock Tomb, Body Slam",1,regular,yes,304,yes,no,no,yes
+Lairon,Steel,Rock,158,155,198,"Metal Claw, Iron Tail, Metal Sound","Body Slam, Rock Slide, Heavy Slam, Rock Tomb",1,regular,yes,305,yes,no,no,yes
+Aggron,Steel,Rock,198,172,257,"Dragon Tail, Iron Tail, Smack Down, Metal Sound","Thunder, Stone Edge, Heavy Slam, Rock Tomb, Meteor Beam",3,regular,yes,306,yes,no,no,yes
+Mega Aggron,Steel,,247,172,331,"Dragon Tail, Iron Tail, Smack Down, Metal Sound","Thunder, Stone Edge, Heavy Slam, Rock Tomb, Meteor Beam",4,mega,yes,306,no,no,no,yes
+Meditite,Fighting,Psychic,78,102,107,"Confusion, Rock Smash","Ice Punch, Psyshock, Low Sweep",1,regular,yes,307,no,no,no,yes
+Medicham,Fighting,Psychic,121,155,152,"Psycho Cut, Counter","Ice Punch, Psychic, Dynamic Punch, Power-Up Punch",3,regular,yes,308,no,no,no,yes
+Mega Medicham,Fighting,Psychic,205,155,179,"Psycho Cut, Counter","Ice Punch, Psychic, Dynamic Punch, Power-Up Punch",4,mega,yes,308,no,no,no,yes
+Electrike,Electric,,123,120,78,"Quick Attack, Spark","Thunderbolt, Discharge, Swift",1,regular,yes,309,yes,no,no,yes
+Manectric,Electric,,215,172,127,"Snarl, Charge Beam, Thunder Fang","Thunder, Wild Charge, Flame Burst, Overheat, Psychic Fangs",3,regular,yes,310,yes,no,no,yes
+Mega Manectric,Electric,,286,172,179,"Snarl, Charge Beam, Thunder Fang","Thunder, Wild Charge, Flame Burst, Overheat, Psychic Fangs, Discharge+",4,mega,yes,310,no,no,no,yes
+Plusle,Electric,,167,155,129,"Spark, Quick Attack","Thunderbolt, Discharge, Swift, Grass Knot",3,regular,yes,311,no,no,no,yes
+Minun,Electric,,147,155,150,"Spark, Quick Attack","Thunderbolt, Discharge, Swift, Grass Knot",3,regular,yes,312,no,no,no,yes
+Volbeat,Bug,,143,163,166,"Struggle Bug, Tackle","Signal Beam, Bug Buzz, Thunderbolt",3,regular,yes,313,no,no,no,yes
+Illumise,Bug,,143,163,166,"Struggle Bug, Tackle","Silver Wind, Bug Buzz, Dazzling Gleam",3,regular,yes,314,no,no,no,yes
+Roselia,Grass,Poison,186,137,131,"Poison Jab, Razor Leaf, Magical Leaf","Petal Blizzard, Sludge Bomb, Dazzling Gleam",1,regular,yes,315,no,no,no,yes
+Gulpin,Poison,,80,172,99,"Pound, Rock Smash","Sludge, Gunk Shot, Ice Beam",1,regular,yes,316,no,no,no,yes
+Swalot,Poison,,140,225,159,"Rock Smash, Infestation, Mud Shot","Gunk Shot, Sludge Bomb, Ice Beam, Acid Spray, Sludge",3,regular,yes,317,no,no,no,yes
+Carvanha,Water,Dark,171,128,39,"Bite, Snarl","Aqua Jet, Crunch, Poison Fang",1,regular,yes,318,yes,no,no,yes
+Sharpedo,Water,Dark,243,172,83,"Bite, Waterfall","Hydro Pump, Crunch, Poison Fang",3,regular,yes,319,yes,no,no,yes
+Mega Sharpedo,Water,Dark,289,172,144,"Bite, Waterfall","Hydro Pump, Crunch, Poison Fang",4,mega,yes,319,no,no,no,yes
+Wailmer,Water,,136,277,68,"Splash, Water Gun, Rollout","Heavy Slam, Water Pulse, Body Slam, Scald",1,regular,yes,320,yes,yes,no,yes
+Wailord,Water,,175,347,87,"Zen Headbutt, Water Gun, Rollout","Surf, Blizzard, Hyper Beam, Scald",3,regular,yes,321,yes,yes,no,yes
+Numel,Fire,Ground,119,155,79,"Ember, Tackle","Bulldoze, Heat Wave, Stomp",1,regular,yes,322,yes,no,no,yes
+Camerupt,Fire,Ground,194,172,136,"Ember, Rock Smash, Incinerate","Earthquake, Overheat, Solar Beam, Earth Power, Rock Tomb, Scorching Sands",3,regular,yes,323,yes,no,no,yes
+Mega Camerupt,Fire,Ground,253,172,183,"Ember, Rock Smash, Incinerate","Earthquake, Overheat, Solar Beam, Earth Power, Rock Tomb, Scorching Sands",4,mega,yes,323,no,no,no,yes
+Torkoal,Fire,,151,172,203,"Fire Spin, Ember","Overheat, Solar Beam, Earthquake, Flame Wheel",3,regular,yes,324,no,no,no,yes
+Spoink,Psychic,,125,155,122,"Splash, Zen Headbutt","Psybeam, Shadow Ball, Mirror Coat",1,regular,yes,325,yes,no,no,yes
+Grumpig,Psychic,,171,190,188,"Charge Beam, Extrasensory, Psywave","Psychic, Shadow Ball, Mirror Coat, Dynamic Punch",3,regular,yes,326,yes,no,no,yes
+Spinda,Normal,,116,155,116,"Sucker Punch, Psycho Cut","Dig, Rock Tomb, Icy Wind",3,regular,yes,327,no,no,no,yes
+Trapinch,Ground,,162,128,78,"Mud Shot, Struggle Bug, Sand Attack","Sand Tomb, Dig, Crunch, Scorching Sands",1,regular,yes,328,yes,yes,no,yes
+Vibrava,Ground,Dragon,134,137,99,"Mud Shot, Dragon Breath, Sand Attack","Sand Tomb, Bulldoze, Bug Buzz, Scorching Sands",1,regular,yes,329,yes,yes,no,yes
+Flygon,Ground,Dragon,205,190,168,"Mud Shot, Dragon Tail, Sand Attack","Earthquake, Dragon Claw, Stone Edge, Boomburst, Scorching Sands, Sand Tomb, Twister, Earth Power*",3,regular,yes,330,yes,yes,no,yes
+Cacnea,Grass,,156,137,74,"Poison Sting, Sucker Punch, Sand Attack","Grass Knot, Brick Break, Seed Bomb, Payback, Trailblaze",1,regular,yes,331,yes,no,no,yes
+Cacturne,Grass,Dark,221,172,115,"Poison Jab, Sucker Punch, Sand Attack","Dark Pulse, Dynamic Punch, Grass Knot, Payback, Trailblaze",3,regular,yes,332,yes,no,no,yes
+Swablu,Normal,Flying,76,128,132,"Peck, Astonish","Disarming Voice, Aerial Ace, Ice Beam",1,regular,yes,333,yes,no,no,yes
+Altaria,Dragon,Flying,141,181,201,"Peck, Dragon Breath","Sky Attack, Dazzling Gleam, Dragon Pulse, Flamethrower, Moonblast*",3,regular,yes,334,yes,no,no,yes
+Mega Altaria,Dragon,Fairy,222,181,218,"Peck, Dragon Breath","Sky Attack, Dazzling Gleam, Dragon Pulse, Flamethrower, Moonblast*",4,mega,yes,334,no,no,no,yes
+Zangoose,Normal,,222,177,124,"Fury Cutter, Shadow Claw","Close Combat, Night Slash, Dig",3,regular,yes,335,no,no,no,yes
+Seviper,Poison,,196,177,118,"Poison Jab, Iron Tail","Poison Fang, Crunch, Wrap",3,regular,yes,336,no,no,no,yes
+Lunatone,Rock,Psychic,178,207,153,"Rock Throw, Confusion, Psywave","Psychic, Rock Slide, Moonblast, Weather Ball (Ice)",3,regular,yes,337,no,no,no,yes
+Solrock,Rock,Psychic,178,207,153,"Rock Throw, Confusion, Psywave","Psychic, Rock Slide, Solar Beam, Weather Ball (Fire)",3,regular,yes,338,no,no,no,yes
+Barboach,Water,Ground,93,137,82,"Water Gun, Mud Shot","Aqua Tail, Ice Beam, Mud Bomb, Scald",1,regular,yes,339,yes,no,no,yes
+Whiscash,Water,Ground,151,242,141,"Water Gun, Mud Shot","Water Pulse, Blizzard, Mud Bomb, Scald",3,regular,yes,340,yes,no,no,yes
+Corphish,Water,,141,125,99,"Bubble, Rock Smash","Vise Grip, Bubble Beam, Aqua Jet, Razor Shell, Scald",1,regular,yes,341,yes,no,no,yes
+Crawdaunt,Water,Dark,224,160,142,"Waterfall, Snarl","Vise Grip, Bubble Beam, Night Slash, Crabhammer, Razor Shell, Scald",3,regular,yes,342,yes,no,no,yes
+Baltoy,Ground,Psychic,77,120,124,"Confusion, Extrasensory","Gyro Ball, Psybeam, Dig",1,regular,yes,343,yes,no,no,yes
+Claydol,Ground,Psychic,140,155,229,"Extrasensory, Confusion, Mud-Slap","Gyro Ball, Psychic, Earthquake, Earth Power, Ice Beam, Shadow Ball, Rock Tomb, Scorching Sands",3,regular,yes,344,yes,no,no,yes
+Lileep,Rock,Grass,105,165,150,"Acid, Infestation, Bullet Seed","Grass Knot, Mirror Coat, Ancient Power",1,regular,yes,345,yes,no,no,yes
+Cradily,Rock,Grass,152,200,194,"Acid, Infestation, Bullet Seed","Grass Knot, Bulldoze, Stone Edge, Rock Slide, Rock Tomb",3,regular,yes,346,yes,no,no,yes
+Anorith,Rock,Bug,176,128,100,"Struggle Bug, Scratch","Cross Poison, Aqua Jet, Ancient Power",1,regular,yes,347,yes,no,no,yes
+Armaldo,Rock,Bug,222,181,174,"Fury Cutter, Struggle Bug","Cross Poison, Water Pulse, Rock Blast, Liquidation",3,regular,yes,348,yes,no,no,yes
+Feebas,Water,,29,85,85,"Splash, Tackle",Mirror Coat,1,regular,yes,349,yes,yes,no,yes
+Milotic,Water,,192,216,219,"Waterfall, Dragon Tail","Surf, Blizzard, Hyper Beam, Wrap, Aqua Tail",3,regular,yes,350,yes,yes,no,yes
+Castform,Normal,,139,172,139,"Tackle, Hex","Hurricane, Energy Ball, Weather Ball (Rock), Weather Ball (Normal)",3,regular,yes,351,no,no,no,yes
+Castform (Rainy Form),Water,,139,172,139,"Water Gun, Tackle","Hydro Pump, Thunder, Weather Ball (Water)",3,regular,yes,351,no,no,no,yes
+Castform (Snowy Form),Ice,,139,172,139,"Powder Snow, Tackle","Blizzard, Ice Beam, Weather Ball (Ice)",3,regular,yes,351,no,no,no,yes
+Castform (Sunny Form),Fire,,139,172,139,"Ember, Tackle","Fire Blast, Solar Beam, Weather Ball (Fire)",3,regular,yes,351,no,no,no,yes
+Kecleon,Normal,,161,155,189,"Lick, Sucker Punch","Foul Play, Flamethrower, Thunder, Ice Beam, Aerial Ace, Shadow Sneak, Dynamic Punch, Thunder Punch",3,regular,yes,352,no,no,no,yes
+Shuppet,Ghost,,138,127,65,"Feint Attack, Astonish","Ominous Wind, Night Shade, Shadow Sneak",1,regular,yes,353,yes,no,no,yes
+Banette,Ghost,,218,162,126,"Hex, Shadow Claw","Shadow Ball, Dazzling Gleam, Thunder",3,regular,yes,354,yes,no,no,yes
+Mega Banette,Ghost,,312,162,160,"Hex, Shadow Claw","Shadow Ball, Dazzling Gleam, Thunder",4,mega,yes,354,no,no,no,yes
+Duskull,Ghost,,70,85,162,"Hex, Astonish","Ominous Wind, Night Shade, Shadow Sneak",1,regular,yes,355,yes,no,no,yes
+Dusclops,Ghost,,124,120,234,"Hex, Feint Attack","Shadow Punch, Ice Punch, Fire Punch, Poltergeist",1,regular,yes,356,yes,no,no,yes
+Tropius,Grass,Flying,136,223,163,"Air Slash, Razor Leaf","Stomp, Aerial Ace, Leaf Blade, Brutal Swing",3,regular,yes,357,no,no,no,yes
+Chimecho,Psychic,,175,181,170,"Extrasensory, Astonish","Energy Ball, Shadow Ball, Psyshock",3,regular,yes,358,no,no,no,yes
+Mega Chimecho,Psychic,Steel,175,181,170,"Extrasensory, Astonish","Energy Ball, Shadow Ball, Psyshock",4,mega,no,358,no,no,no,no
+Absol,Dark,,246,163,120,"Psycho Cut, Snarl","Dark Pulse, Thunder, Megahorn, Payback, Brutal Swing*",3,regular,yes,359,yes,no,no,yes
+Mega Absol,Dark,,314,163,130,"Psycho Cut, Snarl","Dark Pulse, Thunder, Megahorn, Payback, Brutal Swing*",4,mega,yes,359,no,no,no,yes
+Mega Absol Z,Dark,Ghost,246,163,120,"Psycho Cut, Snarl","Dark Pulse, Thunder, Megahorn, Payback, Brutal Swing*",4,mega,no,359,no,no,no,no
+Wynaut,Psychic,,41,216,86,"Splash, Counter",Mirror Coat,1,regular,yes,360,no,no,no,yes
+Snorunt,Ice,,95,137,95,"Powder Snow, Hex","Avalanche, Icy Wind, Shadow Ball",1,regular,yes,361,yes,no,no,yes
+Glalie,Ice,,162,190,162,"Ice Shard, Frost Breath, Rollout, Powder Snow","Avalanche, Gyro Ball, Shadow Ball",3,regular,yes,362,yes,no,no,yes
+Mega Glalie,Ice,,252,190,168,"Ice Shard, Frost Breath, Rollout, Powder Snow","Avalanche, Gyro Ball, Shadow Ball",4,mega,yes,362,no,no,no,yes
+Spheal,Ice,Water,95,172,90,"Water Gun, Rock Smash","Aurora Beam, Body Slam, Water Pulse",1,regular,yes,363,yes,yes,no,yes
+Sealeo,Ice,Water,137,207,132,"Water Gun, Powder Snow","Aurora Beam, Body Slam, Water Pulse, Surf",1,regular,yes,364,yes,yes,no,yes
+Walrein,Ice,Water,182,242,176,"Waterfall, Frost Breath, Powder Snow*","Blizzard, Earthquake, Water Pulse, Icicle Spear*",3,regular,yes,365,yes,yes,no,yes
+Clamperl,Water,,133,111,135,Water Gun,"Body Slam, Ice Beam, Water Pulse",1,regular,yes,366,no,no,no,yes
+Huntail,Water,,197,146,179,"Water Gun, Bite","Crunch, Ice Beam, Aqua Tail",3,regular,yes,367,no,no,no,yes
+Gorebyss,Water,,211,146,179,"Water Gun, Confusion","Draining Kiss, Psychic, Water Pulse",3,regular,yes,368,no,no,no,yes
+Relicanth,Water,Rock,162,225,203,"Water Gun, Zen Headbutt","Ancient Power, Aqua Tail, Hydro Pump",3,regular,yes,369,no,no,no,yes
+Luvdisc,Water,,81,125,128,"Water Gun, Splash","Draining Kiss, Water Pulse, Aqua Jet",3,regular,yes,370,no,no,no,yes
+Bagon,Dragon,,134,128,93,"Bite, Ember","Flamethrower, Twister, Crunch",1,regular,yes,371,yes,no,no,yes
+Shelgon,Dragon,,172,163,155,"Ember, Dragon Breath","Flamethrower, Dragon Pulse, Twister, Crunch",1,regular,yes,372,yes,no,no,yes
+Salamence,Dragon,Flying,277,216,168,"Dragon Tail, Fire Fang, Bite","Fire Blast, Hydro Pump, Draco Meteor, Fly, Brutal Swing, Crunch, Outrage*",3,regular,yes,373,yes,no,no,yes
+Mega Salamence,Dragon,Flying,310,216,251,"Dragon Tail, Fire Fang, Bite","Fire Blast, Hydro Pump, Draco Meteor, Fly, Brutal Swing, Crunch, Outrage*",4,mega,yes,373,no,no,no,yes
+Beldum,Steel,Psychic,96,120,132,Take Down,Iron Head,1,regular,yes,374,yes,yes,no,yes
+Metang,Steel,Psychic,138,155,176,"Zen Headbutt, Metal Claw, Fury Cutter","Psychic, Gyro Ball, Psyshock",1,regular,yes,375,yes,yes,no,yes
+Metagross,Steel,Psychic,257,190,228,"Bullet Punch, Zen Headbutt, Fury Cutter, Shadow Claw*","Psychic, Flash Cannon, Earthquake, Meteor Mash*",3,regular,yes,376,yes,yes,no,yes
+Mega Metagross,Steel,Psychic,300,190,289,"Bullet Punch, Zen Headbutt, Fury Cutter, Shadow Claw*","Psychic, Flash Cannon, Earthquake, Meteor Mash*",4,mega,yes,376,no,no,no,yes
+Regirock,Rock,,179,190,309,"Rock Throw, Rock Smash, Lock-On","Stone Edge, Zap Cannon, Focus Blast, Earthquake*",5,legendary,yes,377,yes,yes,no,yes
+Regice,Ice,,179,190,309,"Frost Breath, Rock Smash, Lock-On","Blizzard, Earthquake, Focus Blast, Thunder*",5,legendary,yes,378,yes,yes,no,yes
+Registeel,Steel,,143,190,285,"Metal Claw, Rock Smash, Lock-On","Flash Cannon, Hyper Beam, Focus Blast, Zap Cannon*",5,legendary,yes,379,yes,yes,no,yes
+Latias,Dragon,Psychic,228,190,246,"Dragon Breath, Zen Headbutt, Charm","Psychic, Outrage, Thunder, Aura Sphere, Mist Ball*",5,legendary,yes,380,yes,yes,no,yes
+Mega Latias,Dragon,Psychic,289,190,297,"Dragon Breath, Zen Headbutt, Charm","Psychic, Outrage, Thunder, Aura Sphere, Mist Ball*",4,mega,yes,380,no,no,no,yes
+Latios,Dragon,Psychic,268,190,212,"Dragon Breath, Zen Headbutt","Psychic, Dragon Claw, Solar Beam, Aura Sphere, Luster Purge*",5,legendary,yes,381,yes,yes,no,yes
+Mega Latios,Dragon,Psychic,335,190,241,"Dragon Breath, Zen Headbutt","Psychic, Dragon Claw, Solar Beam, Aura Sphere, Luster Purge*",4,mega,yes,381,no,no,no,yes
+Kyogre,Water,,270,205,228,Waterfall,"Hydro Pump, Blizzard, Thunder, Surf, Avalanche, Origin Pulse*",5,legendary,yes,382,yes,no,no,yes
+Primal Kyogre,Water,,353,218,268,Waterfall,"Hydro Pump, Blizzard, Thunder, Surf, Avalanche, Origin Pulse*",4,mega,yes,382,no,no,no,yes
+Groudon,Ground,,270,205,228,"Mud Shot, Dragon Tail","Earthquake, Fire Blast, Solar Beam, Fire Punch*, Precipice Blades*",5,legendary,yes,383,yes,no,no,yes
+Primal Groudon,Ground,Fire,353,218,268,"Mud Shot, Dragon Tail","Earthquake, Fire Blast, Solar Beam, Fire Punch*, Precipice Blades*",4,mega,yes,383,no,no,no,yes
+Rayquaza,Dragon,Flying,284,213,170,"Air Slash, Dragon Tail","Outrage, Aerial Ace, Ancient Power, Dragon Ascent, Hurricane*, Breaking Swipe*",5,legendary,yes,384,no,no,no,yes
+Mega Rayquaza,Dragon,Flying,377,227,210,"Air Slash, Dragon Tail","Outrage, Aerial Ace, Ancient Power, Dragon Ascent, Hurricane*, Breaking Swipe*",4,mega,yes,384,no,no,no,yes
+Jirachi,Steel,Psychic,210,225,210,"Confusion, Charge Beam","Dazzling Gleam, Psychic, Doom Desire, Aura Sphere",5,mythical,yes,385,no,no,no,no
+Deoxys,Psychic,,345,137,115,"Zen Headbutt, Charge Beam","Psycho Boost, Thunderbolt, Hyper Beam",5,mythical,yes,386,no,no,no,yes
+Deoxys (Attack Forme),Psychic,,414,137,46,"Zen Headbutt, Poison Jab","Psycho Boost, Zap Cannon, Dark Pulse",5,mythical,yes,386,no,no,no,yes
+Deoxys (Defense Forme),Psychic,,144,137,330,"Zen Headbutt, Counter","Psycho Boost, Thunderbolt, Rock Slide",5,mythical,yes,386,no,no,no,yes
+Deoxys (Speed Forme),Psychic,,230,137,218,"Zen Headbutt, Charge Beam","Psycho Boost, Thunderbolt, Swift",5,mythical,yes,386,no,no,no,yes
+Turtwig,Grass,,119,146,110,"Tackle, Razor Leaf","Energy Ball, Seed Bomb, Body Slam",1,regular,yes,387,yes,no,no,yes
+Grotle,Grass,,157,181,143,"Bite, Razor Leaf","Energy Ball, Solar Beam, Body Slam",1,regular,yes,388,yes,no,no,yes
+Torterra,Grass,Ground,202,216,188,"Bite, Razor Leaf, Mud-Slap","Stone Edge, Solar Beam, Earthquake, Sand Tomb, Frenzy Plant*",3,regular,yes,389,yes,no,no,yes
+Chimchar,Fire,,113,127,86,"Ember, Scratch","Flame Wheel, Flamethrower, Flame Charge",1,regular,yes,390,yes,no,no,yes
+Monferno,Fire,Fighting,158,162,105,"Ember, Rock Smash","Flame Wheel, Flamethrower, Low Sweep",1,regular,yes,391,yes,no,no,yes
+Infernape,Fire,Fighting,222,183,151,"Fire Spin, Rock Smash","Solar Beam, Flamethrower, Close Combat, Blast Burn*",3,regular,yes,392,yes,no,no,yes
+Piplup,Water,,112,142,102,"Bubble, Pound","Bubble Beam, Drill Peck, Icy Wind",1,regular,yes,393,yes,no,no,yes
+Prinplup,Water,,150,162,139,"Bubble, Metal Claw","Bubble Beam, Hydro Pump, Icy Wind",1,regular,yes,394,yes,no,no,yes
+Empoleon,Water,Steel,210,197,186,"Waterfall, Metal Claw, Steel Wing, Metal Sound","Hydro Pump, Blizzard, Flash Cannon, Drill Peck, Hydro Cannon*",3,regular,yes,395,yes,no,no,yes
+Starly,Normal,Flying,101,120,58,"Tackle, Quick Attack, Sand Attack","Aerial Ace, Brave Bird, Fly",1,regular,yes,396,yes,no,no,yes
+Staravia,Normal,Flying,142,146,94,"Wing Attack, Quick Attack, Sand Attack","Aerial Ace, Brave Bird, Heat Wave, Fly",1,regular,yes,397,yes,no,no,yes
+Staraptor,Normal,Flying,234,198,140,"Wing Attack, Quick Attack, Sand Attack, Gust*","Brave Bird, Heat Wave, Close Combat, Fly",3,regular,yes,398,yes,no,no,yes
+Mega Staraptor,Fighting,Flying,278,198,207,"Wing Attack, Quick Attack, Sand Attack, Gust*","Brave Bird, Heat Wave, Close Combat, Fly, Brave Bird+",4,mega,yes,398,no,no,no,yes
+Bidoof,Normal,,80,153,73,"Tackle, Take Down","Hyper Fang, Crunch, Grass Knot, Shadow Ball*, Thunderbolt*, Ice Beam*, Superpower*",1,regular,yes,399,yes,no,no,yes
+Bibarel,Normal,Water,162,188,119,"Water Gun, Take Down, Rollout","Hyper Fang, Hyper Beam, Surf",3,regular,yes,400,yes,no,no,yes
+Kricketot,Bug,,45,114,74,"Struggle Bug, Bug Bite",Struggle,1,regular,yes,401,no,no,no,yes
+Kricketune,Bug,,160,184,100,"Struggle Bug, Fury Cutter","Bug Buzz, X-Scissor, Aerial Ace",3,regular,yes,402,no,no,no,yes
+Shinx,Electric,,117,128,64,"Tackle, Spark","Discharge, Thunderbolt, Swift",1,regular,yes,403,yes,no,no,yes
+Luxio,Electric,,159,155,95,"Spark, Bite","Thunderbolt, Wild Charge, Crunch",1,regular,yes,404,yes,no,no,yes
+Luxray,Electric,,232,190,156,"Spark, Snarl, Hidden Power","Hyper Beam, Wild Charge, Crunch, Psychic Fangs*",3,regular,yes,405,yes,no,no,yes
+Budew,Grass,Poison,91,120,109,"Hidden Power, Razor Leaf","Energy Ball, Grass Knot",1,regular,yes,406,no,no,no,yes
+Roserade,Grass,Poison,243,155,185,"Poison Jab, Razor Leaf, Magical Leaf, Poison Sting, Bullet Seed*","Solar Beam, Sludge Bomb, Dazzling Gleam, Grass Knot, Leaf Storm, Weather Ball (Fire)*",3,regular,yes,407,no,no,no,yes
+Cranidos,Rock,,218,167,71,"Zen Headbutt, Take Down","Rock Tomb, Ancient Power, Bulldoze",1,regular,yes,408,yes,no,no,yes
+Rampardos,Rock,,295,219,109,"Zen Headbutt, Smack Down","Rock Slide, Outrage, Flamethrower",3,regular,yes,409,yes,no,no,yes
+Shieldon,Rock,Steel,76,102,195,"Tackle, Iron Tail","Rock Tomb, Ancient Power, Heavy Slam",1,regular,yes,410,yes,no,no,yes
+Bastiodon,Rock,Steel,94,155,286,"Smack Down, Iron Tail","Stone Edge, Flamethrower, Flash Cannon",3,regular,yes,411,yes,no,no,yes
+Burmy,Bug,,53,120,83,"Tackle, Bug Bite",Struggle,1,regular,yes,412,no,no,no,yes
+Wormadam (Plant),Bug,Grass,141,155,180,"Confusion, Bug Bite, Sucker Punch","Psybeam, Energy Ball, Bug Buzz",3,regular,yes,413,no,no,no,yes
+Wormadam (Sandy),Bug,Ground,141,155,180,"Confusion, Bug Bite, Sucker Punch","Psybeam, Bulldoze, Bug Buzz",3,regular,yes,413,no,no,no,yes
+Wormadam (Trash),Bug,Steel,127,155,175,"Confusion, Bug Bite, Metal Sound, Sucker Punch","Psybeam, Iron Head, Bug Buzz",3,regular,yes,413,no,no,no,yes
+Mothim,Bug,Flying,185,172,98,"Air Slash, Bug Bite","Psybeam, Aerial Ace, Bug Buzz",3,regular,yes,414,no,no,no,yes
+Combee,Bug,Flying,59,102,83,Bug Bite,Bug Buzz,1,regular,yes,415,no,no,no,yes
+Vespiquen,Bug,Flying,149,172,190,"Bug Bite, Poison Sting, Fury Cutter, Air Slash","Bug Buzz, Power Gem, X-Scissor, Fell Stinger, Signal Beam",3,regular,yes,416,no,no,no,yes
+Pachirisu,Electric,,94,155,172,"Spark, Volt Switch","Thunder, Thunderbolt, Thunder Punch, Hyper Fang",3,regular,yes,417,no,no,no,yes
+Buizel,Water,,132,146,67,"Water Gun, Quick Attack","Aqua Jet, Water Pulse, Swift",1,regular,yes,418,no,no,no,yes
+Floatzel,Water,,221,198,114,"Water Gun, Waterfall","Aqua Jet, Hydro Pump, Swift, Liquidation",3,regular,yes,419,no,no,no,yes
+Cherubi,Grass,,108,128,92,"Tackle, Bullet Seed","Dazzling Gleam, Petal Blizzard, Seed Bomb",1,regular,yes,420,no,no,no,yes
+Cherrim,Grass,,170,172,153,"Razor Leaf, Bullet Seed","Dazzling Gleam, Hyper Beam, Solar Beam",3,regular,yes,421,no,no,no,yes
+Cherrim (Sunshine Form),Grass,,170,172,153,"Razor Leaf, Bullet Seed","Dazzling Gleam, Hyper Beam, Solar Beam, Weather Ball (Fire)",3,regular,yes,421,no,no,no,yes
+Shellos,Water,,103,183,105,"Mud-Slap, Hidden Power","Water Pulse, Mud Bomb, Body Slam",1,regular,yes,422,no,no,no,yes
+Gastrodon,Water,Ground,169,244,143,"Mud-Slap, Hidden Power","Water Pulse, Earth Power, Body Slam, Earthquake",3,regular,yes,423,no,no,no,yes
+Ambipom,Normal,,205,181,143,"Scratch, Astonish","Low Sweep, Hyper Beam, Aerial Ace",3,regular,yes,424,yes,no,no,yes
+Drifloon,Ghost,Flying,117,207,80,"Hex, Astonish","Ominous Wind, Icy Wind, Shadow Ball",1,regular,yes,425,yes,no,no,yes
+Drifblim,Ghost,Flying,180,312,102,"Hex, Astonish","Ominous Wind, Icy Wind, Shadow Ball, Mystical Fire",3,regular,yes,426,yes,no,no,yes
+Buneary,Normal,,130,146,105,"Pound, Quick Attack","Fire Punch, Swift",1,regular,yes,427,no,no,no,yes
+Lopunny,Normal,,156,163,194,"Pound, Low Kick, Double Kick","Fire Punch, Hyper Beam, Focus Blast, Triple Axel, Shadow Ball, Thunder Punch",3,regular,yes,428,no,no,no,yes
+Mega Lopunny,Normal,Fighting,282,163,214,"Pound, Low Kick, Double Kick","Fire Punch, Hyper Beam, Focus Blast, Triple Axel, Shadow Ball, Thunder Punch",4,mega,yes,428,no,no,no,yes
+Mismagius,Ghost,,211,155,187,"Sucker Punch, Hex, Magical Leaf, Psywave","Shadow Ball, Dark Pulse, Dazzling Gleam",3,regular,yes,429,yes,no,no,yes
+Honchkrow,Dark,Flying,243,225,103,"Peck, Snarl","Brave Bird, Psychic, Dark Pulse, Sky Attack",3,regular,yes,430,yes,no,no,yes
+Glameow,Normal,,109,135,82,"Scratch, Quick Attack","Play Rough, Thunderbolt, Aerial Ace",1,regular,yes,431,yes,no,no,yes
+Purugly,Normal,,172,174,133,"Scratch, Shadow Claw","Play Rough, Thunder, Aerial Ace",3,regular,yes,432,yes,no,no,yes
+Chingling,Psychic,,114,128,94,"Zen Headbutt, Astonish","Wrap, Shadow Ball, Psyshock",1,regular,yes,433,no,no,no,yes
+Stunky,Poison,Dark,121,160,90,"Scratch, Bite","Crunch, Flamethrower, Sludge Bomb, Trailblaze",1,regular,yes,434,yes,no,no,yes
+Skuntank,Poison,Dark,184,230,132,"Poison Jab, Bite","Crunch, Flamethrower, Sludge Bomb, Trailblaze",3,regular,yes,435,yes,no,no,yes
+Bronzor,Steel,Psychic,43,149,154,"Tackle, Confusion","Gyro Ball, Psyshock, Heavy Slam, Payback",1,regular,yes,436,no,no,no,yes
+Bronzong,Steel,Psychic,161,167,213,"Feint Attack, Confusion, Metal Sound","Flash Cannon, Psychic, Heavy Slam, Bulldoze, Psyshock, Payback, Weather Ball (Water)",3,regular,yes,437,no,no,no,yes
+Bonsly,Rock,,124,137,133,"Rock Throw, Counter","Rock Tomb, Earthquake, Rock Slide",1,regular,yes,438,no,no,no,yes
+Mime Jr.,Psychic,Fairy,125,85,142,"Confusion, Pound","Psybeam, Psychic, Psyshock",1,regular,yes,439,no,no,no,yes
+Happiny,Normal,,25,225,77,"Pound, Zen Headbutt",Psychic,1,regular,yes,440,no,no,no,yes
+Chatot,Normal,Flying,183,183,91,"Peck, Steel Wing","Night Shade, Sky Attack, Heat Wave",3,regular,yes,441,no,no,no,yes
+Spiritomb,Ghost,Dark,169,137,199,"Feint Attack, Sucker Punch","Shadow Sneak, Ominous Wind, Shadow Ball, Rock Tomb",3,regular,yes,442,no,no,no,yes
+Gible,Dragon,Ground,124,151,84,"Take Down, Mud Shot","Dig, Twister, Body Slam",1,regular,yes,443,yes,no,no,yes
+Gabite,Dragon,Ground,172,169,125,"Take Down, Mud Shot","Dig, Twister, Flamethrower",1,regular,yes,444,yes,no,no,yes
+Garchomp,Dragon,Ground,261,239,193,"Dragon Tail, Mud Shot","Outrage, Earthquake, Fire Blast, Sand Tomb, Breaking Swipe, Twister, Earth Power*",3,regular,yes,445,yes,no,no,yes
+Mega Garchomp,Dragon,Ground,339,239,222,"Dragon Tail, Mud Shot","Outrage, Earthquake, Fire Blast, Sand Tomb, Breaking Swipe, Twister, Earth Power*",4,mega,yes,445,no,no,no,yes
+Mega Garchomp Z,Dragon,,261,239,193,"Dragon Tail, Mud Shot","Outrage, Earthquake, Fire Blast, Sand Tomb, Breaking Swipe, Twister, Earth Power*",4,mega,no,445,no,no,no,no
+Munchlax,Normal,,137,286,117,"Tackle, Lick","Gunk Shot, Body Slam, Bulldoze",1,regular,yes,446,no,no,no,yes
+Riolu,Fighting,,127,120,78,"Counter, Quick Attack","Brick Break, Low Sweep, Cross Chop, Blaze Kick, Thunder Punch",1,regular,yes,447,no,no,no,yes
+Lucario,Fighting,Steel,236,172,144,"Counter, Bullet Punch, Force Palm*","Flash Cannon, Shadow Ball, Close Combat, Power-Up Punch, Aura Sphere, Blaze Kick, Thunder Punch, Meteor Mash",3,regular,yes,448,no,no,no,yes
+Mega Lucario,Fighting,Steel,310,172,175,"Counter, Bullet Punch, Force Palm*","Flash Cannon, Shadow Ball, Close Combat, Power-Up Punch, Aura Sphere, Blaze Kick, Thunder Punch, Meteor Mash",4,mega,yes,448,no,no,no,yes
+Mega Lucario Z,Fighting,Steel,236,172,144,"Counter, Bullet Punch, Force Palm*","Flash Cannon, Shadow Ball, Close Combat, Power-Up Punch, Aura Sphere, Blaze Kick, Thunder Punch, Meteor Mash",4,mega,no,448,no,no,no,no
+Hippopotas,Ground,,124,169,118,"Tackle, Bite, Sand Attack","Dig, Rock Tomb, Body Slam",1,regular,yes,449,yes,no,no,yes
+Hippowdon,Ground,,201,239,191,"Fire Fang, Bite, Thunder Fang, Ice Fang, Sand Attack","Earthquake, Stone Edge, Body Slam, Earth Power, Weather Ball (Rock), Scorching Sands",3,regular,yes,450,yes,no,no,yes
+Skorupi,Poison,Bug,93,120,151,"Poison Sting, Infestation","Cross Poison, Aqua Tail, Sludge Bomb",1,regular,yes,451,yes,no,no,yes
+Drapion,Poison,Dark,180,172,202,"Poison Sting, Infestation, Bite, Ice Fang","Crunch, Aqua Tail, Sludge Bomb, Fell Stinger",3,regular,yes,452,yes,no,no,yes
+Croagunk,Poison,Fighting,116,134,76,"Poison Sting, Poison Jab, Mud Shot","Brick Break, Low Sweep, Sludge Bomb",1,regular,yes,453,yes,no,no,yes
+Toxicroak,Poison,Fighting,211,195,133,"Poison Jab, Counter, Mud Shot, Poison Sting","Dynamic Punch, Mud Bomb, Sludge Bomb, Shadow Ball, Drain Punch",3,regular,yes,454,yes,no,no,yes
+Carnivine,Grass,,187,179,136,"Bite, Vine Whip","Power Whip, Energy Ball, Crunch",3,regular,yes,455,no,no,no,yes
+Finneon,Water,,96,135,116,"Pound, Water Gun","Water Pulse, Ice Beam, Silver Wind",1,regular,yes,456,no,no,no,yes
+Lumineon,Water,,142,170,170,"Waterfall, Water Gun, Gust","Water Pulse, Blizzard, Silver Wind, Aqua Tail",3,regular,yes,457,no,no,no,yes
+Mantyke,Water,Flying,105,128,179,"Bubble, Tackle","Water Pulse, Ice Beam, Aerial Ace",1,regular,yes,458,no,no,no,yes
+Snover,Grass,Ice,115,155,105,"Powder Snow, Ice Shard, Leafage","Ice Beam, Energy Ball, Stomp",1,regular,yes,459,yes,no,no,yes
+Abomasnow,Grass,Ice,178,207,158,"Powder Snow, Razor Leaf, Leafage","Blizzard, Energy Ball, Outrage, Weather Ball (Ice), Icy Wind",3,regular,yes,460,yes,no,no,yes
+Mega Abomasnow,Grass,Ice,240,207,191,"Powder Snow, Razor Leaf, Leafage","Blizzard, Energy Ball, Outrage, Weather Ball (Ice), Icy Wind",4,mega,yes,460,no,no,no,yes
+Weavile,Dark,Ice,243,172,171,"Ice Shard, Feint Attack, Snarl","Avalanche, Focus Blast, Foul Play, Triple Axel",3,regular,yes,461,yes,yes,no,yes
+Magnezone,Electric,Steel,238,172,205,"Spark, Charge Beam, Volt Switch, Metal Sound","Zap Cannon, Wild Charge, Flash Cannon, Mirror Shot",3,regular,yes,462,yes,no,no,yes
+Lickilicky,Normal,,161,242,181,"Lick, Zen Headbutt, Rollout","Hyper Beam, Earthquake, Solar Beam, Shadow Ball, Body Slam*",3,regular,yes,463,no,no,no,yes
+Rhyperior,Ground,Rock,241,251,190,"Mud-Slap, Smack Down","Surf, Earthquake, Stone Edge, Skull Bash, Superpower, Breaking Swipe, Drill Run, Rock Wrecker*",3,regular,yes,464,yes,yes,no,yes
+Tangrowth,Grass,,207,225,184,"Vine Whip, Infestation","Ancient Power, Sludge Bomb, Solar Beam, Power Whip, Rock Slide",3,regular,yes,465,yes,no,no,yes
+Electivire,Electric,,249,181,163,"Thunder Shock, Low Kick","Thunder Punch, Wild Charge, Thunder, Ice Punch, Flamethrower*",3,regular,yes,466,yes,yes,no,yes
+Magmortar,Fire,,247,181,172,"Fire Spin, Karate Chop","Brick Break, Fire Punch, Fire Blast, Psychic, Scorching Sands, Thunderbolt*",3,regular,yes,467,yes,no,no,yes
+Togekiss,Fairy,Flying,225,198,217,"Air Slash, Hidden Power, Charm, Peck","Ancient Power, Dazzling Gleam, Aerial Ace, Flamethrower, Psyshock, Aura Sphere*",3,regular,yes,468,no,no,no,yes
+Yanmega,Bug,Flying,231,200,156,"Bug Bite, Wing Attack","Ancient Power, Aerial Ace, Bug Buzz",3,regular,yes,469,no,no,no,yes
+Leafeon,Grass,,216,163,219,"Razor Leaf, Quick Attack, Bullet Seed*","Solar Beam, Leaf Blade, Energy Ball, Last Resort*",3,regular,yes,470,no,yes,no,yes
+Glaceon,Ice,,238,163,205,"Ice Shard, Frost Breath","Avalanche, Icy Wind, Ice Beam, Last Resort*, Water Pulse*",3,regular,yes,471,no,yes,no,yes
+Gliscor,Ground,Flying,185,181,222,"Fury Cutter, Wing Attack, Sand Attack","Earthquake, Aerial Ace, Night Slash, Sand Tomb, Acrobatics",3,regular,yes,472,yes,no,no,yes
+Mamoswine,Ice,Ground,247,242,146,"Mud-Slap, Powder Snow","Avalanche, Bulldoze, Stone Edge, High Horsepower, Icicle Spear, Ancient Power*",3,regular,yes,473,yes,no,no,yes
+Porygon-Z,Normal,,264,198,150,"Hidden Power, Charge Beam, Lock-On","Solar Beam, Hyper Beam, Zap Cannon, Blizzard, Tri Attack*",3,regular,yes,474,yes,no,no,yes
+Gallade,Psychic,Fighting,237,169,195,"Confusion, Low Kick, Charm, Psycho Cut","Close Combat, Psychic, Leaf Blade, Synchronoise*",3,regular,yes,475,yes,yes,no,yes
+Mega Gallade,Psychic,Fighting,326,169,230,"Confusion, Low Kick, Charm, Psycho Cut","Close Combat, Psychic, Leaf Blade, Synchronoise*",4,mega,yes,475,no,no,no,yes
+Probopass,Rock,Steel,135,155,275,"Rock Throw, Spark","Magnet Bomb, Rock Slide, Thunderbolt, Zap Cannon",3,regular,yes,476,yes,no,no,yes
+Dusknoir,Ghost,,180,128,254,"Hex, Astonish","Ominous Wind, Psychic, Dark Pulse, Poltergeist, Shadow Punch, Dynamic Punch, Shadow Ball*",3,regular,yes,477,yes,no,no,yes
+Froslass,Ice,Ghost,171,172,150,"Powder Snow, Hex","Avalanche, Crunch, Shadow Ball, Triple Axel",3,regular,yes,478,yes,no,no,yes
+Mega Froslass,Ice,Ghost,171,172,150,"Powder Snow, Hex","Avalanche, Crunch, Shadow Ball, Triple Axel",4,mega,no,478,no,no,no,no
+Fan Rotom,Electric,Flying,204,137,219,"Astonish, Air Slash","Ominous Wind, Thunderbolt, Thunder",3,regular,yes,479,no,no,no,yes
+Frost Rotom,Electric,Ice,204,137,219,"Astonish, Thunder Shock","Blizzard, Thunderbolt, Thunder",3,regular,yes,479,no,no,no,yes
+Heat Rotom,Electric,Fire,204,137,219,"Astonish, Thunder Shock","Overheat, Thunderbolt, Thunder",3,regular,yes,479,no,no,no,yes
+Mow Rotom,Electric,Grass,204,137,219,"Astonish, Thunder Shock","Ominous Wind, Thunderbolt, Thunder, Leaf Storm",3,regular,yes,479,no,no,no,yes
+Rotom,Electric,Ghost,185,137,159,"Astonish, Thunder Shock","Ominous Wind, Thunderbolt, Thunder",3,regular,yes,479,no,no,no,yes
+Wash Rotom,Electric,Water,204,137,219,"Astonish, Thunder Shock","Hydro Pump, Thunderbolt, Thunder",3,regular,yes,479,no,no,no,yes
+Uxie,Psychic,,156,181,270,"Confusion, Extrasensory","Future Sight, Swift, Thunder",5,legendary,yes,480,no,yes,no,yes
+Mesprit,Psychic,,212,190,212,"Confusion, Extrasensory","Future Sight, Swift, Blizzard",5,legendary,yes,481,no,yes,no,yes
+Azelf,Psychic,,270,181,151,"Confusion, Extrasensory","Future Sight, Swift, Fire Blast",5,legendary,yes,482,no,yes,no,yes
+Dialga,Steel,Dragon,275,205,211,"Dragon Breath, Metal Claw","Draco Meteor, Iron Head, Thunder",5,legendary,yes,483,yes,yes,no,yes
+Dialga (Origin Forme),Steel,Dragon,270,205,225,"Dragon Breath, Metal Claw","Draco Meteor, Iron Head, Thunder, Roar of Time",5,legendary,yes,483,yes,yes,no,yes
+Palkia,Water,Dragon,280,189,215,"Dragon Breath, Dragon Tail","Draco Meteor, Fire Blast, Hydro Pump, Aqua Tail",5,legendary,yes,484,yes,yes,no,yes
+Palkia (Origin Forme),Water,Dragon,286,189,223,"Dragon Breath, Dragon Tail","Draco Meteor, Fire Blast, Hydro Pump, Aqua Tail, Spacial Rend",5,legendary,yes,484,yes,yes,no,yes
+Heatran,Fire,Steel,251,209,213,"Fire Spin, Bug Bite","Fire Blast, Iron Head, Stone Edge, Flamethrower, Earth Power, Magma Storm*",5,legendary,yes,485,yes,no,no,yes
+Mega Heatran,Fire,Steel,251,209,213,"Fire Spin, Bug Bite","Fire Blast, Iron Head, Stone Edge, Flamethrower, Earth Power, Magma Storm*",4,mega,no,485,no,no,no,no
+Regigigas,Normal,,287,221,210,"Zen Headbutt, Hidden Power","Giga Impact, Focus Blast, Thunder, Crush Grip*",5,legendary,yes,486,yes,no,no,yes
+Giratina,Ghost,Dragon,187,284,225,"Dragon Breath, Shadow Claw","Dragon Claw, Ancient Power, Shadow Sneak, Shadow Force*",5,legendary,yes,487,yes,no,no,yes
+Giratina (Origin Forme),Ghost,Dragon,225,284,187,"Dragon Tail, Shadow Claw","Dragon Pulse, Ominous Wind, Shadow Ball, Shadow Force*",5,legendary,yes,487,yes,no,no,yes
+Cresselia,Psychic,,152,260,258,"Psycho Cut, Confusion","Aurora Beam, Moonblast, Future Sight, Grass Knot*",5,legendary,yes,488,yes,no,no,yes
+Phione,Water,,162,190,162,"Waterfall, Bubble","Bubble Beam, Water Pulse, Surf",5,mythical,no,489,no,no,no,no
+Manaphy,Water,,210,225,210,"Waterfall, Bubble","Bubble Beam, Psychic, Surf",5,mythical,no,490,no,no,no,no
+Darkrai,Dark,,285,172,198,"Snarl, Feint Attack","Focus Blast, Shadow Ball, Dark Pulse, Sludge Bomb*",5,mythical,yes,491,yes,no,no,yes
+Mega Darkrai,Dark,,285,172,198,"Snarl, Feint Attack","Focus Blast, Shadow Ball, Dark Pulse, Sludge Bomb*",4,mega,no,491,no,no,no,no
+Shaymin,Grass,Flying,261,225,166,"Hidden Power, Zen Headbutt, Magical Leaf","Energy Ball, Grass Knot, Solar Beam, Seed Flare",5,mythical,yes,492,no,no,no,no
+Arceus,Normal,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Bug-Type),Bug,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Dark-Type),Dark,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Dragon-Type),Dragon,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Electric-Type),Electric,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Fairy-Type),Fairy,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Fighting-Type),Fighting,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Fire-Type),Fire,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Flying-Type),Flying,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Ghost-Type),Ghost,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Grass-Type),Grass,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Ground-Type),Ground,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Ice-Type),Ice,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Poison-Type),Poison,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Psychic-Type),Psychic,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Rock-Type),Rock,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Steel-Type),Steel,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Arceus (Water-Type),Water,,238,237,238,"Iron Tail, Shadow Claw","Future Sight, Hyper Beam, Outrage",5,mythical,no,493,no,no,no,no
+Victini,Psychic,Fire,210,225,210,"Confusion, Quick Attack","Overheat, Focus Blast, Psychic, V-create, Psyshock",5,mythical,yes,494,no,no,no,no
+Snivy,Grass,,88,128,107,"Tackle, Vine Whip","Energy Ball, Seed Bomb, Wrap",1,regular,yes,495,yes,no,no,yes
+Servine,Grass,,122,155,152,"Iron Tail, Vine Whip","Grass Knot, Leaf Tornado, Wrap",1,regular,yes,496,yes,no,no,yes
+Serperior,Grass,,161,181,204,"Iron Tail, Vine Whip","Grass Knot, Leaf Tornado, Aerial Ace, Frenzy Plant*",3,regular,yes,497,yes,no,no,yes
+Tepig,Fire,,115,163,85,"Tackle, Ember","Flame Charge, Flamethrower, Body Slam",1,regular,yes,498,yes,no,no,yes
+Pignite,Fire,Fighting,173,207,106,"Tackle, Ember","Flame Charge, Flamethrower, Rock Tomb",1,regular,yes,499,yes,no,no,yes
+Emboar,Fire,Fighting,235,242,127,"Low Kick, Ember","Heat Wave, Rock Slide, Focus Blast, Flame Charge, Blast Burn*",3,regular,yes,500,yes,no,no,yes
+Mega Emboar,Fire,Fighting,235,242,127,"Low Kick, Ember","Heat Wave, Rock Slide, Focus Blast, Flame Charge, Blast Burn*",4,mega,no,500,no,no,no,no
+Oshawott,Water,,117,146,85,"Tackle, Water Gun","Aqua Tail, Water Pulse, Night Slash",1,regular,yes,501,yes,no,no,yes
+Dewott,Water,,159,181,116,"Fury Cutter, Water Gun","Aqua Tail, Water Pulse, X-Scissor",1,regular,yes,502,yes,no,no,yes
+Hisuian Samurott,Water,Dark,218,207,152,"Waterfall, Fury Cutter, Snarl","Razor Shell, Icy Wind, X-Scissor, Dark Pulse, Sacred Sword",3,regular,yes,503,yes,no,no,yes
+Samurott,Water,,212,216,157,"Fury Cutter, Waterfall","Hydro Pump, Blizzard, Megahorn, Razor Shell, Liquidation, Hydro Cannon*",3,regular,yes,503,yes,no,no,yes
+Patrat,Normal,,98,128,73,"Tackle, Bite","Dig, Hyper Fang, Grass Knot",1,regular,yes,504,yes,no,no,yes
+Watchog,Normal,,165,155,139,"Low Kick, Bite","Crunch, Hyper Fang, Grass Knot",3,regular,yes,505,yes,no,no,yes
+Lillipup,Normal,,107,128,86,"Tackle, Take Down, Sand Attack","Thunderbolt, Rock Tomb, Dig",1,regular,yes,506,no,no,no,yes
+Herdier,Normal,,145,163,126,"Lick, Take Down, Sand Attack","Thunderbolt, Play Rough, Dig",1,regular,yes,507,no,no,no,yes
+Stoutland,Normal,,206,198,182,"Lick, Take Down, Ice Fang, Sand Attack","Wild Charge, Play Rough, Crunch",3,regular,yes,508,no,no,no,yes
+Purrloin,Dark,,98,121,73,"Scratch, Sucker Punch","Night Slash, Play Rough, Dark Pulse",1,regular,yes,509,yes,no,no,yes
+Liepard,Dark,,187,162,106,"Charm, Snarl","Gunk Shot, Play Rough, Dark Pulse, Payback",3,regular,yes,510,yes,no,no,yes
+Pansage,Grass,,104,137,94,"Scratch, Vine Whip","Energy Ball, Seed Bomb, Crunch",1,regular,yes,511,no,no,no,yes
+Simisage,Grass,,206,181,133,"Bite, Vine Whip","Solar Beam, Grass Knot, Crunch",3,regular,yes,512,no,no,no,yes
+Pansear,Fire,,104,137,94,"Scratch, Fire Spin","Flame Burst, Flame Charge, Crunch",1,regular,yes,513,no,no,no,yes
+Simisear,Fire,,206,181,133,"Bite, Fire Spin","Flamethrower, Fire Blast, Crunch",3,regular,yes,514,no,no,no,yes
+Panpour,Water,,104,137,94,"Scratch, Water Gun","Surf, Water Pulse, Crunch",1,regular,yes,515,no,no,no,yes
+Simipour,Water,,206,181,133,"Bite, Water Gun","Surf, Hydro Pump, Crunch",3,regular,yes,516,no,no,no,yes
+Munna,Psychic,,111,183,92,"Zen Headbutt, Charge Beam","Psybeam, Dazzling Gleam, Psyshock",1,regular,yes,517,no,no,no,yes
+Musharna,Psychic,,183,253,166,"Zen Headbutt, Charge Beam","Future Sight, Dazzling Gleam, Psyshock",3,regular,yes,518,no,no,no,yes
+Pidove,Normal,Flying,98,137,80,"Quick Attack, Air Slash","Heat Wave, Aerial Ace, Air Cutter",1,regular,yes,519,yes,yes,no,yes
+Tranquill,Normal,Flying,144,158,107,"Air Slash, Steel Wing","Heat Wave, Aerial Ace, Sky Attack",1,regular,yes,520,yes,yes,no,yes
+Unfezant,Normal,Flying,226,190,146,"Air Slash, Steel Wing","Heat Wave, Hyper Beam, Sky Attack",3,regular,yes,521,yes,yes,no,yes
+Blitzle,Electric,,118,128,64,"Quick Attack, Spark","Flame Charge, Discharge, Thunderbolt",1,regular,yes,522,yes,no,no,yes
+Zebstrika,Electric,,211,181,136,"Low Kick, Spark","Flame Charge, Discharge, Wild Charge",3,regular,yes,523,yes,no,no,yes
+Roggenrola,Rock,,121,146,110,"Tackle, Smack Down","Bulldoze, Rock Blast, Stone Edge",1,regular,yes,524,yes,yes,no,yes
+Boldore,Rock,,174,172,143,"Mud-Slap, Smack Down","Rock Slide, Bulldoze, Stone Edge",1,regular,yes,525,yes,yes,no,yes
+Gigalith,Rock,,226,198,201,"Mud-Slap, Smack Down, Lock-On","Rock Slide, Solar Beam, Superpower, Heavy Slam, Meteor Beam*",3,regular,yes,526,yes,yes,no,yes
+Woobat,Psychic,Flying,107,163,85,"Confusion, Air Slash","Air Cutter, Aerial Ace, Psyshock",1,regular,yes,527,no,yes,no,yes
+Swoobat,Psychic,Flying,161,167,119,"Confusion, Air Slash","Psychic, Aerial Ace, Future Sight, Psychic Fangs, Fly",3,regular,yes,528,no,yes,no,yes
+Drilbur,Ground,,154,155,85,"Scratch, Mud-Slap","Rock Tomb, Dig, Drill Run",1,regular,yes,529,yes,yes,no,yes
+Excadrill,Ground,Steel,255,242,129,"Metal Claw, Mud-Slap, Mud Shot","Rock Slide, Earthquake, Drill Run, Iron Head, Scorching Sands",3,regular,yes,530,yes,yes,no,yes
+Mega Excadrill,Ground,Steel,255,242,129,"Metal Claw, Mud-Slap, Mud Shot","Rock Slide, Earthquake, Drill Run, Iron Head, Scorching Sands",4,mega,no,530,no,no,no,no
+Audino,Normal,,114,230,163,"Pound, Zen Headbutt","Disarming Voice, Dazzling Gleam, Hyper Beam, Body Slam",3,regular,yes,531,no,no,no,yes
+Mega Audino,Normal,Fairy,147,230,239,"Pound, Zen Headbutt","Disarming Voice, Dazzling Gleam, Hyper Beam, Body Slam",4,mega,yes,531,no,no,no,yes
+Timburr,Fighting,,134,181,87,"Low Kick, Pound","Low Sweep, Brick Break, Rock Tomb",1,regular,yes,532,yes,no,no,yes
+Gurdurr,Fighting,,180,198,134,"Low Kick, Poison Jab","Low Sweep, Brick Break, Stone Edge",1,regular,yes,533,yes,no,no,yes
+Conkeldurr,Fighting,,243,233,158,"Counter, Poison Jab, Force Palm","Dynamic Punch, Focus Blast, Stone Edge, Brutal Swing*",3,regular,yes,534,yes,no,no,yes
+Tympole,Water,,98,137,78,"Mud Shot, Bubble","Water Pulse, Mud Bomb, Sludge Wave",1,regular,yes,535,no,no,no,yes
+Palpitoad,Water,Ground,128,181,109,"Mud Shot, Bubble","Water Pulse, Earth Power, Sludge Wave",1,regular,yes,536,no,no,no,yes
+Seismitoad,Water,Ground,188,233,150,"Mud Shot, Bubble","Muddy Water, Earth Power, Sludge Bomb, Icy Wind",3,regular,yes,537,no,no,no,yes
+Throh,Fighting,,172,260,160,"Low Kick, Zen Headbutt","Focus Blast, Low Sweep, Body Slam, Brick Break",3,regular,yes,538,yes,no,no,yes
+Sawk,Fighting,,231,181,153,"Low Kick, Poison Jab","Focus Blast, Low Sweep, Body Slam, Brick Break",3,regular,yes,539,yes,no,no,yes
+Sewaddle,Bug,Grass,96,128,124,"Struggle Bug, Bug Bite","Energy Ball, Seed Bomb, Silver Wind",1,regular,yes,540,no,no,no,yes
+Swadloon,Bug,Grass,115,146,162,"Struggle Bug, Bug Bite","Energy Ball, Bug Buzz, Silver Wind",1,regular,yes,541,no,no,no,yes
+Leavanny,Bug,Grass,205,181,165,"Razor Leaf, Bug Bite, Shadow Claw*","Leaf Blade, X-Scissor, Silver Wind, Leaf Storm",3,regular,yes,542,no,no,no,yes
+Venipede,Bug,Poison,83,102,99,"Bug Bite, Poison Sting","Signal Beam, Sludge Bomb, Gyro Ball",1,regular,yes,543,yes,no,no,yes
+Whirlipede,Bug,Poison,100,120,173,"Bug Bite, Poison Sting","Signal Beam, Sludge Bomb, Gyro Ball",1,regular,yes,544,yes,no,no,yes
+Scolipede,Bug,Poison,203,155,175,"Bug Bite, Poison Jab, Poison Sting","Megahorn, Sludge Bomb, Gyro Ball, X-Scissor, Aqua Tail",3,regular,yes,545,yes,no,no,yes
+Mega Scolipede,Bug,Poison,203,155,175,"Bug Bite, Poison Jab, Poison Sting","Megahorn, Sludge Bomb, Gyro Ball, X-Scissor, Aqua Tail",4,mega,no,545,no,no,no,no
+Cottonee,Grass,Fairy,71,120,111,"Charm, Razor Leaf","Energy Ball, Seed Bomb, Grass Knot",1,regular,yes,546,no,no,no,yes
+Whimsicott,Grass,Fairy,164,155,176,"Charm, Razor Leaf, Fairy Wind","Grass Knot, Hurricane, Moonblast, Seed Bomb",3,regular,yes,547,no,no,no,yes
+Petilil,Grass,,119,128,91,"Charm, Hidden Power","Energy Ball, Seed Bomb",1,regular,yes,548,no,no,no,yes
+Hisuian Lilligant,Grass,Fighting,208,172,159,"Magical Leaf, Bullet Seed","Petal Blizzard, Close Combat, Solar Beam, Upper Hand",3,regular,yes,549,no,no,no,yes
+Lilligant,Grass,,214,172,155,"Charm, Hidden Power, Magical Leaf","Petal Blizzard, Hyper Beam, Solar Beam",3,regular,yes,549,no,no,no,yes
+Basculin,Water,,189,172,129,"Tackle, Water Gun","Aqua Jet, Aqua Tail, Muddy Water",3,regular,yes,550,no,no,no,yes
+Sandile,Ground,Dark,132,137,69,"Bite, Mud-Slap","Dig, Crunch, Bulldoze",1,regular,yes,551,no,no,no,yes
+Krokorok,Ground,Dark,155,155,90,"Bite, Mud-Slap","Earthquake, Crunch, Bulldoze",1,regular,yes,552,no,no,no,yes
+Krookodile,Ground,Dark,229,216,158,"Snarl, Mud-Slap","Earthquake, Crunch, Outrage, Brick Break, Sand Tomb",3,regular,yes,553,no,no,no,yes
+Darumaka,Fire,,153,172,86,"Tackle, Fire Fang","Fire Punch, Flame Charge",1,regular,yes,554,yes,yes,no,yes
+Galarian Darumaka,Ice,,153,172,86,"Tackle, Ice Fang","Ice Punch, Ice Beam",1,regular,yes,554,yes,no,no,yes
+Darmanitan,Fire,,263,233,114,"Tackle, Fire Fang, Incinerate","Overheat, Focus Blast, Psychic, Rock Slide",3,regular,yes,555,yes,yes,no,yes
+Darmanitan (Galarian Standard),Ice,,263,233,114,"Tackle, Ice Fang","Overheat, Avalanche, Superpower, Ice Punch",3,regular,yes,555,yes,no,no,yes
+Darmanitan (Galarian Zen),Ice,Fire,323,233,123,"Tackle, Ice Fang","Overheat, Avalanche, Superpower, Ice Punch",3,regular,yes,555,yes,no,no,yes
+Darmanitan (Zen Mode),Fire,Psychic,243,233,202,"Tackle, Fire Fang, Incinerate","Overheat, Focus Blast, Psychic, Rock Slide",3,regular,yes,555,yes,yes,no,yes
+Maractus,Grass,,201,181,130,"Bullet Seed, Poison Jab","Aerial Ace, Petal Blizzard, Solar Beam",3,regular,yes,556,no,no,no,yes
+Dwebble,Bug,Rock,118,137,128,"Cut, Smack Down","Rock Blast, X-Scissor, Rock Tomb",1,regular,yes,557,yes,no,no,yes
+Crustle,Bug,Rock,188,172,200,"Fury Cutter, Smack Down","Rock Blast, X-Scissor, Rock Slide, Rock Wrecker",3,regular,yes,558,yes,no,no,yes
+Scraggy,Dark,Fighting,132,137,132,"Rock Smash, Feint Attack","Acid Spray, Brick Break, Foul Play, Thunder Punch, Upper Hand",1,regular,yes,559,no,no,no,yes
+Scrafty,Dark,Fighting,163,163,222,"Counter, Snarl","Acid Spray, Power-Up Punch, Foul Play, Thunder Punch, Upper Hand",3,regular,yes,560,no,no,no,yes
+Mega Scrafty,Dark,Fighting,163,163,222,"Counter, Snarl","Acid Spray, Power-Up Punch, Foul Play, Thunder Punch, Upper Hand",4,mega,no,560,no,no,no,no
+Sigilyph,Psychic,Flying,204,176,167,"Air Slash, Zen Headbutt","Air Cutter, Psybeam, Ancient Power, Signal Beam",3,regular,yes,561,no,no,no,yes
+Galarian Yamask,Ground,Ghost,95,116,141,Astonish,"Night Shade, Rock Tomb",1,regular,yes,562,yes,no,no,yes
+Yamask,Ghost,,95,116,141,"Astonish, Zen Headbutt","Shadow Ball, Dark Pulse, Ominous Wind",1,regular,yes,562,yes,no,no,yes
+Cofagrigus,Ghost,,163,151,237,"Astonish, Zen Headbutt, Shadow Claw","Shadow Ball, Dark Pulse, Psychic",3,regular,yes,563,yes,no,no,yes
+Tirtouga,Water,Rock,134,144,146,"Water Gun, Bite","Surf, Ancient Power, Body Slam",1,regular,yes,564,yes,no,no,yes
+Carracosta,Water,Rock,192,179,197,"Water Gun, Rock Throw","Surf, Ancient Power, Body Slam, Liquidation",3,regular,yes,565,yes,no,no,yes
+Archen,Rock,Flying,213,146,89,"Quick Attack, Wing Attack","Dragon Claw, Ancient Power, Crunch",1,regular,yes,566,yes,no,no,yes
+Archeops,Rock,Flying,292,181,139,"Steel Wing, Wing Attack","Dragon Claw, Ancient Power, Crunch",3,regular,yes,567,yes,no,no,yes
+Trubbish,Poison,,96,137,122,"Pound, Take Down","Gunk Shot, Seed Bomb",1,regular,yes,568,yes,yes,no,yes
+Garbodor,Poison,,181,190,164,"Infestation, Take Down","Acid Spray, Seed Bomb, Gunk Shot, Body Slam",3,regular,yes,569,yes,yes,yes,yes
+Hisuian Zorua,Normal,Ghost,162,111,79,"Scratch, Snarl","Foul Play, Shadow Ball, Dark Pulse, Night Shade",1,regular,yes,570,no,no,no,yes
+Zorua,Dark,,153,120,78,"Scratch, Feint Attack","Foul Play, Aerial Ace, Dark Pulse, Night Shade",1,regular,yes,570,no,no,no,yes
+Hisuian Zoroark,Normal,Ghost,261,146,128,"Shadow Claw, Snarl","Foul Play, Sludge Bomb, Flamethrower, Shadow Ball",3,regular,yes,571,no,no,no,yes
+Zoroark,Dark,,250,155,127,"Shadow Claw, Snarl","Foul Play, Sludge Bomb, Flamethrower, Night Shade",3,regular,yes,571,no,no,no,yes
+Minccino,Normal,,98,146,80,"Pound, Charm","Swift, Thunderbolt, Aqua Tail",1,regular,yes,572,no,no,no,yes
+Cinccino,Normal,,198,181,130,"Pound, Charm","Hyper Beam, Thunderbolt, Aqua Tail",3,regular,yes,573,no,no,no,yes
+Gothita,Psychic,,98,128,112,"Pound, Confusion","Psybeam, Psyshock, Psychic",1,regular,yes,574,yes,no,no,yes
+Gothorita,Psychic,,137,155,153,"Pound, Confusion","Psybeam, Future Sight, Psychic",1,regular,yes,575,yes,no,no,yes
+Gothitelle,Psychic,,176,172,205,"Charm, Confusion","Rock Slide, Future Sight, Psychic",3,regular,yes,576,yes,no,no,yes
+Solosis,Psychic,,170,128,83,"Hidden Power, Zen Headbutt","Psyshock, Night Shade, Thunder",1,regular,yes,577,yes,no,no,yes
+Duosion,Psychic,,208,163,103,"Hidden Power, Zen Headbutt","Psyshock, Night Shade, Thunder",1,regular,yes,578,yes,no,no,yes
+Reuniclus,Psychic,,214,242,148,"Hidden Power, Zen Headbutt, Charm*","Future Sight, Shadow Ball, Thunder, Psyshock",3,regular,yes,579,yes,no,no,yes
+Ducklett,Water,Flying,84,158,96,"Water Gun, Wing Attack","Aerial Ace, Bubble Beam, Brave Bird",1,regular,yes,580,yes,no,no,yes
+Swanna,Water,Flying,182,181,132,"Water Gun, Air Slash, Gust","Ice Beam, Bubble Beam, Hurricane, Fly, Aqua Jet",3,regular,yes,581,yes,no,no,yes
+Vanillite,Ice,,118,113,106,"Powder Snow, Astonish","Icy Wind, Ice Beam, Signal Beam",1,regular,yes,582,no,no,no,yes
+Vanillish,Ice,,151,139,138,"Frost Breath, Astonish","Icy Wind, Ice Beam, Signal Beam",1,regular,yes,583,no,no,no,yes
+Vanilluxe,Ice,,218,174,184,"Frost Breath, Astonish","Blizzard, Flash Cannon, Signal Beam, Avalanche*",3,regular,yes,584,no,no,no,yes
+Deerling,Normal,Grass,115,155,100,"Tackle, Take Down","Energy Ball, Seed Bomb, Wild Charge, Trailblaze",1,regular,yes,585,no,no,no,yes
+Sawsbuck,Normal,Grass,198,190,146,"Feint Attack, Take Down","Megahorn, Solar Beam, Wild Charge, Hyper Beam, Trailblaze",3,regular,yes,586,no,no,no,yes
+Emolga,Electric,Flying,158,146,127,"Thunder Shock, Quick Attack","Discharge, Aerial Ace, Thunderbolt, Acrobatics",3,regular,yes,587,no,no,no,yes
+Karrablast,Bug,,137,137,87,"Peck, Fury Cutter","Signal Beam, X-Scissor, Drill Run, Aerial Ace",1,regular,yes,588,yes,no,no,yes
+Escavalier,Bug,Steel,223,172,187,"Counter, Bug Bite","Megahorn, Acid Spray, Drill Run, Aerial Ace, Razor Shell*",3,regular,yes,589,yes,no,no,yes
+Foongus,Grass,Poison,97,170,91,"Astonish, Feint Attack","Energy Ball, Body Slam, Grass Knot",1,regular,yes,590,yes,no,no,yes
+Amoonguss,Grass,Poison,155,249,139,"Astonish, Feint Attack","Foul Play, Sludge Bomb, Grass Knot",3,regular,yes,591,yes,no,no,yes
+Frillish,Water,Ghost,115,146,134,"Bubble, Hex","Night Shade, Ice Beam, Ominous Wind",1,regular,yes,592,no,no,no,yes
+Jellicent,Water,Ghost,159,225,178,"Bubble, Hex","Shadow Ball, Ice Beam, Bubble Beam, Surf",3,regular,yes,593,no,no,no,yes
+Alomomola,Water,,138,338,131,"Waterfall, Hidden Power","Hydro Pump, Blizzard, Psychic",3,regular,yes,594,no,no,no,yes
+Joltik,Bug,Electric,110,137,98,"Charge Beam, Sucker Punch","Cross Poison, Bug Buzz, Discharge",1,regular,yes,595,yes,no,no,yes
+Galvantula,Bug,Electric,201,172,128,"Volt Switch, Fury Cutter","Cross Poison, Bug Buzz, Discharge, Energy Ball, Lunge",3,regular,yes,596,yes,no,no,yes
+Ferroseed,Grass,Steel,82,127,155,"Tackle, Metal Claw","Gyro Ball, Flash Cannon, Iron Head",1,regular,yes,597,yes,no,no,yes
+Ferrothorn,Grass,Steel,158,179,223,"Bullet Seed, Metal Claw","Power Whip, Flash Cannon, Acid Spray, Thunder, Mirror Shot",3,regular,yes,598,yes,no,no,yes
+Klink,Steel,,98,120,121,"Volt Switch, Charge Beam, Metal Sound","Vise Grip, Discharge, Zap Cannon",1,regular,yes,599,no,no,no,yes
+Klang,Steel,,150,155,174,"Thunder Shock, Charge Beam, Metal Sound","Vise Grip, Thunderbolt, Zap Cannon",1,regular,yes,600,no,no,no,yes
+Klinklang,Steel,,199,155,214,"Thunder Shock, Charge Beam, Metal Sound","Hyper Beam, Flash Cannon, Zap Cannon, Mirror Shot",3,regular,yes,601,no,no,no,yes
+Tynamo,Electric,,105,111,78,"Tackle, Spark",Struggle,1,regular,yes,602,no,no,no,yes
+Eelektrik,Electric,,156,163,130,"Acid, Spark","Crunch, Thunderbolt, Discharge",1,regular,yes,603,no,no,no,yes
+Eelektross,Electric,,217,198,152,"Acid, Spark, Volt Switch*","Crunch, Thunderbolt, Acid Spray, Dragon Claw, Liquidation",3,regular,yes,604,no,no,no,yes
+Mega Eelektross,Electric,,217,198,152,"Acid, Spark, Volt Switch*","Crunch, Thunderbolt, Acid Spray, Dragon Claw, Liquidation",4,mega,no,604,no,no,no,no
+Elgyem,Psychic,,148,146,100,"Confusion, Astonish","Psybeam, Dark Pulse, Psychic",1,regular,yes,605,no,no,no,yes
+Beheeyem,Psychic,,221,181,163,"Confusion, Astonish","Rock Slide, Dark Pulse, Psychic",3,regular,yes,606,no,no,no,yes
+Litwick,Ghost,Fire,108,137,98,"Astonish, Ember","Flame Charge, Flame Burst, Heat Wave, Mystical Fire",1,regular,yes,607,yes,no,no,yes
+Lampent,Ghost,Fire,169,155,115,"Astonish, Ember","Energy Ball, Flame Burst, Heat Wave",1,regular,yes,608,yes,no,no,yes
+Chandelure,Ghost,Fire,271,155,182,"Hex, Fire Spin, Incinerate","Energy Ball, Shadow Ball, Overheat, Flame Charge, Poltergeist*",3,regular,yes,609,yes,no,no,yes
+Mega Chandelure,Ghost,Fire,335,155,227,"Hex, Fire Spin, Incinerate","Energy Ball, Shadow Ball, Overheat, Flame Charge, Poltergeist*, Ominous Wind+",4,mega,yes,609,no,no,no,yes
+Axew,Dragon,,154,130,101,"Scratch, Iron Tail","Dragon Claw, Aqua Tail, Dragon Pulse",1,regular,yes,610,yes,no,no,yes
+Fraxure,Dragon,,212,165,123,"Dragon Tail, Iron Tail","Dragon Claw, Aqua Tail, Night Slash",1,regular,yes,611,yes,no,no,yes
+Haxorus,Dragon,,284,183,172,"Dragon Tail, Counter","Dragon Claw, Surf, Night Slash, Earthquake, Breaking Swipe*",3,regular,yes,612,yes,no,no,yes
+Cubchoo,Ice,,128,146,74,"Powder Snow, Charm","Ice Punch, Icy Wind, Play Rough",1,regular,yes,613,no,no,no,yes
+Beartic,Ice,,233,216,152,"Powder Snow, Charm","Ice Punch, Surf, Play Rough, Liquidation",3,regular,yes,614,no,no,no,yes
+Cryogonal,Ice,,190,190,218,"Ice Shard, Frost Breath","Aurora Beam, Night Slash, Solar Beam, Water Pulse, Triple Axel",3,regular,yes,615,no,yes,no,yes
+Shelmet,Bug,,72,137,140,"Acid, Infestation","Bug Buzz, Body Slam, Signal Beam",1,regular,yes,616,yes,no,no,yes
+Accelgor,Bug,,220,190,120,"Acid, Infestation, Water Shuriken","Bug Buzz, Acid Spray, Signal Beam, Focus Blast, Energy Ball*",3,regular,yes,617,yes,no,no,yes
+Galarian Stunfisk,Ground,Steel,144,240,171,"Mud Shot, Metal Claw","Earthquake, Flash Cannon, Muddy Water, Rock Slide",3,regular,yes,618,yes,no,no,yes
+Stunfisk,Ground,Electric,144,240,171,"Thunder Shock, Mud Shot","Mud Bomb, Discharge, Muddy Water",3,regular,yes,618,yes,no,no,yes
+Mienfoo,Fighting,,160,128,98,"Low Kick, Pound","Brick Break, Low Sweep, Focus Blast, Drain Punch, High Jump Kick*",1,regular,yes,619,no,no,no,yes
+Mienshao,Fighting,,258,163,127,"Low Kick, Poison Jab, Force Palm","Brick Break, Grass Knot, Stone Edge, Blaze Kick, Brutal Swing, Drain Punch",3,regular,yes,620,no,no,no,yes
+Druddigon,Dragon,,213,184,170,"Dragon Tail, Bite","Dragon Claw, Night Slash, Hyper Beam, Rock Tomb",3,regular,yes,621,no,no,no,yes
+Golett,Ground,Ghost,127,153,92,"Astonish, Mud-Slap","Shadow Punch, Brick Break, Night Shade",1,regular,yes,622,yes,no,no,yes
+Golurk,Ground,Ghost,222,205,154,"Astonish, Mud-Slap","Shadow Punch, Dynamic Punch, Earth Power, Poltergeist",3,regular,yes,623,yes,no,no,yes
+Mega Golurk,Ground,Ghost,222,205,154,"Astonish, Mud-Slap","Shadow Punch, Dynamic Punch, Earth Power, Poltergeist",4,mega,no,623,no,no,no,no
+Pawniard,Dark,Steel,154,128,114,"Scratch, Fury Cutter","Night Slash, Iron Head, X-Scissor",1,regular,yes,624,no,no,no,yes
+Bisharp,Dark,Steel,232,163,176,"Snarl, Metal Claw","Dark Pulse, Iron Head, X-Scissor, Focus Blast",1,regular,yes,625,no,no,no,yes
+Bouffalant,Normal,,195,216,182,"Zen Headbutt, Mud Shot","Megahorn, Stomp, Skull Bash, Earthquake",3,regular,yes,626,no,no,no,yes
+Rufflet,Normal,Flying,150,172,97,"Peck, Wing Attack","Aerial Ace, Brave Bird, Rock Tomb, Fly",1,regular,yes,627,no,no,no,yes
+Braviary,Normal,Flying,232,225,152,"Steel Wing, Air Slash","Heat Wave, Brave Bird, Rock Slide, Close Combat, Fly",3,regular,yes,628,no,no,no,yes
+Hisuian Braviary,Psychic,Flying,213,242,137,"Air Slash, Zen Headbutt","Dazzling Gleam, Brave Bird, Psychic, Ominous Wind, Fly",3,regular,yes,628,no,no,no,yes
+Vullaby,Dark,Flying,105,172,139,"Feint Attack, Air Slash","Dark Pulse, Brave Bird, Foul Play",1,regular,yes,629,no,no,no,yes
+Mandibuzz,Dark,Flying,129,242,205,"Snarl, Air Slash","Dark Pulse, Aerial Ace, Foul Play, Shadow Ball",3,regular,yes,630,no,no,no,yes
+Heatmor,Fire,,204,198,129,"Lick, Fire Spin","Flamethrower, Thunder Punch, Power-Up Punch",3,regular,yes,631,no,no,no,yes
+Durant,Bug,Steel,217,151,188,"Bug Bite, Metal Claw","X-Scissor, Iron Head, Stone Edge",3,regular,yes,632,no,no,no,yes
+Deino,Dark,Dragon,116,141,93,"Tackle, Dragon Breath","Dragon Pulse, Crunch, Body Slam",1,regular,yes,633,yes,yes,no,yes
+Zweilous,Dark,Dragon,159,176,135,"Bite, Dragon Breath","Dragon Pulse, Dark Pulse, Body Slam",1,regular,yes,634,yes,yes,no,yes
+Hydreigon,Dark,Dragon,256,211,188,"Bite, Dragon Breath","Dragon Pulse, Dark Pulse, Flash Cannon, Fly, Brutal Swing*",3,regular,yes,635,yes,yes,no,yes
+Larvesta,Bug,Fire,156,146,107,"Ember, Bug Bite","Flame Charge, Bug Buzz, Flame Wheel",1,regular,yes,636,no,no,no,yes
+Volcarona,Bug,Fire,264,198,189,"Fire Spin, Bug Bite","Overheat, Bug Buzz, Solar Beam, Hurricane",3,regular,yes,637,no,no,no,yes
+Cobalion,Steel,Fighting,192,209,229,"Metal Claw, Zen Headbutt, Double Kick","Close Combat, Iron Head, Stone Edge, Sacred Sword*",5,legendary,yes,638,no,no,no,yes
+Terrakion,Rock,Fighting,260,209,192,"Smack Down, Zen Headbutt, Double Kick","Close Combat, Earthquake, Rock Slide, Sacred Sword*",5,legendary,yes,639,no,no,no,yes
+Virizion,Grass,Fighting,192,209,229,"Quick Attack, Zen Headbutt, Double Kick","Close Combat, Leaf Blade, Stone Edge, Sacred Sword*",5,legendary,yes,640,no,no,no,yes
+Tornadus,Flying,,266,188,164,"Bite, Air Slash","Grass Knot, Dark Pulse, Hyper Beam, Hurricane",5,legendary,yes,641,yes,no,no,yes
+Tornadus (Therian Forme),Flying,,238,188,189,"Astonish, Gust","Heat Wave, Psychic, Focus Blast, Hurricane, Bleakwind Storm*",5,legendary,yes,641,yes,no,no,yes
+Thundurus,Electric,Flying,266,188,164,"Astonish, Thunder Shock","Crunch, Thunder, Brick Break, Thunder Punch",5,legendary,yes,642,yes,no,no,yes
+Thundurus (Therian Forme),Electric,Flying,295,188,161,"Bite, Volt Switch","Sludge Wave, Thunder, Focus Blast, Thunderbolt, Wildbolt Storm*",5,legendary,yes,642,yes,no,no,yes
+Reshiram,Dragon,Fire,275,205,211,"Dragon Breath, Fire Fang","Crunch, Overheat, Draco Meteor, Stone Edge, Fusion Flare*",5,legendary,yes,643,yes,no,no,yes
+Zekrom,Dragon,Electric,275,205,211,"Dragon Breath, Charge Beam","Outrage, Wild Charge, Flash Cannon, Crunch, Fusion Bolt*",5,legendary,yes,644,no,no,no,yes
+Landorus,Ground,Flying,261,205,182,"Mud Shot, Rock Throw","Earth Power, Outrage, Rock Slide, Focus Blast",5,legendary,yes,645,yes,no,no,yes
+Landorus (Therian Forme),Ground,Flying,289,205,179,"Mud Shot, Extrasensory","Earthquake, Bulldoze, Stone Edge, Superpower, Sandsear Storm*",5,legendary,yes,645,yes,no,no,yes
+Black Kyurem,Dragon,Ice,310,245,183,"Dragon Tail, Shadow Claw","Iron Head, Blizzard, Stone Edge, Outrage, Fusion Bolt, Freeze Shock",5,legendary,yes,646,no,no,no,yes
+Kyurem,Dragon,Ice,246,245,170,"Dragon Breath, Steel Wing","Dragon Claw, Blizzard, Draco Meteor, Glaciate*",5,legendary,yes,646,no,no,no,yes
+White Kyurem,Dragon,Ice,310,245,183,"Dragon Breath, Steel Wing, Ice Fang","Dragon Pulse, Blizzard, Ancient Power, Focus Blast, Fusion Flare, Ice Burn",5,legendary,yes,646,no,no,no,yes
+Keldeo,Water,Fighting,260,209,192,"Poison Jab, Low Kick","Aqua Jet, Close Combat, Hydro Pump, X-Scissor, Sacred Sword",5,mythical,yes,647,no,no,no,no
+Keldeo (Resolute Form),Water,Fighting,260,209,192,"Poison Jab, Low Kick","Aqua Jet, Close Combat, Hydro Pump, X-Scissor, Sacred Sword, Secret Sword",5,mythical,yes,647,no,no,no,no
+Meloetta,Normal,Psychic,250,225,225,"Quick Attack, Low Kick","Close Combat, Fire Punch, Ice Punch, Hyper Beam",5,mythical,yes,648,no,no,no,no
+Meloetta (Aria Forme),Normal,Psychic,250,225,225,"Quick Attack, Confusion","Psyshock, Thunderbolt, Dazzling Gleam, Hyper Beam",5,mythical,yes,648,no,no,no,no
+Meloetta (Pirouette Forme),Normal,Fighting,269,225,188,"Quick Attack, Low Kick","Close Combat, Fire Punch, Ice Punch, Hyper Beam",5,mythical,yes,648,no,no,no,no
+Genesect,Bug,Steel,252,174,199,"Metal Claw, Fury Cutter","X-Scissor, Magnet Bomb, Hyper Beam, Techno Blast (Normal)*",5,mythical,yes,649,no,no,no,yes
+Genesect (Burn Drive),Bug,Steel,252,174,199,"Metal Claw, Fury Cutter","X-Scissor, Magnet Bomb, Flamethrower, Techno Blast (Fire)*",5,mythical,yes,649,no,no,no,yes
+Genesect (Chill Drive),Bug,Steel,252,174,199,"Metal Claw, Fury Cutter","X-Scissor, Magnet Bomb, Ice Beam, Techno Blast (Ice)*",5,mythical,yes,649,no,no,no,yes
+Genesect (Douse Drive),Bug,Steel,252,174,199,"Metal Claw, Fury Cutter","X-Scissor, Magnet Bomb, Gunk Shot, Techno Blast (Water)*",5,mythical,yes,649,no,no,no,yes
+Genesect (Shock Drive),Bug,Steel,252,174,199,"Metal Claw, Fury Cutter","X-Scissor, Magnet Bomb, Zap Cannon, Techno Blast (Electric)*",5,mythical,yes,649,no,no,no,yes
+Chespin,Grass,,110,148,106,"Take Down, Vine Whip","Gyro Ball, Seed Bomb, Body Slam",1,regular,yes,650,yes,no,no,yes
+Quilladin,Grass,,146,156,156,"Low Kick, Vine Whip","Gyro Ball, Energy Ball, Body Slam",1,regular,yes,651,yes,no,no,yes
+Chesnaught,Grass,Fighting,201,204,204,"Low Kick, Vine Whip, Smack Down","Gyro Ball, Energy Ball, Superpower, Solar Beam, Thunder Punch, Frenzy Plant*",3,regular,yes,652,yes,no,no,yes
+Mega Chesnaught,Grass,Fighting,242,204,282,"Low Kick, Vine Whip, Smack Down","Gyro Ball, Energy Ball, Superpower, Solar Beam, Thunder Punch, Frenzy Plant*, Seed Bomb+",4,mega,yes,652,no,no,no,yes
+Fennekin,Fire,,116,120,102,"Scratch, Ember","Psyshock, Flamethrower, Flame Charge",1,regular,yes,653,yes,no,no,yes
+Braixen,Fire,,171,153,130,"Scratch, Ember","Psyshock, Flamethrower, Flame Charge",1,regular,yes,654,yes,no,no,yes
+Delphox,Fire,Psychic,230,181,189,"Scratch, Fire Spin, Zen Headbutt","Psychic, Flamethrower, Flame Charge, Fire Blast, Mystical Fire, Psyshock, Blast Burn*",3,regular,yes,655,yes,no,no,yes
+Mega Delphox,Fire,Psychic,331,181,235,"Scratch, Fire Spin, Zen Headbutt","Psychic, Flamethrower, Flame Charge, Fire Blast, Mystical Fire, Psyshock, Blast Burn*, Mystical Fire+",4,mega,yes,655,no,no,no,yes
+Froakie,Water,,122,121,84,"Pound, Bubble","Water Pulse, Aerial Ace, Surf",1,regular,yes,656,yes,no,no,yes
+Frogadier,Water,,168,144,114,"Pound, Bubble","Water Pulse, Aerial Ace, Surf",1,regular,yes,657,yes,no,no,yes
+Greninja,Water,Dark,223,176,152,"Feint Attack, Bubble, Water Shuriken","Night Slash, Aerial Ace, Surf, Hydro Pump, Hydro Cannon*",3,regular,yes,658,yes,no,no,yes
+Mega Greninja,Water,Dark,299,176,180,"Feint Attack, Bubble, Water Shuriken","Night Slash, Aerial Ace, Surf, Hydro Pump, Hydro Cannon*, Surf+",4,mega,yes,658,no,no,no,yes
+Bunnelby,Normal,,68,116,72,"Mud-Slap, Quick Attack","Dig, Bulldoze, Earthquake",1,regular,yes,659,yes,no,no,yes
+Diggersby,Normal,Ground,112,198,155,"Mud Shot, Quick Attack","Dig, Hyper Beam, Earthquake, Fire Punch, Scorching Sands",3,regular,yes,660,yes,no,no,yes
+Fletchling,Normal,Flying,95,128,80,"Peck, Quick Attack","Aerial Ace, Heat Wave, Swift, Fly",1,regular,yes,661,yes,no,no,yes
+Fletchinder,Fire,Flying,145,158,110,"Peck, Ember, Steel Wing","Aerial Ace, Heat Wave, Flame Charge, Fly",1,regular,yes,662,yes,no,no,yes
+Talonflame,Fire,Flying,176,186,155,"Peck, Fire Spin, Steel Wing, Incinerate*","Brave Bird, Fire Blast, Flame Charge, Hurricane, Fly",3,regular,yes,663,yes,no,no,yes
+Scatterbug,Bug,,63,116,63,"Bug Bite, Tackle",Struggle,1,regular,yes,664,no,no,no,yes
+Spewpa,Bug,,48,128,89,Struggle Bug,Struggle,1,regular,yes,665,no,no,no,yes
+Vivillon,Bug,Flying,176,190,103,"Gust, Struggle Bug","Bug Buzz, Aerial Ace, Energy Ball, Hurricane",3,regular,yes,666,no,no,no,yes
+Litleo,Fire,Normal,139,158,112,"Fire Fang, Tackle, Ember, Incinerate","Flame Charge, Flamethrower, Crunch",1,regular,yes,667,no,no,no,yes
+Pyroar,Fire,Normal,221,200,149,"Fire Fang, Take Down, Ember, Incinerate","Flame Charge, Solar Beam, Dark Pulse, Overheat",3,regular,yes,668,no,no,no,yes
+Mega Pyroar,Fire,Normal,221,200,149,"Fire Fang, Take Down, Ember, Incinerate","Flame Charge, Solar Beam, Dark Pulse, Overheat",4,mega,no,668,no,no,no,no
+Flabébé,Fairy,,108,127,120,"Vine Whip, Tackle","Dazzling Gleam, Petal Blizzard, Psychic",1,regular,yes,669,no,no,no,yes
+Floette,Fairy,,136,144,151,"Vine Whip, Tackle","Dazzling Gleam, Petal Blizzard, Psychic",1,regular,yes,670,no,no,no,yes
+Mega Floette,Fairy,,136,144,151,"Vine Whip, Tackle","Dazzling Gleam, Petal Blizzard, Psychic",4,mega,no,670,no,no,no,no
+Florges,Fairy,,212,186,244,"Vine Whip, Tackle, Razor Leaf, Fairy Wind","Moonblast, Petal Blizzard, Psychic, Disarming Voice, Trailblaze, Chilling Water*",3,regular,yes,671,no,no,no,yes
+Skiddo,Grass,,123,165,102,"Zen Headbutt, Rock Smash","Brick Break, Seed Bomb",1,regular,yes,672,no,no,no,yes
+Gogoat,Grass,,196,265,146,"Zen Headbutt, Rock Smash, Vine Whip","Brick Break, Leaf Blade, Seed Bomb, Rock Slide",3,regular,yes,673,no,no,no,yes
+Pancham,Fighting,,145,167,107,"Low Kick, Tackle","Low Sweep, Crunch, Body Slam",1,regular,yes,674,no,no,no,yes
+Pangoro,Fighting,Dark,226,216,146,"Low Kick, Snarl, Bullet Punch, Karate Chop","Close Combat, Night Slash, Iron Head, Rock Slide",3,regular,yes,675,no,no,no,yes
+Furfrou,Normal,,164,181,167,"Take Down, Bite, Sucker Punch, Sand Attack","Surf, Dark Pulse, Grass Knot",3,regular,yes,676,no,no,no,yes
+Espurr,Psychic,,120,158,114,"Confusion, Scratch","Psyshock, Energy Ball, Psychic",1,regular,yes,677,no,no,no,yes
+Meowstic,Psychic,,166,179,167,"Confusion, Sucker Punch","Psychic, Energy Ball, Thunderbolt",3,regular,yes,678,no,no,no,yes
+Meowstic (Female),Psychic,,166,179,167,"Confusion, Charm, Magical Leaf","Psychic, Energy Ball, Shadow Ball",3,regular,yes,678,no,no,no,yes
+Mega Meowstic,Psychic,,166,179,167,"Confusion, Sucker Punch","Psychic, Energy Ball, Thunderbolt",4,mega,no,678,no,no,no,no
+Honedge,Steel,Ghost,135,128,139,"Psycho Cut, Tackle","Iron Head, Gyro Ball",1,regular,yes,679,no,no,no,yes
+Doublade,Steel,Ghost,188,153,206,"Psycho Cut, Tackle, Shadow Claw","Iron Head, Gyro Ball, Sacred Sword",1,regular,yes,680,no,no,no,yes
+Aegislash,Steel,Ghost,97,155,272,"Psycho Cut, Air Slash","Flash Cannon, Gyro Ball, Shadow Ball",3,regular,yes,681,no,no,no,yes
+Aegislash (Blade Forme),Steel,Ghost,272,155,97,"Psycho Cut, Air Slash","Flash Cannon, Gyro Ball, Shadow Ball",3,regular,yes,681,no,no,no,yes
+Spritzee,Fairy,,110,186,113,"Charm, Charge Beam","Draining Kiss, Thunderbolt",1,regular,yes,682,no,no,no,yes
+Aromatisse,Fairy,,173,226,150,"Charm, Charge Beam, Fairy Wind","Moonblast, Thunderbolt, Psychic, Draining Kiss, Psyshock",3,regular,yes,683,no,no,no,yes
+Swirlix,Fairy,,109,158,119,Tackle,"Draining Kiss, Energy Ball",1,regular,yes,684,no,no,no,yes
+Slurpuff,Fairy,,168,193,163,"Tackle, Charm, Fairy Wind","Play Rough, Energy Ball, Flamethrower, Draining Kiss",3,regular,yes,685,no,no,no,yes
+Inkay,Dark,Psychic,98,142,95,"Peck, Tackle, Psywave","Psybeam, Night Slash",1,regular,yes,686,yes,yes,no,yes
+Malamar,Dark,Psychic,177,200,165,"Peck, Psycho Cut, Psywave","Psybeam, Foul Play, Superpower, Hyper Beam",3,regular,yes,687,yes,yes,no,yes
+Mega Malamar,Dark,Psychic,208,200,222,"Peck, Psycho Cut, Psywave","Psybeam, Foul Play, Superpower, Hyper Beam, Psybeam+",4,mega,yes,687,no,no,no,yes
+Binacle,Rock,Water,96,123,120,"Scratch, Mud-Slap","Ancient Power, Cross Chop, Dig",1,regular,yes,688,no,no,no,yes
+Barbaracle,Rock,Water,194,176,205,"Water Gun, Mud-Slap, Fury Cutter","Skull Bash, Cross Chop, Stone Edge, Grass Knot, Razor Shell",3,regular,yes,689,no,no,no,yes
+Mega Barbaracle,Rock,Fighting,194,176,205,"Water Gun, Mud-Slap, Fury Cutter","Skull Bash, Cross Chop, Stone Edge, Grass Knot, Razor Shell",4,mega,no,689,no,no,no,no
+Skrelp,Poison,Water,109,137,109,"Water Gun, Acid","Aqua Tail, Water Pulse, Twister, Sludge Bomb",1,regular,yes,690,no,no,no,yes
+Dragalge,Poison,Dragon,177,163,207,"Water Gun, Acid, Dragon Tail","Hydro Pump, Aqua Tail, Outrage, Gunk Shot, Focus Blast, Sludge Bomb",3,regular,yes,691,no,no,no,yes
+Mega Dragalge,Poison,Dragon,177,163,207,"Water Gun, Acid, Dragon Tail","Hydro Pump, Aqua Tail, Outrage, Gunk Shot, Focus Blast, Sludge Bomb",4,mega,no,691,no,no,no,no
+Clauncher,Water,,108,137,117,"Water Gun, Smack Down","Water Pulse, Crabhammer, Aqua Jet",1,regular,yes,692,no,no,no,yes
+Clawitzer,Water,,221,174,171,"Water Gun, Smack Down","Water Pulse, Dark Pulse, Ice Beam, Crabhammer",3,regular,yes,693,no,no,no,yes
+Helioptile,Electric,Normal,115,127,78,"Quick Attack, Thunder Shock","Parabolic Charge, Bulldoze, Thunderbolt",1,regular,yes,694,yes,no,no,yes
+Heliolisk,Electric,Normal,219,158,168,"Quick Attack, Volt Switch, Mud-Slap","Parabolic Charge, Bulldoze, Thunderbolt, Grass Knot, Breaking Swipe",3,regular,yes,695,yes,no,no,yes
+Tyrunt,Rock,Dragon,158,151,123,"Dragon Tail, Tackle","Stomp, Ancient Power, Dragon Claw, Rock Tomb",1,regular,yes,696,yes,no,no,yes
+Tyrantrum,Rock,Dragon,227,193,191,"Dragon Tail, Charm, Rock Throw","Crunch, Stone Edge, Outrage, Earthquake, Meteor Beam, Rock Tomb",3,regular,yes,697,yes,no,no,yes
+Amaura,Rock,Ice,124,184,109,"Powder Snow, Frost Breath","Weather Ball (Ice), Ancient Power, Aurora Beam, Thunderbolt",1,regular,yes,698,yes,no,no,yes
+Aurorus,Rock,Ice,186,265,163,"Powder Snow, Frost Breath, Rock Throw","Weather Ball (Ice), Ancient Power, Blizzard, Thunderbolt, Hyper Beam, Meteor Beam",3,regular,yes,699,yes,no,no,yes
+Sylveon,Fairy,,203,216,205,"Charm, Quick Attack, Fairy Wind","Moonblast, Dazzling Gleam, Draining Kiss, Shadow Ball, Last Resort*, Psyshock*",3,regular,yes,700,no,yes,no,yes
+Hawlucha,Fighting,Flying,195,186,153,"Low Kick, Poison Jab","Flying Press, Aerial Ace, X-Scissor, Power-Up Punch",3,regular,yes,701,no,no,no,yes
+Mega Hawlucha,Fighting,Flying,195,186,153,"Low Kick, Poison Jab","Flying Press, Aerial Ace, X-Scissor, Power-Up Punch",4,mega,no,701,no,no,no,no
+Dedenne,Electric,Fairy,164,167,134,"Tackle, Thunder Shock","Discharge, Play Rough, Parabolic Charge",3,regular,yes,702,no,no,no,yes
+Carbink,Rock,Fairy,95,137,285,"Tackle, Rock Throw","Rock Slide, Moonblast, Power Gem",3,regular,yes,703,no,no,no,yes
+Goomy,Dragon,,101,128,112,"Water Gun, Tackle","Dragon Pulse, Sludge Wave, Muddy Water",1,regular,yes,704,no,no,no,yes
+Sliggoo,Dragon,,159,169,176,"Water Gun, Tackle, Dragon Breath","Dragon Pulse, Sludge Wave, Muddy Water, Water Pulse, Body Slam",1,regular,yes,705,no,no,no,yes
+Goodra,Dragon,,220,207,242,"Water Gun, Dragon Breath","Draco Meteor, Sludge Wave, Muddy Water, Power Whip, Aqua Tail, Thunder Punch*",3,regular,yes,706,no,no,no,yes
+Klefki,Steel,Fairy,160,149,179,"Astonish, Tackle","Flash Cannon, Play Rough, Draining Kiss, Foul Play",3,regular,yes,707,no,no,no,yes
+Phantump,Ghost,Grass,125,125,103,"Astonish, Tackle","Seed Bomb, Shadow Ball, Foul Play",1,regular,yes,708,yes,no,no,yes
+Trevenant,Ghost,Grass,201,198,154,"Shadow Claw, Sucker Punch","Seed Bomb, Shadow Ball, Foul Play",3,regular,yes,709,yes,no,no,yes
+Pumpkaboo,Ghost,Grass,122,127,124,"Astonish, Razor Leaf","Grass Knot, Shadow Sneak, Foul Play",1,regular,yes,710,no,no,no,yes
+Pumpkaboo (Average Size),Ghost,Grass,121,135,123,"Astonish, Razor Leaf","Grass Knot, Shadow Sneak, Foul Play",1,regular,yes,710,no,no,no,yes
+Pumpkaboo (Large Size),Ghost,Grass,120,144,122,"Astonish, Razor Leaf","Grass Knot, Shadow Sneak, Foul Play",1,regular,yes,710,no,no,no,yes
+Pumpkaboo (Super Size),Ghost,Grass,118,153,120,"Astonish, Razor Leaf","Grass Knot, Shadow Sneak, Foul Play",1,regular,yes,710,no,no,no,yes
+Gourgeist,Ghost,Grass,171,146,219,"Hex, Razor Leaf, Incinerate","Seed Bomb, Shadow Ball, Foul Play, Fire Blast, Poltergeist",3,regular,yes,711,no,no,no,yes
+Gourgeist (Average Size),Ghost,Grass,175,163,213,"Hex, Razor Leaf, Incinerate","Seed Bomb, Shadow Ball, Foul Play, Fire Blast, Poltergeist",3,regular,yes,711,no,no,no,yes
+Gourgeist (Large Size),Ghost,Grass,179,181,206,"Hex, Razor Leaf, Incinerate","Seed Bomb, Shadow Ball, Foul Play, Fire Blast, Poltergeist",3,regular,yes,711,no,no,no,yes
+Gourgeist (Super Size),Ghost,Grass,182,198,200,"Hex, Razor Leaf, Incinerate","Seed Bomb, Shadow Ball, Foul Play, Fire Blast, Poltergeist",3,regular,yes,711,no,no,no,yes
+Bergmite,Ice,,117,146,120,"Bite, Tackle","Crunch, Icy Wind, Mirror Coat",1,regular,yes,712,no,no,no,yes
+Avalugg,Ice,,196,216,240,"Bite, Ice Fang","Crunch, Avalanche, Earthquake, Body Slam, Mirror Coat, Icy Wind",3,regular,yes,713,no,no,no,yes
+Hisuian Avalugg,Ice,Rock,214,216,238,"Bite, Tackle, Powder Snow","Crunch, Rock Slide, Blizzard, Icy Wind",3,regular,yes,713,no,no,no,yes
+Noibat,Flying,Dragon,83,120,73,"Wing Attack, Bite","Dragon Pulse, Air Cutter, Heat Wave",1,regular,yes,714,yes,no,no,yes
+Noivern,Flying,Dragon,205,198,175,"Air Slash, Bite","Draco Meteor, Hurricane, Heat Wave, Psychic, Boomburst*",3,regular,yes,715,yes,no,no,yes
+Xerneas,Fairy,,250,246,185,"Tackle, Zen Headbutt, Geomancy*","Moonblast, Megahorn, Close Combat, Giga Impact, Thunder",5,legendary,yes,716,no,no,no,yes
+Yveltal,Dark,Flying,250,246,185,"Sucker Punch, Snarl, Gust","Dark Pulse, Hurricane, Focus Blast, Hyper Beam, Psychic, Oblivion Wing*",5,legendary,yes,717,no,no,no,yes
+Zygarde,Dragon,Ground,203,239,232,"Dragon Tail, Bite, Zen Headbutt","Outrage, Earthquake, Crunch, Hyper Beam, Bulldoze",5,legendary,yes,718,no,no,no,yes
+Zygarde (10% Forme),Dragon,Ground,205,144,173,"Dragon Tail, Bite, Zen Headbutt","Outrage, Earthquake, Crunch, Hyper Beam, Bulldoze",5,legendary,yes,718,no,no,no,yes
+Zygarde (Complete Forme),Dragon,Ground,184,389,207,"Dragon Tail, Bite, Zen Headbutt","Outrage, Earthquake, Crunch, Hyper Beam, Bulldoze",5,legendary,yes,718,no,no,no,yes
+Mega Zygarde,Dragon,Ground,203,239,232,"Dragon Tail, Bite, Zen Headbutt","Outrage, Earthquake, Crunch, Hyper Beam, Bulldoze",4,mega,no,718,no,no,no,no
+Diancie,Rock,Fairy,190,137,285,"Tackle, Rock Throw","Rock Slide, Moonblast, Power Gem",5,mythical,yes,719,no,no,no,no
+Mega Diancie,Rock,Fairy,342,137,235,"Tackle, Rock Throw","Rock Slide, Moonblast, Power Gem",4,mega,yes,719,no,no,no,yes
+Hoopa,Psychic,Ghost,261,173,187,"Confusion, Astonish","Shadow Ball, Psybeam, Psychic",5,mythical,yes,720,no,no,no,no
+Hoopa Unbound,Psychic,Dark,311,173,191,"Confusion, Astonish","Shadow Ball, Dark Pulse, Psychic",5,mythical,yes,720,no,no,no,yes
+Volcanion,Fire,Water,252,190,216,"Incinerate, Water Gun, Take Down","Hydro Pump, Overheat, Earth Power, Sludge Bomb, Scald",5,mythical,yes,721,no,no,no,no
+Rowlet,Grass,Flying,102,169,99,"Tackle, Razor Leaf, Leafage, Magical Leaf","Seed Bomb, Energy Ball",1,regular,yes,722,no,no,no,yes
+Dartrix,Grass,Flying,142,186,139,"Peck, Razor Leaf, Leafage, Magical Leaf","Seed Bomb, Energy Ball, Brave Bird",1,regular,yes,723,no,no,no,yes
+Decidueye,Grass,Ghost,210,186,179,"Astonish, Razor Leaf, Leafage, Magical Leaf","Shadow Sneak, Energy Ball, Brave Bird, Spirit Shackle, Frenzy Plant*",3,regular,yes,724,no,no,no,yes
+Hisuian Decidueye,Grass,Fighting,213,204,174,"Magical Leaf, Psycho Cut","Trailblaze, Energy Ball, Aura Sphere, Aerial Ace, Night Shade",3,regular,yes,724,no,no,no,yes
+Litten,Fire,,128,128,79,"Scratch, Ember","Flamethrower, Flame Charge, Crunch",1,regular,yes,725,no,no,no,yes
+Torracat,Fire,,174,163,103,"Bite, Ember","Flamethrower, Flame Charge, Crunch",1,regular,yes,726,no,no,no,yes
+Incineroar,Fire,Dark,214,216,175,"Snarl, Fire Fang, Double Kick","Fire Blast, Flame Charge, Dark Pulse, Blaze Kick, Darkest Lariat, Brutal Swing, Drain Punch, Blast Burn*",3,regular,yes,727,no,no,no,yes
+Popplio,Water,,120,137,103,"Pound, Water Gun","Aqua Jet, Water Pulse, Aqua Tail",1,regular,yes,728,no,no,no,yes
+Brionne,Water,,168,155,145,"Charm, Water Gun","Aqua Jet, Water Pulse, Disarming Voice",1,regular,yes,729,no,no,no,yes
+Primarina,Water,Fairy,232,190,195,"Charm, Waterfall","Psychic, Hydro Pump, Moonblast, Disarming Voice, Sparkling Aria, Hydro Cannon*",3,regular,yes,730,no,no,no,yes
+Pikipek,Normal,Flying,136,111,59,"Peck, Rock Smash","Drill Peck, Aerial Ace, Sky Attack",1,regular,yes,731,yes,no,no,yes
+Trumbeak,Normal,Flying,159,146,100,"Peck, Rock Smash","Drill Peck, Rock Blast, Sky Attack",1,regular,yes,732,yes,no,no,yes
+Toucannon,Normal,Flying,222,190,146,"Peck, Rock Smash, Bullet Seed","Drill Peck, Rock Blast, Flash Cannon, Beak Blast*",3,regular,yes,733,yes,no,no,yes
+Yungoos,Normal,,122,134,56,"Tackle, Bite","Hyper Fang, Crunch, Rock Tomb",1,regular,yes,734,no,no,no,yes
+Gumshoos,Normal,,194,204,113,"Take Down, Bite","Hyper Fang, Crunch, Rock Tomb",3,regular,yes,735,no,no,no,yes
+Grubbin,Bug,,115,132,85,"Bug Bite, Spark","X-Scissor, Vise Grip, Crunch",1,regular,yes,736,yes,no,no,yes
+Charjabug,Bug,Electric,145,149,161,"Bug Bite, Spark, Volt Switch*","X-Scissor, Discharge, Crunch",1,regular,yes,737,yes,no,no,yes
+Vikavolt,Bug,Electric,254,184,158,"Bug Bite, Spark, Mud-Slap, Volt Switch*","X-Scissor, Discharge, Crunch, Fly",3,regular,yes,738,yes,no,no,yes
+Crabrawler,Fighting,,150,132,104,"Rock Smash, Bubble","Power-Up Punch, Crabhammer, Payback, Brick Break",1,regular,yes,739,no,no,no,yes
+Crabominable,Fighting,Ice,231,219,138,"Rock Smash, Bubble","Power-Up Punch, Crabhammer, Payback, Ice Punch, Brick Break",3,regular,yes,740,no,no,no,yes
+Mega Crabominable,Fighting,Ice,231,219,138,"Rock Smash, Bubble","Power-Up Punch, Crabhammer, Payback, Ice Punch, Brick Break",4,mega,no,740,no,no,no,no
+Oricorio,Fire,Flying,196,181,145,"Pound, Air Slash","Aerial Ace, Air Cutter, Hurricane",3,regular,yes,741,no,no,no,yes
+Oricorio (Pa’u Style),Psychic,Flying,196,181,145,"Pound, Air Slash","Aerial Ace, Air Cutter, Hurricane",3,regular,yes,741,no,no,no,yes
+Oricorio (Pom-Pom Style),Electric,Flying,196,181,145,"Pound, Air Slash","Aerial Ace, Air Cutter, Hurricane",3,regular,yes,741,no,no,no,yes
+Oricorio (Sensu Style),Ghost,Flying,196,181,145,"Pound, Air Slash","Aerial Ace, Air Cutter, Hurricane",3,regular,yes,741,no,no,no,yes
+Cutiefly,Bug,Fairy,110,120,81,"Fairy Wind, Struggle Bug","Dazzling Gleam, Bug Buzz",1,regular,yes,742,no,no,no,yes
+Ribombee,Bug,Fairy,198,155,146,"Fairy Wind, Struggle Bug, Charm","Dazzling Gleam, Bug Buzz, Draining Kiss",3,regular,yes,743,no,no,no,yes
+Rockruff,Rock,,117,128,78,"Tackle, Rock Throw","Stone Edge, Rock Tomb, Crunch, Trailblaze",1,regular,yes,744,no,no,no,yes
+Lycanroc,Rock,,231,181,140,"Sucker Punch, Rock Throw","Stone Edge, Drill Run, Crunch, Trailblaze",3,regular,yes,745,no,no,no,yes
+Lycanroc (Dusk Form),Rock,,234,181,139,"Sucker Punch, Counter, Rock Throw","Stone Edge, Iron Head, Crunch, Trailblaze",3,regular,yes,745,no,no,no,yes
+Lycanroc (Midnight Form),Rock,,218,198,152,"Counter, Rock Throw","Stone Edge, Psychic Fangs, Crunch, Trailblaze",3,regular,yes,745,no,no,no,yes
+Wishiwashi,Water,,46,128,43,"Water Gun, Waterfall, Iron Tail","Brine, Surf, Aqua Tail",3,regular,no,746,no,no,no,no
+Wishiwashi (School Form),Water,,255,128,242,"Water Gun, Waterfall, Iron Tail","Brine, Surf, Aqua Tail",3,regular,no,746,no,no,no,no
+Mareanie,Poison,Water,98,137,110,"Poison Sting, Bite","Brine, Gunk Shot, Sludge Wave",1,regular,yes,747,no,no,no,yes
+Toxapex,Poison,Water,114,137,273,"Poison Jab, Bite","Brine, Gunk Shot, Sludge Wave",3,regular,yes,748,no,no,no,yes
+Mudbray,Ground,,175,172,121,"Mud-Slap, Rock Smash","Bulldoze, Body Slam, Earthquake",1,regular,yes,749,no,no,no,yes
+Mudsdale,Ground,,214,225,174,"Mud-Slap, Rock Smash","Bulldoze, Body Slam, Earthquake, Heavy Slam",3,regular,yes,750,no,no,no,yes
+Dewpider,Water,Bug,72,116,117,"Infestation, Bug Bite","Water Pulse, Bubble Beam, Mirror Coat",1,regular,yes,751,yes,no,no,yes
+Araquanid,Water,Bug,126,169,219,"Infestation, Bug Bite","Bug Buzz, Bubble Beam, Mirror Coat, Water Pulse",3,regular,yes,752,yes,no,no,yes
+Fomantis,Grass,,100,120,64,"Razor Leaf, Fury Cutter, Leafage","Leaf Blade, Energy Ball, Grass Knot, Trailblaze",1,regular,yes,753,no,no,no,yes
+Lurantis,Grass,,192,172,169,"Razor Leaf, Fury Cutter, Leafage","Leaf Blade, Leaf Storm, Superpower, X-Scissor, Trailblaze",3,regular,yes,754,no,no,no,yes
+Morelull,Grass,Fairy,108,120,119,Astonish,"Dazzling Gleam, Seed Bomb",1,regular,yes,755,yes,no,no,yes
+Shiinotic,Grass,Fairy,154,155,168,Astonish,"Moonblast, Seed Bomb, Sludge Bomb",3,regular,yes,756,yes,no,no,yes
+Salandit,Poison,Fire,136,134,80,"Ember, Poison Jab","Poison Fang, Flamethrower, Dragon Pulse",1,regular,yes,757,no,no,no,yes
+Salazzle,Poison,Fire,228,169,130,"Incinerate, Poison Jab","Poison Fang, Fire Blast, Dragon Pulse, Sludge Wave",3,regular,yes,758,no,no,no,yes
+Stufful,Normal,Fighting,136,172,95,"Tackle, Take Down","Superpower, Brick Break, Stomp",1,regular,yes,759,yes,no,no,yes
+Bewear,Normal,Fighting,226,260,141,"Tackle, Low Kick, Shadow Claw","Superpower, Payback, Stomp, Drain Punch*",3,regular,yes,760,yes,no,no,yes
+Bounsweet,Grass,,55,123,69,"Razor Leaf, Charm","Energy Ball, Draining Kiss",1,regular,yes,761,no,yes,no,yes
+Steenee,Grass,,78,141,94,"Razor Leaf, Charm","Energy Ball, Draining Kiss, Grass Knot, Triple Axel",1,regular,yes,762,no,yes,no,yes
+Tsareena,Grass,,222,176,195,"Razor Leaf, Charm, Magical Leaf","Energy Ball, Draining Kiss, Grass Knot, Stomp, Triple Axel, High Jump Kick*",3,regular,yes,763,no,yes,no,yes
+Comfey,Fairy,,165,139,215,"Vine Whip, Hidden Power","Petal Blizzard, Grass Knot, Draining Kiss",3,regular,yes,764,no,no,no,yes
+Oranguru,Normal,Psychic,168,207,192,"Confusion, Zen Headbutt, Yawn","Psychic, Foul Play, Future Sight, Trailblaze, Brutal Swing",3,regular,yes,765,no,no,no,yes
+Passimian,Fighting,,222,225,160,"Counter, Rock Smash, Take Down","Brick Break, Close Combat, Superpower, Brutal Swing, Drain Punch",3,regular,yes,766,no,yes,no,yes
+Wimpod,Bug,Water,67,93,74,Struggle Bug,Bug Buzz,1,regular,yes,767,no,no,no,yes
+Golisopod,Bug,Water,218,181,226,"Fury Cutter, Metal Claw, Waterfall, Shadow Claw","X-Scissor, Aqua Jet, Aerial Ace, Liquidation, Razor Shell",3,regular,yes,768,no,no,no,yes
+Mega Golisopod,Bug,Steel,218,181,226,"Fury Cutter, Metal Claw, Waterfall, Shadow Claw","X-Scissor, Aqua Jet, Aerial Ace, Liquidation, Razor Shell",4,mega,no,768,no,no,no,no
+Sandygast,Ghost,Ground,120,146,118,"Astonish, Mud Shot, Sand Attack","Sand Tomb, Shadow Ball, Earth Power, Scorching Sands",1,regular,yes,769,no,no,no,yes
+Palossand,Ghost,Ground,178,198,178,"Astonish, Mud Shot, Sand Attack","Sand Tomb, Shadow Ball, Earth Power, Scorching Sands",3,regular,yes,770,no,no,no,yes
+Pyukumuku,Water,,97,146,224,Counter,Mirror Coat,3,regular,yes,771,no,no,no,yes
+Type: Null,Normal,,184,216,184,"Tackle, Take Down","Tri Attack, Iron Head, Aerial Ace",5,legendary,no,772,no,no,no,no
+Silvally,Normal,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Bug),Bug,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Dark),Dark,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Dragon),Dragon,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Electric),Electric,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Fairy),Fairy,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Fighting),Fighting,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Fire),Fire,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Flying),Flying,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Ghost),Ghost,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Grass),Grass,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Ground),Ground,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Ice),Ice,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Poison),Poison,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Psychic),Psychic,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Rock),Rock,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Steel),Steel,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Silvally (Type: Water),Water,,198,216,198,"Tackle, Take Down, Bite","Tri Attack, Iron Head, Aerial Ace, X-Scissor",5,legendary,no,773,no,no,no,no
+Minior,Rock,Flying,116,155,194,"Rollout, Take Down","Power Gem, Ancient Power, Acrobatics",3,regular,yes,774,no,no,no,yes
+Minior (Red),Rock,Flying,218,155,131,"Rollout, Take Down","Power Gem, Ancient Power, Acrobatics",3,regular,yes,774,no,no,no,yes
+Komala,Normal,,216,163,165,"Rollout, Yawn","Play Rough, Bulldoze, Payback",3,regular,yes,775,no,no,no,yes
+Turtonator,Fire,Dragon,165,155,215,"Ember, Fire Spin, Incinerate","Overheat, Flamethrower, Dragon Pulse, Flash Cannon, Brutal Swing, Dragon Claw",3,regular,yes,776,no,no,no,yes
+Togedemaru,Electric,Steel,190,163,145,"Thunder Shock, Spark","Fell Stinger, Wild Charge, Gyro Ball",3,regular,yes,777,no,no,no,yes
+Mimikyu,Ghost,Fairy,177,146,199,"Shadow Claw, Hex","Shadow Sneak, Play Rough, Thunder",3,regular,yes,778,no,no,no,yes
+Bruxish,Water,Psychic,208,169,145,"Water Gun, Confusion, Bite","Psychic Fangs, Aqua Tail, Crunch, Psyshock",3,regular,yes,779,no,no,no,yes
+Drampa,Normal,Dragon,231,186,164,"Dragon Breath, Extrasensory","Outrage, Dragon Pulse, Fly, Swift",3,regular,yes,780,no,yes,no,yes
+Mega Drampa,Normal,Dragon,231,186,164,"Dragon Breath, Extrasensory","Outrage, Dragon Pulse, Fly, Swift",4,mega,no,780,no,no,no,no
+Dhelmise,Ghost,Grass,233,172,179,"Astonish, Shadow Claw, Metal Sound","Power Whip, Shadow Ball, Heavy Slam, Wrap, Brutal Swing",3,regular,yes,781,no,no,no,yes
+Jangmo-o,Dragon,,102,128,108,"Tackle, Dragon Tail","Dragon Claw, Brick Break, Dragon Pulse",1,regular,yes,782,no,no,no,yes
+Hakamo-o,Dragon,Fighting,145,146,162,"Tackle, Dragon Tail","Dragon Claw, Brick Break, Dragon Pulse, Rock Tomb",1,regular,yes,783,no,no,no,yes
+Kommo-o,Dragon,Fighting,222,181,240,"Poison Jab, Dragon Tail, Metal Sound","Dragon Claw, Close Combat, Flamethrower, Boomburst, Brick Break, Upper Hand, Clanging Scales*",3,regular,yes,784,no,no,no,yes
+Tapu Koko,Electric,Fairy,250,172,181,"Volt Switch, Quick Attack","Thunderbolt, Dazzling Gleam, Brave Bird, Thunder, Nature’s Madness*",5,legendary,yes,785,no,no,no,yes
+Tapu Lele,Psychic,Fairy,259,172,208,"Confusion, Astonish","Psyshock, Moonblast, Focus Blast, Future Sight, Draining Kiss, Nature’s Madness*",5,legendary,yes,786,no,no,no,yes
+Tapu Bulu,Grass,Fairy,249,172,215,"Bullet Seed, Rock Smash","Grass Knot, Dazzling Gleam, Megahorn, Solar Beam, Nature’s Madness*",5,legendary,yes,787,no,no,no,yes
+Tapu Fini,Water,Fairy,189,172,254,"Water Gun, Hidden Power","Surf, Moonblast, Ice Beam, Hydro Pump, Nature’s Madness*",5,legendary,yes,788,no,no,no,yes
+Cosmog,Psychic,,54,125,57,Splash,Struggle,5,legendary,yes,789,no,no,no,yes
+Cosmoem,Psychic,,54,125,242,Splash,Struggle,5,legendary,yes,790,no,no,no,yes
+Solgaleo,Psychic,Steel,255,264,191,"Zen Headbutt, Fire Spin","Iron Head, Psychic Fangs, Solar Beam, Flamethrower",5,legendary,yes,791,no,no,no,yes
+Lunala,Psychic,Ghost,255,264,191,"Confusion, Air Slash, Shadow Claw","Shadow Ball, Psychic, Moonblast, Future Sight",5,legendary,yes,792,no,no,no,yes
+Nihilego,Rock,Poison,249,240,210,"Acid, Pound, Poison Jab","Power Gem, Gunk Shot, Sludge Bomb, Rock Slide",5,ultra beast,yes,793,no,no,no,yes
+Buzzwole,Bug,Fighting,236,216,196,"Counter, Poison Jab","Power-Up Punch, Fell Stinger, Lunge, Superpower",5,ultra beast,yes,794,no,no,no,yes
+Pheromosa,Bug,Fighting,316,174,85,"Bug Bite, Low Kick","Focus Blast, Bug Buzz, Lunge, Close Combat",5,ultra beast,yes,795,no,no,no,yes
+Xurkitree,Electric,,330,195,144,"Thunder Shock, Spark","Discharge, Thunder, Power Whip, Dazzling Gleam",5,ultra beast,yes,796,no,no,no,yes
+Celesteela,Steel,Flying,207,219,199,"Air Slash, Smack Down","Iron Head, Body Slam, Heavy Slam, Bulldoze",5,ultra beast,yes,797,no,no,no,yes
+Kartana,Grass,Steel,323,139,182,"Air Slash, Razor Leaf, Fury Cutter","Leaf Blade, X-Scissor, Night Slash, Aerial Ace, Sacred Sword",5,ultra beast,yes,798,no,no,no,yes
+Guzzlord,Dark,Dragon,188,440,99,"Snarl, Dragon Tail","Brutal Swing, Dragon Claw, Crunch, Sludge Bomb",5,ultra beast,yes,799,no,no,no,yes
+Necrozma (Dawn Wings),Psychic,Ghost,277,200,220,"Metal Claw, Psycho Cut, Shadow Claw","Dark Pulse, Future Sight, Iron Head, Outrage, Moongeist Beam",5,legendary,yes,800,no,no,no,yes
+Necrozma (Dusk Mane),Psychic,Steel,277,200,220,"Metal Claw, Psycho Cut, Shadow Claw","Dark Pulse, Future Sight, Iron Head, Outrage, Sunsteel Strike",5,legendary,yes,800,no,no,no,yes
+Ultra Necrozma,Psychic,Dragon,337,200,196,Splash,Struggle,5,legendary,yes,800,no,no,no,yes
+Magearna,Steel,Fairy,246,190,225,Splash,Struggle,5,mythical,no,801,no,no,no,no
+Mega Magearna,Steel,Fairy,246,190,225,Splash,Struggle,4,mega,no,801,no,no,no,no
+Marshadow,Fighting,Ghost,265,207,190,"Sucker Punch, Counter, Poison Jab, Shadow Claw","Close Combat, Fire Punch, Thunder Punch, Ice Punch, Rock Slide",5,mythical,yes,802,no,no,no,no
+Poipole,Poison,,145,167,133,"Poison Jab, Peck","Sludge Bomb, Sludge Wave, Fell Stinger",5,ultra beast,yes,803,no,no,no,yes
+Naganadel,Poison,Dragon,263,177,159,"Poison Jab, Air Slash","Sludge Bomb, Acrobatics, Fell Stinger, Dragon Pulse, Dragon Claw",5,ultra beast,yes,804,no,no,no,yes
+Stakataka,Rock,Steel,213,156,298,"Rock Throw, Take Down","Flash Cannon, Stone Edge, Bulldoze",5,ultra beast,yes,805,no,no,no,yes
+Blacephalon,Fire,Ghost,315,142,148,"Incinerate, Astonish","Mystical Fire, Shadow Ball, Overheat, Mind Blown*",5,ultra beast,yes,806,no,no,no,yes
+Zeraora,Electric,,252,204,177,"Spark, Volt Switch","Thunder Punch, Discharge, Wild Charge, Plasma Fists",5,mythical,yes,807,no,no,no,no
+Mega Zeraora,Electric,,252,204,177,"Spark, Volt Switch","Thunder Punch, Discharge, Wild Charge, Plasma Fists",4,mega,no,807,no,no,no,no
+Meltan,Steel,,118,130,99,Thunder Shock,"Flash Cannon, Thunderbolt",5,mythical,yes,808,no,yes,no,no
+Melmetal,Steel,,226,264,190,Thunder Shock,"Flash Cannon, Thunderbolt, Hyper Beam, Rock Slide, Superpower, Dynamic Punch, Double Iron Bash*",5,mythical,yes,809,no,yes,no,no
+Grookey,Grass,,122,137,91,"Scratch, Razor Leaf","Energy Ball, Grass Knot",1,regular,yes,810,no,yes,no,yes
+Thwackey,Grass,,165,172,134,"Scratch, Razor Leaf","Energy Ball, Grass Knot",1,regular,yes,811,no,yes,no,yes
+Rillaboom,Grass,,239,225,168,"Scratch, Razor Leaf","Energy Ball, Grass Knot, Earth Power, Drum Beating, Frenzy Plant*",3,regular,yes,812,no,yes,yes,yes
+Scorbunny,Fire,,132,137,79,"Tackle, Fire Spin","Flame Charge, Flamethrower",1,regular,yes,813,no,yes,no,yes
+Raboot,Fire,,170,163,125,"Tackle, Fire Spin","Flame Charge, Flamethrower",1,regular,yes,814,no,yes,no,yes
+Cinderace,Fire,,238,190,163,"Tackle, Fire Spin","Flame Charge, Flamethrower, Focus Blast, Pyroball, Blast Burn*",3,regular,yes,815,no,yes,yes,yes
+Sobble,Water,,132,137,79,"Pound, Water Gun","Water Pulse, Surf",1,regular,yes,816,no,yes,no,yes
+Drizzile,Water,,186,163,113,"Pound, Water Gun","Water Pulse, Surf",1,regular,yes,817,no,yes,no,yes
+Inteleon,Water,,262,172,142,"Pound, Water Gun","Water Pulse, Surf, Shadow Ball, Snipe Shot, Hydro Cannon*",3,regular,yes,818,no,yes,yes,yes
+Skwovet,Normal,,95,172,86,"Tackle, Bite, Bullet Seed","Body Slam, Crunch, Trailblaze",1,regular,yes,819,no,yes,no,yes
+Greedent,Normal,,160,260,156,"Tackle, Bite, Bullet Seed, Mud Shot","Body Slam, Crunch, Trailblaze",3,regular,yes,820,no,yes,no,yes
+Rookidee,Flying,,88,116,67,"Peck, Air Slash, Sand Attack","Sky Attack, Payback",1,regular,yes,821,yes,yes,no,yes
+Corvisquire,Flying,,129,169,110,"Peck, Air Slash, Sand Attack","Sky Attack, Payback",1,regular,yes,822,yes,yes,no,yes
+Corviknight,Flying,Steel,163,221,192,"Steel Wing, Air Slash, Sand Attack","Sky Attack, Payback, Iron Head*, Air Cutter*",3,regular,yes,823,yes,yes,no,yes
+Blipbug,Bug,,46,93,67,Struggle Bug,Struggle,1,regular,yes,824,no,no,no,yes
+Dottler,Bug,Psychic,87,137,157,"Struggle Bug, Confusion","Bug Buzz, Psychic",1,regular,yes,825,no,no,no,yes
+Orbeetle,Bug,Psychic,156,155,240,"Struggle Bug, Confusion, Psycho Cut","Bug Buzz, Psychic, Psyshock",3,regular,yes,826,no,no,no,yes
+Nickit,Dark,,85,120,82,"Sucker Punch, Snarl, Quick Attack","Night Slash, Play Rough",1,regular,yes,827,no,no,no,yes
+Thievul,Dark,,172,172,164,"Sucker Punch, Snarl, Quick Attack","Night Slash, Play Rough, Icy Wind*",3,regular,yes,828,no,no,no,yes
+Gossifleur,Grass,,70,120,104,"Razor Leaf, Bullet Seed","Energy Ball, Grass Knot",1,regular,yes,829,no,no,no,yes
+Eldegoss,Grass,,148,155,211,"Razor Leaf, Bullet Seed","Energy Ball, Grass Knot",3,regular,yes,830,no,no,no,yes
+Wooloo,Normal,,76,123,97,"Tackle, Take Down","Wild Charge, Payback, Stomp",1,regular,yes,831,no,yes,no,yes
+Dubwool,Normal,,159,176,198,"Tackle, Take Down, Double Kick","Wild Charge, Payback, Body Slam",3,regular,yes,832,no,yes,no,yes
+Chewtle,Water,,114,137,85,"Water Gun, Bite","Body Slam, Surf",1,regular,no,833,no,no,no,no
+Drednaw,Water,Rock,213,207,164,"Waterfall, Bite","Body Slam, Surf, Rock Blast, Crunch",3,regular,no,834,no,no,no,no
+Yamper,Electric,,80,153,90,"Spark, Bite","Crunch, Thunder",1,regular,yes,835,no,no,no,yes
+Boltund,Electric,,197,170,131,"Spark, Bite","Crunch, Thunder",3,regular,yes,836,no,no,no,yes
+Rolycoly,Rock,,73,102,91,"Smack Down, Tackle","Rock Blast, Rock Slide",1,regular,yes,837,no,no,no,yes
+Carkol,Rock,Fire,114,190,157,"Smack Down, Tackle","Rock Blast, Rock Slide, Flame Charge",1,regular,yes,838,no,no,no,yes
+Coalossal,Rock,Fire,146,242,198,"Smack Down, Fire Spin","Rock Blast, Rock Slide, Flame Charge",3,regular,yes,839,no,no,no,yes
+Applin,Grass,Dragon,71,120,116,Astonish,Struggle,1,regular,yes,840,no,no,no,yes
+Flapple,Grass,Dragon,214,172,144,"Bullet Seed, Dragon Breath","Dragon Pulse, Fly, Outrage, Seed Bomb",3,regular,yes,841,no,no,no,yes
+Appletun,Grass,Dragon,178,242,146,"Bullet Seed, Astonish","Dragon Pulse, Energy Ball, Outrage, Seed Bomb",3,regular,yes,842,no,no,no,yes
+Silicobra,Ground,,103,141,123,"Mud-Slap, Mud Shot","Dig, Bulldoze, Earth Power, Wrap",1,regular,yes,843,no,no,no,yes
+Sandaconda,Ground,,202,176,207,"Mud-Slap, Mud Shot","Dig, Bulldoze, Earth Power, Wrap",3,regular,yes,844,no,no,no,yes
+Cramorant,Flying,Water,173,172,163,"Peck, Water Gun","Dive, Fly, Hydro Pump, Surf",3,regular,yes,845,no,no,no,yes
+Arrokuda,Water,,118,121,72,"Waterfall, Bite, Peck","Crunch, Aqua Jet, Close Combat",1,regular,yes,846,no,no,no,yes
+Barraskewda,Water,,258,156,127,"Waterfall, Bite, Peck","Crunch, Aqua Jet, Close Combat",3,regular,yes,847,no,no,no,yes
+Toxel,Electric,Poison,97,120,65,Acid,Power-Up Punch,1,regular,yes,848,no,no,no,yes
+Toxtricity,Electric,Poison,224,181,140,"Acid, Spark, Poison Jab","Acid Spray, Discharge, Wild Charge, Power-Up Punch",3,regular,yes,849,no,yes,yes,yes
+Sizzlipede,Fire,Bug,118,137,90,"Bug Bite, Ember","Heat Wave, Bug Buzz, Crunch",1,regular,yes,850,no,yes,no,yes
+Centiskorch,Fire,Bug,220,225,158,"Bug Bite, Ember","Heat Wave, Bug Buzz, Crunch, Lunge",3,regular,yes,851,no,yes,no,yes
+Clobbopus,Fighting,,121,137,103,Rock Smash,"Brick Break, Superpower, Ice Punch",1,regular,yes,852,no,no,no,yes
+Grapploct,Fighting,,209,190,162,"Rock Smash, Waterfall","Brick Break, Superpower, Ice Punch, Surf",3,regular,yes,853,no,no,no,yes
+Sinistea,Ghost,,134,120,96,"Astonish, Sucker Punch","Shadow Ball, Dark Pulse, Psychic",1,regular,yes,854,no,no,no,yes
+Polteageist,Ghost,,248,155,189,"Astonish, Sucker Punch, Hex","Shadow Ball, Dark Pulse, Psychic",3,regular,yes,855,no,no,no,yes
+Hatenna,Psychic,,98,123,93,"Confusion, Charm","Psyshock, Psychic, Dazzling Gleam",1,regular,yes,856,no,yes,no,yes
+Hattrem,Psychic,,153,149,133,"Confusion, Charm","Psyshock, Psychic, Dazzling Gleam",1,regular,yes,857,no,yes,no,yes
+Hatterene,Psychic,Fairy,237,149,182,"Confusion, Charm, Psycho Cut","Psyshock, Psychic, Dazzling Gleam, Power Whip",3,regular,yes,858,no,yes,no,yes
+Impidimp,Dark,Fairy,103,128,69,"Bite, Sucker Punch","Foul Play, Dark Pulse, Play Rough",1,regular,yes,859,no,no,no,yes
+Morgrem,Dark,Fairy,145,163,102,"Bite, Sucker Punch","Foul Play, Dark Pulse, Play Rough",1,regular,yes,860,no,no,no,yes
+Grimmsnarl,Dark,Fairy,227,216,139,"Bite, Sucker Punch, Low Kick","Foul Play, Dark Pulse, Play Rough, Power-Up Punch",3,regular,yes,861,no,no,yes,yes
+Obstagoon,Dark,Normal,180,212,194,"Counter, Lick","Cross Chop, Night Slash, Hyper Beam, Gunk Shot, Obstruct*",3,regular,yes,862,yes,no,no,yes
+Perrserker,Steel,,195,172,162,"Metal Claw, Shadow Claw, Metal Sound","Iron Head, Close Combat, Play Rough, Foul Play, Trailblaze",3,regular,yes,863,yes,no,no,yes
+Cursola,Ghost,,253,155,182,"Tackle, Astonish","Rock Blast, Power Gem, Night Shade",3,regular,yes,864,no,no,no,yes
+Sirfetch'd,Fighting,,248,158,176,"Counter, Fury Cutter","Close Combat, Brave Bird, Leaf Blade, Night Slash",3,regular,yes,865,yes,no,no,yes
+Mr. Rime,Ice,Psychic,212,190,179,"Confusion, Zen Headbutt, Ice Shard","Psybeam, Psychic, Ice Punch, Icy Wind, Triple Axel",3,regular,yes,866,yes,no,no,yes
+Runerigus,Ground,Ghost,163,151,237,"Astonish, Shadow Claw","Shadow Ball, Sand Tomb, Rock Tomb, Brutal Swing",3,regular,yes,867,yes,no,no,yes
+Milcery,Fairy,,90,128,97,"Tackle, Charm",Dazzling Gleam,1,regular,no,868,no,no,no,no
+Alcremie,Fairy,,203,163,203,"Tackle, Charm","Dazzling Gleam, Psyshock, Energy Ball",3,regular,no,869,no,no,no,no
+Falinks,Fighting,,193,163,170,"Rock Smash, Counter","Superpower, Brick Break, Megahorn",3,regular,yes,870,no,yes,no,yes
+Mega Falinks,Fighting,,267,163,229,"Rock Smash, Counter","Superpower, Brick Break, Megahorn, Brick Break+",4,mega,yes,870,no,no,no,yes
+Pincurchin,Electric,,176,134,161,"Thunder Shock, Water Gun, Poison Jab","Discharge, Thunderbolt, Bubble Beam",3,regular,no,871,no,no,no,no
+Snom,Ice,Bug,76,102,59,"Powder Snow, Struggle Bug","Icy Wind, Bug Buzz",1,regular,yes,872,no,no,no,yes
+Frosmoth,Ice,Bug,230,172,155,"Powder Snow, Bug Bite","Icy Wind, Bug Buzz, Ice Beam, Hurricane",3,regular,yes,873,no,no,no,yes
+Stonjourner,Rock,,222,225,182,Rock Throw,"Stone Edge, Rock Slide, Stomp",3,regular,yes,874,no,no,no,yes
+Eiscue,Ice,,148,181,195,Powder Snow,"Icy Wind, Weather Ball (Ice), Surf",3,regular,no,875,no,no,no,no
+Eiscue (Noice Face),Ice,,173,181,139,Powder Snow,"Icy Wind, Weather Ball (Ice), Surf",3,regular,no,875,no,no,no,no
+Indeedee,Psychic,Normal,208,155,166,Extrasensory,"Psybeam, Psychic, Shadow Ball",3,regular,yes,876,no,no,no,yes
+Indeedee (Female),Psychic,Normal,184,172,184,Extrasensory,"Psybeam, Psychic, Energy Ball",3,regular,yes,876,no,no,no,yes
+Morpeko,Electric,Dark,192,151,121,"Charge Beam, Bite, Thunder Shock","Seed Bomb, Outrage, Aura Wheel (Electric), Psychic Fangs",3,regular,yes,877,no,no,no,yes
+Morpeko (Hangry Mode),Electric,Dark,192,151,121,"Charge Beam, Bite, Thunder Shock","Seed Bomb, Outrage, Aura Wheel (Dark), Psychic Fangs",3,regular,yes,877,no,no,no,yes
+Cufant,Steel,,140,176,91,"Tackle, Rock Smash","Iron Head, Dig, Play Rough",1,regular,no,878,no,no,no,no
+Copperajah,Steel,,226,263,126,"Tackle, Rock Smash","Iron Head, Dig, Play Rough, Heavy Slam",3,regular,no,879,no,no,no,no
+Dracozolt,Electric,Dragon,195,207,165,"Dragon Tail, Thunder Shock","Discharge, Dragon Pulse, Ancient Power",3,regular,no,880,no,no,no,no
+Arctozolt,Electric,Ice,190,207,166,"Powder Snow, Thunder Shock","Discharge, Avalanche, Ancient Power",3,regular,no,881,no,no,no,no
+Dracovish,Water,Dragon,175,207,185,"Dragon Breath, Water Gun","Brine, Dragon Pulse, Ancient Power",3,regular,no,882,no,no,no,no
+Arctovish,Water,Ice,171,207,185,"Powder Snow, Water Gun","Brine, Avalanche, Ancient Power",3,regular,no,883,no,no,no,no
+Duraludon,Steel,Dragon,239,172,185,"Dragon Tail, Metal Claw","Flash Cannon, Dragon Claw, Hyper Beam",3,regular,yes,884,no,yes,yes,yes
+Dreepy,Dragon,Ghost,117,99,61,"Astonish, Quick Attack",Struggle,1,regular,yes,885,no,no,no,yes
+Drakloak,Dragon,Ghost,163,169,105,"Astonish, Dragon Tail","Dragon Pulse, Shadow Ball, Outrage",1,regular,yes,886,no,no,no,yes
+Dragapult,Dragon,Ghost,266,204,170,"Astonish, Dragon Tail","Dragon Pulse, Shadow Ball, Outrage, Breaking Swipe",3,regular,yes,887,no,no,no,yes
+Zacian (Crowned Sword),Fairy,Steel,332,192,240,"Metal Claw, Air Slash","Play Rough, Close Combat, Giga Impact, Behemoth Blade",5,legendary,yes,888,no,no,no,yes
+Zacian (Hero of Many Battles),Fairy,,254,192,236,"Metal Claw, Snarl, Quick Attack, Fire Fang","Play Rough, Iron Head, Wild Charge, Close Combat",5,legendary,yes,888,no,no,no,yes
+Zamazenta (Crowned Shield),Fighting,Steel,250,192,292,"Metal Claw, Ice Fang","Moonblast, Close Combat, Giga Impact, Behemoth Bash",5,legendary,yes,889,no,no,no,yes
+Zamazenta (Hero of Many Battles),Fighting,,254,192,236,"Metal Claw, Snarl, Quick Attack, Ice Fang","Moonblast, Iron Head, Crunch, Close Combat",5,legendary,yes,889,no,no,no,yes
+Eternatus,Poison,Dragon,278,268,192,"Dragon Tail, Poison Jab","Sludge Bomb, Dragon Pulse, Flamethrower, Dynamax Cannon*",5,legendary,yes,890,no,no,no,no
+Eternatus (Eternamax),Poison,Dragon,251,452,505,"Dragon Tail, Poison Jab","Sludge Bomb, Hyper Beam, Flamethrower, Dynamax Cannon*",5,legendary,yes,890,no,no,no,no
+Kubfu,Fighting,,170,155,112,"Rock Smash, Counter","Brick Break, Dynamic Punch, Close Combat",5,legendary,yes,891,no,yes,no,yes
+Urshifu (Rapid Strike Style),Fighting,Water,254,225,177,"Rock Smash, Counter, Waterfall","Brick Break, Dynamic Punch, Close Combat, Aqua Jet",5,legendary,yes,892,no,yes,no,yes
+Urshifu (Single Strike Style),Fighting,Dark,254,225,177,"Rock Smash, Counter, Sucker Punch","Brick Break, Dynamic Punch, Close Combat, Payback",5,legendary,yes,892,no,yes,no,yes
+Zarude,Dark,Grass,242,233,215,"Vine Whip, Bite","Power Whip, Energy Ball, Dark Pulse",5,mythical,yes,893,no,no,no,no
+Regieleki,Electric,,250,190,125,"Thunder Shock, Lock-On, Volt Switch","Hyper Beam, Thunder, Zap Cannon, Thunder Cage*",5,legendary,yes,894,no,no,no,yes
+Regidrago,Dragon,,202,400,101,"Bite, Dragon Breath*","Hyper Beam, Outrage, Dragon Pulse, Breaking Swipe, Vise Grip, Dragon Energy*",5,legendary,yes,895,no,yes,no,yes
+Glastrier,Ice,,246,225,223,"Tackle, Take Down","Avalanche, Icy Wind, Bulldoze",5,legendary,no,896,no,no,no,no
+Spectrier,Ghost,,273,205,146,"Tackle, Take Down","Shadow Ball, Foul Play, Bulldoze",5,legendary,no,897,no,no,no,no
+Calyrex,Psychic,Grass,162,225,162,"Pound, Confusion","Psyshock, Psychic, Energy Ball",5,legendary,no,898,no,no,no,no
+Calyrex (Ice Rider),Psychic,Ice,268,205,246,"Confusion, Take Down","Psyshock, Psychic, Energy Ball, Avalanche",5,legendary,no,898,no,no,no,no
+Calyrex (Shadow Rider),Psychic,Ghost,324,205,194,"Confusion, Take Down","Psyshock, Psychic, Energy Ball, Shadow Ball",5,legendary,no,898,no,no,no,no
+Wyrdeer,Normal,Psychic,206,230,145,"Tackle, Zen Headbutt, Confusion","Stomp, Wild Charge, Megahorn, Psychic",3,regular,yes,899,no,no,no,yes
+Kleavor,Bug,Rock,253,172,174,"Quick Attack, Air Slash, Fury Cutter","X-Scissor, Rock Slide, Stone Edge, Trailblaze",3,regular,yes,900,no,no,no,yes
+Ursaluna,Ground,Normal,243,277,181,"Tackle, Rock Smash, Smack Down","Fire Punch, Thunder Punch, Aerial Ace, Ice Punch, Trailblaze, Swift, Play Rough, High Horsepower*",3,regular,yes,901,yes,no,no,yes
+Sneasler,Fighting,Poison,259,190,158,"Rock Smash, Poison Jab, Shadow Claw","Aerial Ace, Close Combat, X-Scissor",3,regular,yes,903,yes,no,no,yes
+Overqwil,Dark,Poison,222,198,171,"Poison Sting, Poison Jab","Aqua Tail, Ice Beam, Sludge Bomb, Dark Pulse, Shadow Ball",3,regular,yes,904,yes,no,no,yes
+Enamorus,Fairy,Flying,281,179,162,"Astonish, Zen Headbutt, Fairy Wind","Dazzling Gleam, Fly, Grass Knot",5,legendary,yes,905,no,no,no,yes
+Enamorus (Therian Forme),Fairy,Flying,250,179,201,"Astonish, Extrasensory, Fairy Wind","Moonblast, Fly, Earth Power, Mystical Fire",5,legendary,yes,905,no,no,no,yes
+Sprigatito,Grass,,116,120,99,"Leafage, Charm","Grass Knot, Play Rough, Energy Ball",1,regular,yes,906,no,no,no,yes
+Floragato,Grass,,157,156,128,"Leafage, Charm","Grass Knot, Play Rough, Energy Ball",1,regular,yes,907,no,no,no,yes
+Meowscarada,Grass,Dark,233,183,153,"Leafage, Charm","Grass Knot, Play Rough, Energy Ball, Night Slash, Flower Trick, Frenzy Plant*",3,regular,yes,908,no,no,no,yes
+Fuecoco,Fire,,112,167,96,"Incinerate, Bite","Flamethrower, Disarming Voice, Crunch",1,regular,yes,909,no,no,no,yes
+Crocalor,Fire,,162,191,134,"Incinerate, Bite","Flamethrower, Disarming Voice, Crunch",1,regular,yes,910,no,no,no,yes
+Skeledirge,Fire,Ghost,207,232,178,"Incinerate, Bite, Hex","Flamethrower, Disarming Voice, Crunch, Shadow Ball, Torch Song, Blast Burn*",3,regular,yes,911,no,no,no,yes
+Quaxly,Water,,120,146,86,"Water Gun, Wing Attack","Aqua Jet, Aerial Ace, Liquidation",1,regular,yes,912,no,no,no,yes
+Quaxwell,Water,,162,172,123,"Water Gun, Wing Attack","Aqua Jet, Aerial Ace, Liquidation",1,regular,yes,913,no,no,no,yes
+Quaquaval,Water,Fighting,236,198,159,"Water Gun, Wing Attack, Low Kick","Aqua Jet, Aerial Ace, Liquidation, Close Combat, Aqua Step, Hydro Cannon*",3,regular,yes,914,no,no,no,yes
+Lechonk,Normal,,81,144,79,"Tackle, Take Down","Dig, Trailblaze, Body Slam",1,regular,yes,915,no,no,no,yes
+Oinkologne,Normal,,186,242,153,"Tackle, Take Down, Mud-Slap*","Dig, Trailblaze, Body Slam",3,regular,yes,916,no,no,no,yes
+Oinkologne (Female),Normal,,169,251,162,"Tackle, Take Down, Mud-Slap*","Dig, Trailblaze, Body Slam",3,regular,yes,916,no,no,no,yes
+Tarountula,Bug,,70,111,77,"Bug Bite, Struggle Bug","X-Scissor, Grass Knot, Lunge",1,regular,yes,917,no,no,no,yes
+Spidops,Bug,,139,155,166,"Bug Bite, Counter, Shadow Claw","X-Scissor, Grass Knot, Lunge, Rock Tomb",3,regular,yes,918,no,no,no,yes
+Nymble,Bug,,81,107,65,"Bug Bite, Struggle Bug","X-Scissor, Trailblaze, Bug Buzz",1,regular,yes,919,no,no,no,yes
+Lokix,Bug,Dark,199,174,144,"Bug Bite, Sucker Punch, Counter","X-Scissor, Trailblaze, Bug Buzz, Dark Pulse",3,regular,yes,920,no,no,no,yes
+Pawmi,Electric,,95,128,45,"Spark, Charge Beam, Thunder Shock","Thunderbolt, Discharge, Wild Charge",1,regular,yes,921,no,no,no,yes
+Pawmo,Electric,Fighting,147,155,82,"Spark, Charge Beam, Thunder Shock","Thunderbolt, Discharge, Wild Charge, Thunder Punch",1,regular,yes,922,no,no,no,yes
+Pawmot,Electric,Fighting,232,172,141,"Spark, Charge Beam, Low Kick, Thunder Shock","Thunderbolt, Discharge, Wild Charge, Close Combat, Thunder Punch, Brick Break*",3,regular,yes,923,no,no,no,yes
+Tandemaus,Normal,,98,137,90,"Take Down, Mud Shot, Bullet Seed","Swift, Play Rough, Crunch",1,regular,yes,924,no,no,no,yes
+Maushold,Normal,,159,179,157,"Take Down, Mud Shot, Bullet Seed","Swift, Play Rough, Crunch",3,regular,yes,925,no,no,no,yes
+Fidough,Fairy,,102,114,126,"Charm, Bite","Body Slam, Play Rough, Psychic Fangs",1,regular,yes,926,no,no,no,yes
+Dachsbun,Fairy,,159,149,212,"Charm, Bite, Fire Fang","Body Slam, Play Rough, Psychic Fangs",3,regular,yes,927,no,no,no,yes
+Smoliv,Grass,Normal,100,121,89,"Razor Leaf, Tackle","Seed Bomb, Energy Ball, Earth Power, Trailblaze",1,regular,yes,928,no,no,no,yes
+Dolliv,Grass,Normal,137,141,131,"Razor Leaf, Tackle, Magical Leaf","Seed Bomb, Energy Ball, Earth Power, Trailblaze",1,regular,yes,929,no,no,no,yes
+Arboliva,Grass,Normal,219,186,189,"Razor Leaf, Tackle, Magical Leaf","Seed Bomb, Energy Ball, Earth Power, Trailblaze",3,regular,yes,930,no,no,no,yes
+Squawkabilly,Normal,Flying,185,193,105,"Peck, Air Slash","Aerial Ace, Brave Bird, Fly",3,regular,yes,931,no,no,no,yes
+Nacli,Rock,,95,146,108,"Rock Throw, Mud Shot","Rock Blast, Rock Tomb, Ancient Power",1,regular,yes,932,no,no,no,yes
+Naclstack,Rock,,105,155,160,"Smack Down, Mud Shot","Rock Blast, Rock Tomb, Ancient Power",1,regular,yes,933,no,no,no,yes
+Garganacl,Rock,,171,225,212,"Smack Down, Mud Shot","Rock Blast, Rock Tomb, Ancient Power",3,regular,yes,934,no,no,no,yes
+Charcadet,Fire,,92,120,74,"Ember, Incinerate","Flame Charge, Heat Wave, Flamethrower",1,regular,yes,935,no,no,no,yes
+Armarouge,Fire,Psychic,234,198,185,"Ember, Incinerate","Flame Charge, Heat Wave, Flamethrower, Psyshock",3,regular,yes,936,no,no,no,yes
+Ceruledge,Fire,Ghost,239,181,189,"Ember, Incinerate","Flame Charge, Heat Wave, Flamethrower, Shadow Ball",3,regular,yes,937,no,no,no,yes
+Tadbulb,Electric,,104,156,73,"Thunder Shock, Water Gun","Parabolic Charge, Discharge, Zap Cannon",1,regular,yes,938,no,no,no,yes
+Bellibolt,Electric,,184,240,165,"Thunder Shock, Water Gun, Sucker Punch","Parabolic Charge, Discharge, Zap Cannon",3,regular,yes,939,no,no,no,yes
+Wattrel,Electric,Flying,105,120,75,"Thunder Shock, Peck","Acrobatics, Aerial Ace, Thunderbolt",1,regular,yes,940,no,no,no,yes
+Kilowattrel,Electric,Flying,221,172,132,"Thunder Shock, Air Slash","Acrobatics, Aerial Ace, Thunderbolt",3,regular,yes,941,no,no,no,yes
+Maschiff,Dark,,140,155,108,"Snarl, Bite","Crunch, Payback, Dig",1,regular,yes,942,no,no,no,yes
+Mabosstiff,Dark,,230,190,168,"Snarl, Bite","Crunch, Payback, Dig",3,regular,yes,943,no,no,no,yes
+Shroodle,Poison,Normal,124,120,70,"Mud-Slap, Poison Jab","Acid Spray, Poison Fang, Sludge Bomb",1,regular,yes,944,no,no,no,yes
+Grafaiai,Poison,Normal,199,160,149,"Mud-Slap, Poison Jab","Acid Spray, Poison Fang, Sludge Bomb",3,regular,yes,945,no,no,no,yes
+Bramblin,Grass,Ghost,121,120,64,"Astonish, Bullet Seed","Shadow Sneak, Night Shade, Power Whip",1,regular,yes,946,no,no,no,yes
+Brambleghast,Grass,Ghost,228,146,144,"Hex, Bullet Seed","Shadow Sneak, Night Shade, Power Whip",3,regular,yes,947,no,no,no,yes
+Toedscool,Ground,Grass,97,120,149,"Mud-Slap, Mud Shot","Earth Power, Seed Bomb, Wrap",1,regular,yes,948,no,no,no,yes
+Toedscruel,Ground,Grass,166,190,209,"Mud-Slap, Mud Shot","Earth Power, Seed Bomb, Wrap, Acid Spray",3,regular,yes,949,no,no,no,yes
+Klawf,Rock,,184,172,185,"Rock Throw, Mud-Slap","Rock Slide, Rock Tomb, Bulldoze",3,regular,yes,950,no,no,no,yes
+Capsakid,Grass,,118,137,76,"Leafage, Razor Leaf","Leaf Storm, Grass Knot, Seed Bomb",1,regular,no,951,no,no,no,no
+Scovillain,Grass,Fire,216,163,130,"Leafage, Fire Fang","Leaf Storm, Grass Knot, Overheat, Flamethrower",3,regular,no,952,no,no,no,no
+Mega Scovillain,Grass,Fire,216,163,130,"Leafage, Fire Fang","Leaf Storm, Grass Knot, Overheat, Flamethrower",4,mega,no,952,no,no,no,no
+Rellor,Bug,,86,121,108,"Bug Bite, Struggle Bug","Dig, Bug Buzz, Lunge",1,regular,no,953,no,no,no,no
+Rabsca,Bug,Psychic,201,181,178,"Bug Bite, Confusion","Dig, Bug Buzz, Lunge, Psybeam",3,regular,no,954,no,no,no,no
+Flittle,Psychic,,105,102,60,"Peck, Confusion","Psybeam, Psyshock, Psychic",1,regular,yes,955,no,no,no,yes
+Espathra,Psychic,,204,216,127,"Peck, Confusion","Psybeam, Psyshock, Psychic, Dazzling Gleam",3,regular,yes,956,no,no,no,yes
+Tinkatink,Fairy,Steel,85,137,110,"Fairy Wind, Rock Smash","Play Rough, Flash Cannon",1,regular,yes,957,no,no,no,yes
+Tinkatuff,Fairy,Steel,109,163,145,"Fairy Wind, Rock Smash","Play Rough, Flash Cannon",1,regular,yes,958,no,no,no,yes
+Tinkaton,Fairy,Steel,155,198,196,"Fairy Wind, Rock Smash","Play Rough, Flash Cannon, Bulldoze, Heavy Slam, Gigaton Hammer*",3,regular,yes,959,no,no,no,yes
+Wiglett,Water,,109,67,52,"Water Gun, Mud-Slap","Liquidation, Dig, Surf",1,regular,yes,960,no,no,no,yes
+Wugtrio,Water,,205,111,136,"Water Gun, Mud-Slap","Liquidation, Dig, Surf",3,regular,yes,961,no,no,no,yes
+Bombirdier,Flying,Dark,198,172,172,"Wing Attack, Rock Throw, Sucker Punch","Payback, Aerial Ace, Fly, Rock Tomb",3,regular,yes,962,no,no,no,yes
+Finizen,Water,,90,172,80,"Waterfall, Charm","Aqua Jet, Water Pulse, Icy Wind",1,regular,no,963,no,no,no,no
+Palafin,Water,,143,225,144,"Waterfall, Charm, Counter","Aqua Jet, Water Pulse, Icy Wind, Drain Punch, Acrobatics",3,regular,no,964,no,no,no,no
+Palafin (Hero Form),Water,,322,225,196,"Waterfall, Charm, Counter","Aqua Jet, Water Pulse, Icy Wind, Drain Punch, Acrobatics",3,regular,no,964,no,no,no,no
+Varoom,Steel,Poison,123,128,107,"Lick, Poison Jab, Metal Sound","Acid Spray, Gunk Shot, Gyro Ball",1,regular,yes,965,no,no,no,yes
+Revavroom,Steel,Poison,229,190,168,"Lick, Poison Jab, Metal Sound","Acid Spray, Gunk Shot, Gyro Ball, Overheat",3,regular,yes,966,no,no,no,yes
+Cyclizar,Dragon,Normal,205,172,142,"Dragon Tail, Take Down","Dragon Claw, Body Slam, Trailblaze",3,regular,no,967,no,no,no,no
+Orthworm,Steel,,161,172,219,"Iron Tail, Mud-Slap","Rock Tomb, Earthquake, Iron Head",3,regular,yes,968,no,no,no,yes
+Glimmet,Rock,Poison,187,134,104,"Rock Throw, Smack Down","Dazzling Gleam, Power Gem, Sludge Wave",1,regular,yes,969,no,no,no,yes
+Glimmora,Rock,Poison,246,195,177,"Rock Throw, Smack Down","Dazzling Gleam, Power Gem, Sludge Wave, Meteor Beam",3,regular,yes,970,no,no,no,yes
+Mega Glimmora,Rock,Poison,246,195,177,"Rock Throw, Smack Down","Dazzling Gleam, Power Gem, Sludge Wave, Meteor Beam",4,mega,no,970,no,no,no,no
+Greavard,Ghost,,105,137,106,"Lick, Bite","Shadow Ball, Dig, Psychic Fangs",1,regular,yes,971,no,no,no,yes
+Houndstone,Ghost,,186,176,195,"Lick, Bite","Shadow Ball, Dig, Psychic Fangs, Play Rough",3,regular,yes,972,no,no,no,yes
+Flamigo,Flying,Fighting,227,193,145,"Wing Attack, Double Kick","Aerial Ace, Brave Bird, Upper Hand",3,regular,yes,973,no,no,no,yes
+Cetoddle,Ice,,119,239,80,"Ice Shard, Tackle, Powder Snow","Body Slam, Avalanche, Heavy Slam",1,regular,yes,974,no,no,no,yes
+Cetitan,Ice,,208,347,123,"Ice Shard, Tackle, Powder Snow","Body Slam, Avalanche, Heavy Slam, Superpower, Icicle Spear",3,regular,yes,975,no,no,no,yes
+Veluza,Water,Psychic,196,207,139,"Ice Fang, Zen Headbutt","Water Pulse, Psychic Fangs, Drill Run, Crunch",3,regular,no,976,no,no,no,no
+Dondozo,Water,,176,312,178,"Waterfall, Water Gun","Outrage, Surf, Hydro Pump, Liquidation",3,regular,yes,977,no,no,no,yes
+Tatsugiri,Dragon,Water,226,169,166,"Take Down, Water Gun","Outrage, Surf, Hydro Pump, Muddy Water",3,regular,yes,978,no,no,no,yes
+Mega Tatsugiri,Dragon,Water,226,169,166,"Take Down, Water Gun","Outrage, Surf, Hydro Pump, Muddy Water",4,mega,no,978,no,no,no,no
+Annihilape,Fighting,Ghost,220,242,178,"Low Kick, Counter","Close Combat, Low Sweep, Night Slash, Ice Punch, Shadow Ball, Rage Fist*",3,regular,yes,979,yes,no,no,yes
+Clodsire,Poison,Ground,127,277,151,"Poison Sting, Mud Shot","Sludge Bomb, Earthquake, Stone Edge, Acid Spray, Water Pulse, Megahorn*",3,regular,yes,980,no,no,no,yes
+Farigiraf,Normal,Psychic,209,260,136,"Tackle, Confusion, Double Kick","Psychic, Thunderbolt, Mirror Coat, Psychic Fangs",3,regular,no,981,no,no,no,no
+Dudunsparce,Normal,,188,268,150,"Bite, Astonish, Rollout, Dragon Tail","Dig, Rock Slide, Drill Run, Body Slam",3,regular,yes,982,no,no,no,yes
+Kingambit,Dark,Steel,238,225,203,"Snarl, Metal Claw, Metal Sound, Low Kick","Dark Pulse, Iron Head, X-Scissor, Focus Blast, Foul Play, Kowtow Cleave*",3,regular,yes,983,no,no,no,yes
+Great Tusk,Ground,Fighting,249,251,209,Splash,Struggle,3,regular,no,984,no,no,no,no
+Scream Tail,Fairy,Psychic,139,251,234,Splash,Struggle,3,regular,no,985,no,no,no,no
+Brute Bonnet,Grass,Dark,232,244,190,Splash,Struggle,3,regular,no,986,no,no,no,no
+Flutter Mane,Ghost,Fairy,280,146,235,Splash,Struggle,3,regular,no,987,no,no,no,no
+Slither Wing,Bug,Fighting,261,198,193,Splash,Struggle,3,regular,no,988,no,no,no,no
+Sandy Shocks,Electric,Ground,244,198,195,Splash,Struggle,3,regular,no,989,no,no,no,no
+Iron Treads,Ground,Steel,227,207,216,Splash,Struggle,3,regular,no,990,no,no,no,no
+Iron Bundle,Ice,Water,266,148,211,Splash,Struggle,3,regular,no,991,no,no,no,no
+Iron Hands,Fighting,Electric,245,319,177,Splash,Struggle,3,regular,no,992,no,no,no,no
+Iron Jugulis,Dark,Flying,249,214,179,Splash,Struggle,3,regular,no,993,no,no,no,no
+Iron Moth,Fire,Poison,281,190,196,Splash,Struggle,3,regular,no,994,no,no,no,no
+Iron Thorns,Rock,Electric,250,225,200,Splash,Struggle,3,regular,no,995,no,no,no,no
+Frigibax,Dragon,Ice,134,163,86,"Dragon Breath, Ice Fang","Dragon Claw, Avalanche, Outrage, Icy Wind",1,regular,yes,996,no,no,no,yes
+Arctibax,Dragon,Ice,173,207,128,"Dragon Breath, Ice Fang","Dragon Claw, Avalanche, Outrage, Icy Wind",1,regular,yes,997,no,no,no,yes
+Baxcalibur,Dragon,Ice,254,229,168,"Dragon Breath, Ice Fang","Dragon Claw, Avalanche, Outrage, Blizzard, Icy Wind, Glaive Rush*",3,regular,yes,998,no,no,no,yes
+Mega Baxcalibur,Dragon,Ice,254,229,168,"Dragon Breath, Ice Fang","Dragon Claw, Avalanche, Outrage, Blizzard, Icy Wind, Glaive Rush*",4,mega,no,998,no,no,no,no
+Gimmighoul,Ghost,,140,128,76,Astonish,Shadow Ball,1,regular,yes,999,no,no,no,yes
+Gholdengo,Steel,Ghost,252,202,190,"Astonish, Hex","Shadow Ball, Dazzling Gleam, Focus Blast, Power Gem",3,regular,yes,1000,no,no,no,yes
+Wo-Chien,Dark,Grass,186,198,242,"Magical Leaf, Snarl","Dark Pulse, Grass Knot, Leaf Storm",5,legendary,no,1001,no,no,no,no
+Chien-Pao,Dark,Ice,261,190,167,"Powder Snow, Snarl","Dark Pulse, Avalanche, Blizzard",5,legendary,no,1002,no,no,no,no
+Ting-Lu,Dark,Ground,194,321,203,"Mud Shot, Snarl","Dark Pulse, Bulldoze, Earthquake",5,legendary,no,1003,no,no,no,no
+Chi-Yu,Dark,Fire,269,146,221,"Incinerate, Snarl","Dark Pulse, Flame Charge, Flame Wheel",5,legendary,no,1004,no,no,no,no
+Roaring Moon,Dragon,Dark,280,233,196,Splash,Struggle,3,regular,no,1005,no,no,no,no
+Iron Valiant,Fairy,Fighting,279,179,171,Splash,Struggle,3,regular,no,1006,no,no,no,no
+Koraidon,Fighting,Dragon,263,205,223,"Rock Smash, Dragon Tail","Giga Impact, Dragon Claw, Close Combat, Outrage",5,legendary,no,1007,no,no,no,no
+Miraidon,Electric,Dragon,263,205,223,"Thunder Shock, Dragon Breath","Hyper Beam, Dragon Pulse, Thunder, Outrage",5,legendary,no,1008,no,no,no,no
+Walkingwake,Water,Dragon,233,203,171,Splash,Struggle,5,legendary,no,1009,no,no,no,no
+Ironleaves,Grass,Psychic,236,189,194,Splash,Struggle,5,legendary,no,1010,no,no,no,no
+Dipplin,Grass,Dragon,173,190,184,"Bullet Seed, Dragon Tail, Rollout","Dragon Pulse, Outrage, Seed Bomb",1,regular,yes,1011,no,no,no,yes
+Poltchageist,Grass,Ghost,134,120,96,"Astonish, Magical Leaf","Shadow Ball, Energy Ball, Poltergeist",1,regular,yes,1012,no,no,no,yes
+Sinistcha,Grass,Ghost,225,174,191,"Astonish, Magical Leaf","Shadow Ball, Energy Ball, Poltergeist",3,regular,yes,1013,no,no,no,yes
+Okidogi,Poison,Fighting,220,186,191,"Poison Jab, Force Palm","Superpower, Upper Hand, Sludge Bomb",5,legendary,no,1014,no,no,no,no
+Munkidori,Poison,Psychic,238,186,157,"Poison Jab, Confusion","Future Sight, Psychic, Sludge Bomb",5,legendary,no,1015,no,no,no,no
+Fezandipiti,Poison,Fairy,169,186,208,"Poison Jab, Charm","Moonblast, Disarming Voice, Sludge Bomb",5,legendary,no,1016,no,no,no,no
+Ogerpon,Grass,,219,173,178,"Vine Whip, Magical Leaf, Double Kick","Power Whip, Grass Knot, Play Rough",5,legendary,no,1017,no,no,no,no
+Archaludon,Steel,Dragon,250,207,215,"Dragon Tail, Metal Claw","Flash Cannon, Dragon Claw, Hyper Beam",3,regular,no,1018,no,no,no,no
+Hydrapple,Grass,Dragon,216,235,186,"Bullet Seed, Dragon Tail, Rollout","Dragon Pulse, Outrage, Seed Bomb",3,regular,yes,1019,no,no,no,yes
+Gougingfire,Fire,Dragon,205,213,208,Splash,Struggle,5,legendary,no,1020,no,no,no,no
+Ragingbolt,Electric,Dragon,235,245,165,Splash,Struggle,5,legendary,no,1021,no,no,no,no
+Ironboulder,Rock,Psychic,227,189,195,Splash,Struggle,5,legendary,no,1022,no,no,no,no
+Ironcrown,Steel,Psychic,221,189,200,Splash,Struggle,5,legendary,no,1023,no,no,no,no
+Terapagos,Normal,,126,207,165,Take Down,Struggle,5,legendary,no,1024,no,no,no,no
+Pecharunt,Poison,Ghost,164,186,248,Astonish,"Shadow Ball, Gunk Shot, Poltergeist",5,mythical,no,1025,no,no,no,no

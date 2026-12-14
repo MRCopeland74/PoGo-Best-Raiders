@@ -1,0 +1,13 @@
+.DS_Store
+*.pyc
+__pycache__/
+.venv/
+venv/
+.env
+tmp_*.py
+
+# Large simulation outputs — not needed for the public site
+data/raid_damage_results.csv
+data/raid_damage_test_results.csv
+data/raw/
+data/*.json

@@ -1,0 +1,348 @@
+move_name,type,category,power,energy,duration,damage_window_start,damage_window_end
+Acid,Poison,fast,11,10,1000,600,800
+Acid Spray,Poison,charge,20,-50,3000,2100,2800
+Acid Spray+,Poison,charge,160,-100,3000,2100,2800
+Acrobatics,Flying,charge,100,-100,2000,600,1700
+Aerial Ace,Flying,charge,55,-33,2500,2000,2300
+Aeroblast,Flying,charge,180,-100,3500,3300,3500
+Aeroblast+,Flying,charge,200,-100,3500,3300,3500
+Aeroblast++,Flying,charge,225,-100,3500,3300,3500
+Air Cutter,Flying,charge,55,-50,2500,1600,2300
+Air Slash,Flying,fast,12,8,1000,800,1000
+Ancient Power,Rock,charge,70,-33,3500,2850,3100
+Aqua Jet,Water,charge,45,-33,2500,1600,2000
+Aqua Step,Water,charge,55,-33,3500,2050,3100
+Aqua Tail,Water,charge,50,-33,2000,1300,1750
+Astonish,Ghost,fast,7,13,1000,600,950
+Aura Sphere,Fighting,charge,100,-50,2000,1200,1800
+Aura Wheel (Dark),Dark,charge,100,-50,2500,2100,2500
+Aura Wheel (Electric),Electric,charge,100,-50,2500,2100,2500
+Aurora Beam,Ice,charge,80,-50,3500,3300,3500
+Avalanche,Ice,charge,85,-50,2500,1500,1900
+Beak Blast,Flying,charge,125,-50,2500,1500,2500
+Behemoth Bash,Steel,charge,125,-50,1500,900,1400
+Behemoth Blade,Steel,charge,200,-100,3500,2500,3500
+Bite,Dark,fast,6,4,500,300,500
+Blast Burn,Fire,charge,120,-50,3500,2950,3400
+Blaze Kick,Fire,charge,40,-33,1000,250,600
+Bleakwind Storm,Flying,charge,150,-100,2500,2000,2800
+Blizzard,Ice,charge,130,-100,3000,1400,2800
+Body Slam,Normal,charge,50,-33,2000,1300,1800
+Bone Club,Ground,charge,40,-33,1500,900,1300
+Boomburst,Normal,charge,150,-100,2500,1200,2200
+Brave Bird,Flying,charge,130,-100,2000,1000,1600
+Brave Bird+,Flying,charge,150,-100,2000,1000,1600
+Breaking Swipe,Dragon,charge,45,-33,1000,470,900
+Brick Break,Fighting,charge,40,-33,1500,700,1300
+Brick Break+,Fighting,charge,150,-100,1500,700,1300
+Brine,Water,charge,65,-50,2500,1700,2300
+Brutal Swing,Dark,charge,65,-33,2000,1300,1700
+Bubble,Water,fast,10,12,1000,550,800
+Bubble Beam,Water,charge,45,-33,2000,1550,1800
+Bug Bite,Bug,fast,5,6,500,250,450
+Bug Buzz,Bug,charge,95,-50,3500,1800,2900
+Bulldoze,Ground,charge,80,-50,3500,2600,3100
+Bullet Punch,Steel,fast,10,11,1000,400,1000
+Bullet Seed,Grass,fast,7,13,1000,750,950
+Charge Beam,Electric,fast,7,14,1000,750,950
+Charm,Fairy,fast,20,11,1500,900,1200
+Chilling Water,Water,charge,65,-33,3500,2050,3100
+Chilling Water+,Water,charge,160,-100,3500,2000,3100
+Clanging Scales,Dragon,charge,120,-100,3500,1880,3200
+Close Combat,Fighting,charge,105,-100,2500,1200,2500
+Confusion,Psychic,fast,19,14,1500,500,1500
+Counter,Fighting,fast,13,9,1000,800,1000
+Crabhammer,Water,charge,85,-50,2000,1600,1850
+Cross Chop,Fighting,charge,50,-50,1500,800,1200
+Cross Poison,Poison,charge,40,-33,1500,900,1300
+Crunch,Dark,charge,65,-33,3000,1100,2800
+Crush Claw,Normal,charge,,,2000,1300,1800
+Crush Grip,Normal,charge,210,-100,2000,700,1700
+Cut,Normal,fast,5,5,500,300,500
+Dark Pulse,Dark,charge,80,-50,3000,1400,2300
+Dark Pulse+,Dark,charge,150,-100,3000,1400,2300
+Darkest Lariat,Dark,charge,80,-50,2000,1200,2000
+Dazzling Gleam,Fairy,charge,100,-50,3500,2100,3300
+Dig,Ground,charge,100,-50,4500,2600,4300
+Disarming Voice,Fairy,charge,70,-33,4000,3300,3600
+Discharge,Electric,charge,65,-33,2500,1700,2100
+Discharge+,Electric,charge,150,-100,2500,1700,2100
+Dive,Water,charge,70,-33,3300,,
+Doom Desire,Steel,charge,65,-33,1500,1200,1400
+Double Iron Bash,Steel,charge,70,-33,2000,1300,2000
+Double Kick,Fighting,fast,10,13,1000,300,800
+Draco Meteor,Dragon,charge,150,-100,3500,2900,3400
+Dragon Ascent,Flying,charge,140,-50,3500,3250,3400
+Dragon Breath,Dragon,fast,6,4,500,300,500
+Dragon Claw,Dragon,charge,45,-33,1500,900,1100
+Dragon Energy,Dragon,charge,155,-50,3500,1880,3200
+Dragon Pulse,Dragon,charge,90,-50,3500,2050,3200
+Dragon Tail,Dragon,fast,14,8,1000,750,950
+Drain Punch,Fighting,charge,50,-33,2500,1100,1600
+Draining Kiss,Fairy,charge,60,-50,2500,900,1200
+Drill Peck,Flying,charge,70,-33,2500,1900,2300
+Drill Peck+,Flying,charge,170,-100,2500,1900,2300
+Drill Run,Ground,charge,85,-50,3000,1900,2800
+Drum Beating,Grass,charge,115,-33,4500,3000,4000
+Dynamax Cannon,Dragon,charge,215,-100,1500,900,1400
+Dynamic Punch,Fighting,charge,85,-50,2500,1000,2500
+Dynamic Punch+,Fighting,charge,130,-100,2500,1000,2500
+Earth Power,Ground,charge,100,-50,3500,2600,3300
+Earthquake,Ground,charge,140,-100,3500,2600,3400
+Ember,Fire,fast,10,10,1000,600,800
+Energy Ball,Grass,charge,90,-50,4000,3100,3900
+Extrasensory,Psychic,fast,11,11,1000,750,950
+Fairy Wind,Fairy,fast,9,13,1000,630,1000
+Feather Dance,Flying,charge,35,-50,3000,1900,2700
+Feint Attack,Dark,fast,11,10,1000,850,1000
+Fell Stinger,Bug,charge,45,-33,2000,1600,1800
+Fell Stinger+,Bug,charge,140,-100,2000,1600,1800
+Fire Blast,Fire,charge,140,-100,4000,2900,3700
+Fire Fang,Fire,fast,13,9,1000,740,940
+Fire Punch,Fire,charge,50,-33,2000,1300,1700
+Fire Spin,Fire,fast,13,9,1000,750,950
+Fissure,Ground,charge,9001,-25,3000,1200,2500
+Flame Burst,Fire,charge,70,-50,2500,900,2000
+Flame Charge,Fire,charge,70,-33,4000,3100,3650
+Flame Wheel,Fire,charge,55,-50,2500,1900,2200
+Flamethrower,Fire,charge,65,-50,2000,1300,1500
+Flash Cannon,Steel,charge,100,-100,2500,1400,2300
+Flower Trick,Grass,charge,75,-33,3000,1800,2700
+Fly,Flying,charge,90,-50,2000,1400,1700
+Flying Press,Fighting,charge,115,-50,2500,1200,2200
+Focus Blast,Fighting,charge,140,-100,3500,3000,3500
+Force Palm,Fighting,fast,10,16,1000,800,1000
+Foul Play,Dark,charge,70,-50,2000,1700,1900
+Freeze Shock,Ice,charge,160,-100,1500,900,1400
+Frenzy Plant,Grass,charge,100,-50,2500,2045,2450
+Frost Breath,Ice,fast,11,9,1000,550,850
+Frustration,Normal,charge,10,-33,2000,1000,1800
+Fury Cutter,Bug,fast,4,8,500,200,500
+Fusion Bolt,Electric,charge,140,-100,2000,1250,1800
+Fusion Flare,Fire,charge,140,-100,2000,1300,1800
+Future Sight,Psychic,charge,115,-100,2500,1200,2500
+Future Sight+,Psychic,charge,140,-100,2500,1200,2500
+Geomancy,Fairy,fast,20,14,1500,1000,1500
+Giga Drain,Grass,charge,50,-100,4000,1300,2300
+Giga Impact,Normal,charge,200,-100,4500,800,2200
+Gigaton Hammer,Steel,charge,300,-100,3000,2000,3100
+Glaciate,Ice,charge,160,-100,2500,1500,2500
+Glaive Rush,Dragon,charge,105,-50,2000,1700,1900
+Grass Knot,Grass,charge,90,-50,2500,1600,2500
+Gunk Shot,Poison,charge,130,-100,3000,1600,2600
+Gust,Flying,fast,25,20,2000,900,2000
+Gyro Ball,Steel,charge,85,-50,3500,3200,3500
+Heart Stamp,Psychic,charge,40,-33,2000,1200,1700
+Heat Wave,Fire,charge,95,-100,3000,1700,2800
+Heavy Slam,Steel,charge,70,-50,2000,1400,1800
+Hex,Ghost,fast,8,13,1000,800,1000
+Hidden Power,Normal,fast,15,15,1500,1100,1400
+High Horsepower,Ground,charge,105,-100,1500,900,1100
+High Jump Kick,Fighting,charge,90,-100,1500,450,800
+Horn Attack,Normal,charge,45,-33,2000,950,1800
+Horn Drill,Normal,charge,9000,-25,2000,600,1600
+Hurricane,Flying,charge,105,-100,2500,1000,2200
+Hydro Cannon,Water,charge,90,-50,2000,600,1700
+Hydro Pump,Water,charge,135,-100,3500,1100,3200
+Hydro Pump (Blastoise),Water,charge,90,-100,4500,2200,4300
+Hyper Beam,Normal,charge,150,-100,4000,3500,3800
+Hyper Fang,Normal,charge,80,-50,2500,1500,2000
+Ice Beam,Ice,charge,95,-50,3500,1500,3000
+Ice Burn,Ice,charge,90,-50,2000,1800,2200
+Ice Fang,Ice,fast,12,20,1500,400,1000
+Ice Punch,Ice,charge,50,-33,2000,1400,1700
+Ice Shard,Ice,fast,10,10,1000,400,700
+Icicle Spear,Ice,charge,55,-33,2000,1000,1600
+Icy Wind,Ice,charge,65,-33,3500,2200,3000
+Incinerate,Fire,fast,32,22,2500,700,2500
+Infestation,Bug,fast,9,13,1000,750,950
+Iron Head,Steel,charge,60,-50,2000,1400,1800
+Iron Tail,Steel,fast,14,6,1000,750,950
+Karate Chop,Fighting,fast,10,13,1000,800,1000
+Kowtow Cleave,Dark,charge,85,-50,2000,1300,1900
+Last Resort,Normal,charge,90,-50,3000,2800,2950
+Leaf Blade,Grass,charge,70,-33,2500,1350,2300
+Leaf Storm,Grass,charge,130,-100,2500,1100,1250
+Leaf Tornado,Grass,charge,45,-33,3000,1900,2500
+Leafage,Grass,fast,6,4,500,200,700
+Leech Life,Bug,charge,,,2500,1150,1400
+Lick,Ghost,fast,5,6,500,200,500
+Liquidation,Water,charge,70,-33,3000,2000,2700
+Liquidation+,Water,charge,180,-100,3000,2000,2700
+Lock-On,Normal,fast,2,10,500,370,500
+Low Kick,Fighting,fast,5,5,500,200,500
+Low Sweep,Fighting,charge,40,-33,2000,1400,1750
+Lunge,Bug,charge,55,-33,3000,2500,2800
+Luster Purge,Psychic,charge,100,-100,1500,500,1500
+Magical Leaf,Grass,fast,17,17,1500,850,1400
+Magma Storm,Fire,charge,75,-33,2500,1300,2800
+Magnet Bomb,Steel,charge,75,-33,3000,2400,2800
+Mega Drain,Grass,charge,25,-50,2500,850,1900
+Megahorn,Bug,charge,105,-100,2000,1500,1700
+Metal Claw,Steel,fast,6,5,500,230,430
+Metal Sound,Steel,fast,4,6,500,200,700
+Meteor Beam,Rock,charge,140,-100,2000,1100,2000
+Meteor Mash,Steel,charge,100,-50,2500,2200,2400
+Mind Blown,Fire,charge,130,-33,4000,3000,4000
+Mirror Coat,Psychic,charge,60,-50,2500,2200,2400
+Mirror Shot,Steel,charge,50,-33,2500,1900,2300
+Mist Ball,Psychic,charge,105,-100,2000,1200,1700
+Moonblast,Fairy,charge,130,-100,4000,2300,3800
+Moonblast+,Fairy,charge,160,-100,4000,2300,3800
+Moongeist Beam,Ghost,charge,230,-100,3000,2200,3000
+Mud Bomb,Ground,charge,60,-33,2500,1900,2300
+Mud Shot,Ground,fast,4,6,500,250,450
+Mud-Slap,Ground,fast,19,13,1500,1250,1450
+Muddy Water,Water,charge,45,-33,2000,1000,1700
+Mystical Fire,Fire,charge,60,-33,2000,1300,2000
+Mystical Fire+,Fire,charge,140,-100,2000,1300,2000
+Nature’s Madness,Fairy,charge,90,-50,2000,1300,1900
+Night Shade,Ghost,charge,60,-50,2500,2000,2400
+Night Shade+,Ghost,charge,160,-100,2500,2000,2400
+Night Slash,Dark,charge,45,-33,2000,1100,1800
+Oblivion Wing,Flying,charge,85,-50,2000,1500,1900
+Obstruct,Dark,charge,20,-33,1500,300,1400
+Octazooka,Water,charge,55,-50,2500,1500,1800
+Ominous Wind,Ghost,charge,55,-33,2500,2050,2300
+Ominous Wind+,Ghost,charge,145,-100,2500,2050,2300
+Origin Pulse,Water,charge,120,-100,1500,1200,1400
+Outrage,Dragon,charge,110,-50,4000,2600,3800
+Outrage+,Dragon,charge,185,-100,4000,2600,3800
+Overheat,Fire,charge,160,-100,4000,2600,3800
+Parabolic Charge,Electric,charge,70,-50,3000,1400,2600
+Payback,Dark,charge,95,-100,2000,900,1800
+Peck,Flying,fast,10,10,1000,450,900
+Petal Blizzard,Grass,charge,110,-100,2500,1600,2200
+Plasma Fists,Electric,charge,135,-50,3500,2500,3000
+Play Rough,Fairy,charge,90,-50,3000,1400,2800
+Poison Fang,Poison,charge,30,-33,1500,700,1200
+Poison Jab,Poison,fast,13,9,1000,400,1000
+Poison Sting,Poison,fast,4,6,500,275,475
+Poltergeist,Ghost,charge,140,-100,3500,2700,2900
+Pound,Normal,fast,6,5,500,240,440
+Powder Snow,Ice,fast,6,15,1000,850,1000
+Power Gem,Rock,charge,80,-50,3000,2050,2800
+Power Whip,Grass,charge,90,-50,2500,1150,2250
+Power-Up Punch,Fighting,charge,50,-33,2000,1700,1900
+Precipice Blades,Ground,charge,120,-100,1500,1200,1400
+Present,Normal,fast,6,23,1500,1300,1500
+Psybeam,Psychic,charge,65,-50,3000,1100,2500
+Psybeam+,Psychic,charge,170,-100,3000,1100,2500
+Psychic,Psychic,charge,95,-50,3000,1500,2800
+Psychic Fangs,Psychic,charge,25,-33,1000,200,900
+Psycho Boost,Psychic,charge,70,-50,4000,3500,4000
+Psycho Cut,Psychic,fast,4,7,500,270,470
+Psyshock,Psychic,charge,60,-33,2500,1800,2400
+Psystrike,Psychic,charge,95,-50,2500,1200,2200
+Psywave,Psychic,fast,4,7,500,300,600
+Pyroball,Fire,charge,150,-100,2000,900,1600
+Quick Attack,Normal,fast,10,13,1000,450,750
+Rage Fist,Ghost,charge,100,-50,3000,2750,3000
+Razor Leaf,Grass,fast,13,7,1000,600,850
+Razor Shell,Water,charge,55,-33,1500,850,1200
+Rest,Normal,charge,50,-33,2000,1600,1800
+Return,Normal,charge,25,-33,500,,150
+Roar of Time,Dragon,charge,160,-100,2000,850,2300
+Rock Blast,Rock,charge,50,-33,2000,1500,1900
+Rock Slide,Rock,charge,75,-50,2500,1300,2400
+Rock Smash,Fighting,fast,17,12,1500,750,1000
+Rock Throw,Rock,fast,13,8,1000,600,900
+Rock Tomb,Rock,charge,65,-50,3000,2050,2800
+Rock Wrecker,Rock,charge,110,-50,3500,1900,2600
+Rollout,Rock,fast,15,19,1500,1060,1300
+Sacred Fire,Fire,charge,120,-100,2500,1100,2300
+Sacred Fire+,Fire,charge,135,-100,2500,1100,2300
+Sacred Fire++,Fire,charge,155,-100,2500,1100,2300
+Sacred Sword,Fighting,charge,50,-33,1000,300,800
+Sand Attack,Ground,fast,4,7,500,300,600
+Sand Tomb,Ground,charge,60,-33,4000,1700,4000
+Sandsear Storm,Ground,charge,150,-100,2500,2000,2800
+Scald,Water,charge,75,-50,3500,1100,3200
+Scald (Blastoise),Water,charge,50,-100,4500,2300,4400
+Scorching Sands,Ground,charge,90,-50,3000,1400,2300
+Scratch,Normal,fast,6,4,500,300,500
+Secret Sword,Fighting,charge,120,-50,2000,1200,1600
+Seed Bomb,Grass,charge,55,-33,2000,1100,1800
+Seed Bomb+,Grass,charge,150,-100,2000,1100,1800
+Seed Flare,Grass,charge,115,-100,2500,2300,2400
+Shadow Ball,Ghost,charge,100,-50,3000,2400,2800
+Shadow Bone,Ghost,charge,85,-50,3000,2450,2900
+Shadow Claw,Ghost,fast,6,4,500,50,300
+Shadow Force,Ghost,charge,140,-100,2000,1800,2000
+Shadow Punch,Ghost,charge,35,-33,1500,1100,1300
+Shadow Sneak,Ghost,charge,50,-33,3000,2300,2800
+Signal Beam,Bug,charge,75,-50,3000,1900,2700
+Silver Wind,Bug,charge,65,-33,3500,1500,3300
+Skull Bash,Normal,charge,130,-100,3000,1700,2200
+Sky Attack,Flying,charge,80,-50,2000,1500,1700
+Sludge,Poison,charge,50,-33,2000,1100,1450
+Sludge Bomb,Poison,charge,85,-50,2500,1300,2300
+Sludge Wave,Poison,charge,105,-100,3000,1800,2800
+Smack Down,Rock,fast,13,7,1000,600,900
+Snarl,Dark,fast,11,13,1000,750,950
+Snipe Shot,Water,charge,100,-33,3500,2000,2900
+Solar Beam,Grass,charge,180,-100,5000,2800,4800
+Spacial Rend,Dragon,charge,160,-100,2500,1370,2950
+Spark,Electric,fast,4,6,500,100,500
+Sparkling Aria,Water,charge,85,-33,3000,1700,2900
+Spirit Shackle,Ghost,charge,70,-33,2500,2000,3400
+Splash,Water,fast,0,17,1500,800,1000
+Steel Wing,Steel,fast,14,8,1000,700,1000
+Stomp,Normal,charge,50,-50,1500,900,1300
+Stone Edge,Rock,charge,105,-100,2500,900,2300
+Struggle,Normal,charge,35,,2000,1000,1800
+Struggle Bug,Bug,fast,15,15,1500,1200,1500
+Submission,Fighting,charge,55,-50,2000,1600,1800
+Sucker Punch,Dark,fast,5,6,500,100,500
+Sunsteel Strike,Steel,charge,230,-100,3000,2200,3000
+Superpower,Fighting,charge,85,-50,3000,2100,2800
+Surf,Water,charge,60,-50,1500,1200,1400
+Surf+,Water,charge,130,-100,1500,1200,1400
+Swift,Normal,charge,65,-50,3000,2200,2800
+Synchronoise,Psychic,charge,80,-50,2500,750,1500
+Tackle,Normal,fast,5,5,500,300,500
+Take Down,Normal,fast,7,8,1000,750,900
+Techno Blast (Electric),Electric,charge,120,-100,2000,1600,2000
+Techno Blast (Fire),Fire,charge,120,-100,2000,1400,2000
+Techno Blast (Ice),Ice,charge,120,-100,2000,1400,2000
+Techno Blast (Normal),Normal,charge,120,-100,2000,1600,2000
+Techno Blast (Water),Water,charge,120,-100,2000,1500,2000
+Thunder,Electric,charge,100,-100,2500,1300,2300
+Thunder Cage,Electric,charge,220,-100,3500,1880,3200
+Thunder Fang,Electric,fast,10,13,1000,200,700
+Thunder Punch,Electric,charge,50,-33,2000,1900,1750
+Thunder Shock,Electric,fast,4,7,500,200,500
+Thunderbolt,Electric,charge,80,-50,2500,1800,2300
+Torch Song,Fire,charge,100,-50,3500,2500,3500
+Trailblaze,Grass,charge,65,-50,2000,1200,1900
+Transform,Normal,fast,0,,2000,70,470
+Tri Attack,Normal,charge,75,-50,2500,1300,2400
+Triple Axel,Ice,charge,60,-33,2000,1500,1700
+Twister,Dragon,charge,50,-33,3000,1150,2800
+Upper Hand,Fighting,charge,50,-33,2000,2300,3100
+V-create,Fire,charge,105,-33,3000,1900,2700
+Vine Whip,Grass,fast,6,5,500,250,500
+Vise Grip,Normal,charge,35,-33,2000,1200,1600
+Volt Switch,Electric,fast,13,20,1500,600,800
+Volt Tackle,Electric,charge,90,-33,3500,2100,2600
+Volt Tackle+,Electric,charge,170,-100,3500,2100,2600
+Water Gun,Water,fast,5,5,500,300,500
+Water Gun (Blastoise),Water,fast,10,6,1000,300,500
+Water Pulse,Water,charge,65,-50,3000,2000,2700
+Water Shuriken,Water,fast,9,14,1000,900,1000
+Waterfall,Water,fast,13,7,1000,750,900
+Weather Ball (Fire),Fire,charge,55,-33,1500,1250,1500
+Weather Ball (Ice),Ice,charge,55,-33,1500,1250,1500
+Weather Ball (Normal),Normal,charge,55,-33,1500,1250,1500
+Weather Ball (Rock),Rock,charge,55,-33,1500,1250,1500
+Weather Ball (Water),Water,charge,55,-33,1500,1250,1500
+Wild Charge,Electric,charge,90,-50,2500,1600,2000
+Wildbolt Storm,Electric,charge,150,-100,2500,2000,2800
+Wing Attack,Flying,fast,10,11,1000,750,950
+Wrap,Normal,charge,60,-33,3000,2150,2800
+Wrap (Pink),Normal,charge,25,-33,3000,2150,2800
+X-Scissor,Bug,charge,45,-33,1500,1100,1300
+Yawn,Normal,fast,0,13,1500,1200,1400
+Zap Cannon,Electric,charge,140,-100,3500,2800,3300
+Zap Cannon+,Electric,charge,160,-100,3500,2800,3300
+Zen Headbutt,Psychic,fast,11,9,1000,750,950

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raid attacker rankings</title>
+  <meta name="description" content="Unofficial Pokémon GO raid attacker rankings from in-house simulations. Compare boss counters, type DPS, and movesets.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=50">
+</head>
+<body>
+  <div id="loading" class="loading">Loading rankings…</div>
+  <div id="app" hidden>
+  <header>
+    <h1>Raid attacker rankings</h1>
+    <p>Unofficial fan rankings from an in-house Pokémon GO raid simulator—not live game telemetry. Attackers are level 40 with 15/15/15 IVs; weather is extreme for every move type; Party Power, Mega auras, and adventure-effect combat bonuses are off. Not affiliated with Nintendo, The Pokémon Company, or Niantic. Pokémon is a trademark of its owners.</p>
+    <p id="data-as-of" class="data-as-of"></p>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#boss-section">Boss</a>
+      <a href="#type-section">Type</a>
+      <a href="#overall-section">Overall</a>
+      <a href="#attacker-section">Attacker</a>
+      <a href="#definitions">Definitions</a>
+    </nav>
+  </header>
+
+  <section class="filters" id="main-filters" aria-label="Filters">
+    <fieldset>
+      <legend>Form and category</legend>
+      <label><input type="checkbox" name="kind" value="regular" checked> Regular</label>
+      <label><input type="checkbox" name="kind" value="shadow" checked> Shadow</label>
+      <label><input type="checkbox" name="kind" value="mega" checked> Mega</label>
+      <label><input type="checkbox" name="kind" value="legendary" checked> Legendary</label>
+      <label><input type="checkbox" name="kind" value="mythical" checked> Mythical</label>
+      <label><input type="checkbox" name="kind" value="ultra beast" checked> Ultra beast</label>
+    </fieldset>
+    <fieldset>
+      <legend>Legacy move</legend>
+      <label><input type="checkbox" name="legacy" value="yes" checked> Uses a legacy move</label>
+    </fieldset>
+    <fieldset>
+      <legend>Moves</legend>
+      <label><input type="checkbox" id="same-type"> Fast and charge moves are the same type</label>
+      <label><input type="checkbox" id="one-moveset" checked> One moveset per Pokémon</label>
+    </fieldset>
+    <fieldset>
+      <legend>Plus move</legend>
+      <label><input type="checkbox" name="plus" value="yes" checked> Uses a plus move</label>
+    </fieldset>
+    <fieldset>
+      <legend>Adventure effect move</legend>
+      <label><input type="checkbox" name="adventure" value="yes" checked> Uses an adventure effect move</label>
+    </fieldset>
+  </section>
+
+  <section id="boss-section">
+    <div class="view-head">
+      <h2>Top attackers against a raid boss</h2>
+      <label class="name-picker">Boss
+        <input id="boss-search" type="text" autocomplete="off" placeholder="Type a name" role="combobox" aria-autocomplete="list" aria-controls="boss-options" aria-expanded="false">
+        <input id="boss-select" type="hidden">
+        <ul id="boss-options" hidden></ul>
+      </label>
+    </div>
+    <p id="boss-summary" class="summary"></p>
+    <div id="boss-profile" class="species-profile" hidden></div>
+    <div class="table-wrap">
+      <table id="boss-table" class="rank-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Pokémon</th>
+            <th>Fast</th>
+            <th>Charge</th>
+            <th>Mean adj. DPS</th>
+            <th>TDO</th>
+            <th>Boss points</th>
+            <th>Boss total</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="type-section">
+    <div class="view-head">
+      <h2>Top attackers of a type</h2>
+      <label>Type
+        <select id="type-select"></select>
+      </label>
+    </div>
+    <p id="type-summary" class="summary"></p>
+    <div class="table-wrap">
+      <table id="type-table" class="rank-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Pokémon</th>
+            <th>Fast</th>
+            <th>Charge</th>
+            <th>Average DPS</th>
+            <th>Type points</th>
+            <th>Type total</th>
+            <th>Boss total</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="overall-section">
+    <div class="view-head">
+      <h2>Overall attackers</h2>
+    </div>
+    <fieldset class="overall-filters">
+      <legend>Overall ranking</legend>
+      <label>Rank by
+        <select id="overall-rank">
+          <option value="type-dps">Highest type DPS</option>
+          <option value="boss-dps">Mean adj. DPS</option>
+          <option value="boss">Boss points</option>
+        </select>
+      </label>
+      <label>Minimum
+        <input id="min-points" type="number" min="0" step="any" placeholder="Any">
+      </label>
+    </fieldset>
+    <p id="overall-summary" class="summary"></p>
+    <div class="table-wrap">
+      <table id="overall-table" class="rank-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Pokémon</th>
+            <th>Fast</th>
+            <th>Charge</th>
+            <th>Highest type DPS</th>
+            <th>Type points</th>
+            <th>Mean adj. DPS</th>
+            <th>Boss points</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="attacker-section">
+    <div class="view-head">
+      <h2>Movesets for one attacker</h2>
+      <label class="name-picker">Pokémon
+        <input id="attacker-search" type="text" autocomplete="off" placeholder="Type a name" role="combobox" aria-autocomplete="list" aria-controls="attacker-options" aria-expanded="false">
+        <input id="attacker-select" type="hidden">
+        <ul id="attacker-options" hidden></ul>
+      </label>
+    </div>
+    <div class="filters" id="attacker-filters" aria-label="Attacker filters">
+      <fieldset>
+        <legend>Form and category</legend>
+        <label><input type="checkbox" name="attacker-kind" value="regular" checked> Regular</label>
+        <label><input type="checkbox" name="attacker-kind" value="shadow" checked> Shadow</label>
+        <label><input type="checkbox" name="attacker-kind" value="mega" checked> Mega</label>
+        <label><input type="checkbox" name="attacker-kind" value="legendary" checked> Legendary</label>
+        <label><input type="checkbox" name="attacker-kind" value="mythical" checked> Mythical</label>
+        <label><input type="checkbox" name="attacker-kind" value="ultra beast" checked> Ultra beast</label>
+      </fieldset>
+      <fieldset>
+        <legend>Legacy move</legend>
+        <label><input type="checkbox" id="attacker-legacy" checked> Uses a legacy move</label>
+      </fieldset>
+      <fieldset>
+        <legend>Moves</legend>
+        <label><input type="checkbox" id="attacker-same-type"> Fast and charge moves are the same type</label>
+      </fieldset>
+      <fieldset>
+        <legend>Plus move</legend>
+        <label><input type="checkbox" name="attacker-plus" value="yes" checked> Uses a plus move</label>
+      </fieldset>
+      <fieldset>
+        <legend>Adventure effect move</legend>
+        <label><input type="checkbox" name="attacker-adventure" value="yes" checked> Uses an adventure effect move</label>
+      </fieldset>
+    </div>
+    <div id="attacker-profile" class="species-profile" hidden></div>
+    <p id="attacker-summary" class="summary"></p>
+    <div class="table-wrap">
+      <table id="attacker-table">
+        <thead>
+          <tr>
+            <th data-sort="fast">Fast</th>
+            <th data-sort="charge">Charge</th>
+            <th data-sort="highest">Highest type DPS</th>
+            <th data-sort="typePoints">Type points</th>
+            <th data-sort="average">Mean adj. DPS</th>
+            <th data-sort="bossPoints">Boss points</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="definitions" id="definitions" aria-labelledby="definitions-title">
+    <h2 id="definitions-title">Definitions</h2>
+
+    <h3>How the simulations were run</h3>
+    <p>These rankings come from an in-house Pokémon GO raid simulator. Attackers are level 40 with 15/15/15 IVs in a party of six. Weather is extreme for every move type. Party Power, Mega auras, and adventure-effect combat bonuses are off. Shadow attackers use the game-master multipliers of 1.2 attack and 0.8333333 defense. Boss attack and defense still use the tier 4 or 5 CP multiplier of 0.79.</p>
+    <p>Type rankings use a 230/230 dummy for each type. The dummy has 3,600 HP. For each attacker, the dummy uses one resisted, one neutral, and one super-effective raid move profile when those buckets exist, and every boss move gets STAB. Each moveset versus each dummy type starts with 10 seeds. If any of those wins, the matchup continues through 1,000 seeds. Only matchups with at least one win are kept. Type DPS is 3,600 divided by the mean win time.</p>
+    <p>Boss rankings use a damage race against released raidable tier 4 and 5 bosses. Mega legendaries and Primals are left out of that boss list. An attacker moveset is eligible for a boss when it beat at least one of that boss's types in the 230/230 run. The boss has effectively unlimited HP. There is no relobby delay. A fight stops at 15 minutes, or at 3 minutes if damage is still under 3,500. Each eligible moveset fights every boss fast and charge combination once with seed 0. Boss moves include legacy, plus, and adventure-effect moves.</p>
+
+    <h3>Scores and columns</h3>
+    <dl>
+      <dt>DPS</dt>
+      <dd>Damage per second against a type dummy: 3,600 HP divided by mean win time.</dd>
+      <dt>Highest type DPS</dt>
+      <dd>The best average DPS across the type targets a moveset qualifies for.</dd>
+      <dt>Average DPS</dt>
+      <dd>In a type view, the mean of the DPS values against the types that selected attack type is super effective against. A moveset is left out if it failed to win any of those targets.</dd>
+      <dt>Mean adj. DPS</dt>
+      <dd>Adjusted damage per second in a boss fight: damage ÷ (time + 2 × faints). Parentheses matter: add time and twice the faint count first, then divide damage by that total. Faints include the fraction of HP the active Pokémon has lost. When a table shows one value across many bosses, it is the mean of that moveset's mean adj. DPS on each boss with a result.</dd>
+      <dt>TDO</dt>
+      <dd>Total damage output: average damage one attacker deals before it faints. On the boss table this is mean damage divided by mean faints.</dd>
+      <dt>Type points</dt>
+      <dd>Points for the selected type ranking from average DPS bands: above 24 is 10, 23 is 8, 22 is 6, 21 is 4, and 20 is 2.</dd>
+      <dt>Type total</dt>
+      <dd>The average of the type points for the moveset's fast-move type and charge-move type. Matching types use that one type's points.</dd>
+      <dt>Boss points</dt>
+      <dd>Points for one boss after filters. The leader gets 10. Scoring is recomputed from the filtered field, so each tier's anchor can be virtual or real depending on who is present. After a reference locks, the next tier's virtual floor is 97% of that score; movesets above the floor keep the tier virtual. If the band is empty, the next Pokémon locks a real anchor at their score instead of skipping the tier. Filters can flip the same tier back to virtual when someone re-enters the band. Deep enough fields still award 10, 8, 6, 4, and 2.</dd>
+      <dt>Boss total</dt>
+      <dd>The sum of boss points across every raid boss for that moveset. Boss points always score every moveset in the pool, so a moveset's total matches the movesets-for-one-attacker table when the other filters match. One moveset per Pokémon only hides rows; it does not change those totals.</dd>
+    </dl>
+
+    <h3>Filters and move marks</h3>
+    <dl>
+      <dt>Form and category</dt>
+      <dd>Each checked option is required for Pokémon that have that trait. Regular, Shadow, and Mega gate the form. Legendary, Mythical, Ultra beast, and Regular gate the species category. A shadow legendary appears only when both Shadow and Legendary are checked; a mega legendary needs both Mega and Legendary. Unchecking Legendary hides regular, shadow, and mega legendaries. The filters above the attacker table stay in sync with the main filters.</dd>
+      <dt>Legacy move</dt>
+      <dd>A move marked with * that is Elite TM or otherwise no longer in the current pool for that species. Unchecking "Uses a legacy move" hides movesets that use a legacy move. Non-legacy movesets stay included.</dd>
+      <dt>Plus move</dt>
+      <dd>A charge move whose name includes +, such as Future Sight+. Unchecking "Uses a plus move" hides those movesets.</dd>
+      <dt>Adventure effect move</dt>
+      <dd>A charge move with a field adventure effect, shown with +. The current list is Behemoth Blade, Behemoth Bash, Freeze Shock, Ice Burn, Sunsteel Strike, Moongeist Beam, Roar of Time, Spacial Rend, and Dynamax Cannon. Unchecking "Uses an adventure effect move" hides those movesets.</dd>
+      <dt>Same-type moves</dt>
+      <dd>When checked, only movesets whose fast and charge moves share a type remain.</dd>
+      <dt>One moveset per Pokémon</dt>
+      <dd>When checked, each Pokémon and form keeps only its best scoring moveset in that table. Boss totals still score every moveset in the pool, so the shown moveset keeps its own total. The attacker moveset table always lists every matching moveset.</dd>
+      <dt>Move marks</dt>
+      <dd>A trailing * means legacy for that species. A trailing + means a plus move or adventure-effect move. Both can appear, as in Dynamax Cannon+*.</dd>
+    </dl>
+  </section>
+
+  <footer class="site-footer">
+    <p>This site is a static page: rankings are computed in your browser from pre-built CSV files. No account is required, and this page does not set analytics cookies or send your filter choices to a server.</p>
+  </footer>
+  </div>
+
+  <div id="boss-tip" hidden></div>
+  <script src="app.js?v=50"></script>
+</body>
+</html>
